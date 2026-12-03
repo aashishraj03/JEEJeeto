@@ -120,6 +120,11 @@ app.use('/api/auth/register', authLimiter);
 const publicPath = path.join(__dirname, '../public');
 app.use(express.static(publicPath));
 
+// TEMPORARY, FOR TESTING ONLY: /api/error-test returns a 500. Active only when ENABLE_ERROR_TEST=1 is set; remove after testing.
+if (process.env.ENABLE_ERROR_TEST === '1') {
+  app.get('/api/error-test', (req, res, next) => next(new Error('Test error')));
+}
+
 // API Routes
 app.use('/api/auth', authRoutes);
 app.use('/api', testsRoutes);
@@ -130,11 +135,6 @@ app.use('/api/notes', notesRoutes);
 app.get('/', (req, res) => {
   res.sendFile(path.join(publicPath, 'index.html'));
 });
-
-// TEMPORARY, LOCAL TESTING ONLY: open /error-test to see error.html. Active only when ENABLE_ERROR_TEST=1 is set; remove after testing.
-if (process.env.ENABLE_ERROR_TEST === '1') {
-  app.get('/error-test', (req, res, next) => next(new Error('Test error')));
-}
 
 // 404 fallback for anything that reaches Express (static pages are handled by Vercel routes)
 app.use((req, res) => {

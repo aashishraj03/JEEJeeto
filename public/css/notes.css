@@ -1453,11 +1453,11 @@ h1, h2, h3, h4 {
 .chapter-atoms-and-nuclei {
   height: 250px;
   background: linear-gradient(90deg, #2b1d48, #3d2a68 18%, #483479);
-  transform: rotate(1.8deg);
+  transform: rotate(-2.1deg);
 }
 
 .chapter-atoms-and-nuclei:hover {
-  transform: translateY(-30px) rotate(0.8deg);
+  transform: translateY(-30px) rotate(-2.1deg);
   box-shadow: 8px 20px 22px rgba(0,0,0,0.55);
 }
 
@@ -1465,11 +1465,11 @@ h1, h2, h3, h4 {
 .chapter-electronic-devices {
   height: 250px;
   background: linear-gradient(90deg, #48431d, #685f2a 18%, #796e34);
-  transform: rotate(-1.2deg);
+  transform: rotate(-1.9deg);
 }
 
 .chapter-electronic-devices:hover {
-  transform: translateY(-30px) rotate(-2.2deg);
+  transform: translateY(-30px) rotate(-1.9deg);
   box-shadow: 8px 20px 22px rgba(0,0,0,0.55);
 }
 

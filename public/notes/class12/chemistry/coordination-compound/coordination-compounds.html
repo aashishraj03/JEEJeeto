@@ -1,0 +1,1465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Coordination Compounds – JEE Chemistry Notes</title>
+<link rel="stylesheet" href="/css/notes-content.css">
+<link rel="stylesheet" href="coordination-compounds.css">
+<script>
+window.MathJax = { tex: { inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']] }, svg: { fontCache: 'global' } };
+</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<marker id="arw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" style="fill:var(--c-text)"/></marker>
+<marker id="arwr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" style="fill:var(--c-pos)"/></marker>
+<marker id="arwb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" style="fill:var(--c-accent)"/></marker>
+<symbol id="qp" viewBox="-10 -10 20 20"><circle r="9" class="s-pos"/><text y="4.5" class="s-mid">+</text></symbol>
+<symbol id="qn" viewBox="-10 -10 20 20"><circle r="9" class="s-neg"/><text y="4.5" class="s-mid">−</text></symbol>
+</defs>
+</svg>
+
+<header class="notes-header">
+  <button class="toc-toggle" type="button" aria-controls="toc" aria-expanded="false">☰ Contents</button>
+  <div>
+    <h1 class="notes-title">Coordination Compounds</h1>
+    <p class="notes-sub">JEE Chemistry · Class 12 · Chapter Notes</p>
+  </div>
+</header>
+
+<div class="notes-layout">
+
+<nav class="toc" id="toc" aria-label="Table of contents">
+  <p class="toc-title">Contents</p>
+  <ul>
+    <li><a href="#molecular-addition-compounds">Molecular / Addition Compounds</a>
+      <ul>
+        <li><a href="#double-salt-vs-complex">Double Salt vs Coordination Complex</a></li>
+        <li><a href="#alum-isomorphism">Alum &amp; Phenomenon of Isomorphism</a></li>
+        <li><a href="#fajan-polarisation">Polarising Power &amp; Complex Tendency</a></li>
+      </ul>
+    </li>
+    <li><a href="#coordination-compounds-basics">Coordination Compounds: Terminology</a>
+      <ul>
+        <li><a href="#spheres-polyhedra">Coordination &amp; Ionisation Spheres</a></li>
+        <li><a href="#classification-complexes">Classification of Complexes</a></li>
+        <li><a href="#perfect-imperfect-complex">Perfect &amp; Imperfect Complexes</a></li>
+      </ul>
+    </li>
+    <li><a href="#ligands">Classification of Ligands</a>
+      <ul>
+        <li><a href="#monodentate-ligands">Monodentate Ligands</a></li>
+        <li><a href="#bidentate-ligands">Bidentate Ligands</a></li>
+        <li><a href="#polydentate-ligands">Polydentate Ligands</a></li>
+        <li><a href="#flexidentate-chelating-ambidentate">Flexidentate, Chelating &amp; Ambidentate</a></li>
+        <li><a href="#bridging-ligands">Bridging Ligands (Multinuclear)</a></li>
+        <li><a href="#classical-nonclassical">Classical &amp; Non-Classical Ligands</a></li>
+      </ul>
+    </li>
+    <li><a href="#advanced-mot">Advanced MOT (s–p Mixing &amp; CO/NO)</a>
+      <ul>
+        <li><a href="#gerade-ungerade-mixing">Gerade/Ungerade &amp; s–p Mixing</a></li>
+        <li><a href="#co-no-mo-diagrams">MO Diagrams of CO, NO &amp; O₂</a></li>
+      </ul>
+    </li>
+    <li><a href="#coordination-number">Coordination Number (CN)</a></li>
+    <li><a href="#iupac-nomenclature">IUPAC Nomenclature</a>
+      <ul>
+        <li><a href="#nomenclature-rules">Rules for Naming Complexes</a></li>
+        <li><a href="#nomenclature-examples">Nomenclature Examples</a></li>
+      </ul>
+    </li>
+    <li><a href="#ean-synergic-bonding">Sidgwick EAN Rule &amp; Synergic Bonding</a>
+      <ul>
+        <li><a href="#ean-rule">Effective Atomic Number (EAN)</a></li>
+        <li><a href="#synergic-bonding">Synergic Bonding &amp; Back Bonding</a></li>
+        <li><a href="#stretching-frequency">C–O Stretching Frequency &amp; Bond Order</a></li>
+      </ul>
+    </li>
+    <li><a href="#bonding-werner-vbt">Bonding: Werner's Theory &amp; VBT</a>
+      <ul>
+        <li><a href="#werner-theory">Werner's Theory</a></li>
+        <li><a href="#vbt">Valence Bond Theory (VBT)</a></li>
+        <li><a href="#vbt-cn6">VBT for Coordination Number 6</a></li>
+        <li><a href="#vbt-cn4">VBT for Coordination Number 4 &amp; Huggins' Suggestion</a></li>
+      </ul>
+    </li>
+    <li><a href="#crystal-field-theory">Crystal Field Theory (CFT)</a>
+      <ul>
+        <li><a href="#cft-octahedral">Splitting in Octahedral Field</a></li>
+        <li><a href="#cfse-octahedral">CFSE Calculation (d¹ to d¹⁰)</a></li>
+        <li><a href="#jahn-teller">Jahn–Teller Distortion</a></li>
+        <li><a href="#cft-tetrahedral-sqplanar">Tetrahedral &amp; Square Planar Splitting</a></li>
+        <li><a href="#factors-stability-colour">Factors Affecting Δ, Stability &amp; Colour</a></li>
+      </ul>
+    </li>
+    <li><a href="#isomerism">Isomerism in Coordination Compounds</a>
+      <ul>
+        <li><a href="#structural-isomerism">Structural Isomerism</a></li>
+        <li><a href="#non-existing-complexes">Non-Existing Complexes</a></li>
+        <li><a href="#stereoisomerism-cn4">Stereoisomerism (CN = 2, 3, 4)</a></li>
+        <li><a href="#stereoisomerism-cn6">Stereoisomerism in Octahedral (CN = 6)</a></li>
+      </ul>
+    </li>
+    <li><a href="#organometallic-compounds">Organometallic Compounds (OMC)</a>
+      <ul>
+        <li><a href="#omc-types">Types of Organometallic Compounds</a></li>
+        <li><a href="#zeises-salt">Zeise's Salt Structure &amp; Bonding</a></li>
+      </ul>
+    </li>
+    <li><a href="#biological-applications">Biological Importance &amp; Applications</a></li>
+  </ul>
+</nav>
+
+<main class="notes-main">
+
+<!-- ===================== MOLECULAR / ADDITION COMPOUNDS ===================== -->
+<section class="topic">
+<h2 id="molecular-addition-compounds">Molecular / Addition Compounds</h2>
+<div class="def-box"><span class="box-label">Definition</span>
+<p>When two or more simple salts are mixed together in a stoichiometric ratio and their aqueous solution is evaporated, crystals of a new compound are obtained. This new compound is known as a <b>molecular / addition compound</b>.</p></div>
+
+<p>For example: \(\text{Simple Salt A} + \text{Simple Salt B} \xrightarrow{\text{evaporate}} \text{Molecular / Addition Compound}\).</p>
+
+<div class="formula-box"><span class="box-label">Examples of Double Salts (Addition Compounds)</span>
+<p><b>(i) Carnallite:</b></p>
+\[ \text{KCl} + \text{MgCl}_2 + 6\text{H}_2\text{O} \longrightarrow \text{KCl}\cdot\text{MgCl}_2\cdot 6\text{H}_2\text{O} \quad (\text{Carnallite}) \]
+\[ \text{KCl}\cdot\text{MgCl}_2\cdot 6\text{H}_2\text{O} \xrightarrow{\text{H}_2\text{O}} \text{K}^+_{(aq)} + \text{Mg}^{2+}_{(aq)} + 3\text{Cl}^-_{(aq)} \]
+
+<p><b>(ii) Potash Alum:</b></p>
+\[ \text{K}_2\text{SO}_4 + \text{Al}_2(\text{SO}_4)_3 + 24\text{H}_2\text{O} \longrightarrow \text{K}_2\text{SO}_4\cdot\text{Al}_2(\text{SO}_4)_3\cdot 24\text{H}_2\text{O} \quad (\text{Potash Alum}) \]
+\[ \text{K}_2\text{SO}_4\cdot\text{Al}_2(\text{SO}_4)_3\cdot 24\text{H}_2\text{O} \xrightarrow{\text{H}_2\text{O}} 2\text{K}^+_{(aq)} + 2\text{Al}^{3+}_{(aq)} + 4\text{SO}_4^{2-}_{(aq)} \]
+
+<p><b>(iii) Mohr's Salt:</b></p>
+\[ \text{FeSO}_4 + (\text{NH}_4)_2\text{SO}_4 + 6\text{H}_2\text{O} \longrightarrow \text{FeSO}_4\cdot(\text{NH}_4)_2\text{SO}_4\cdot 6\text{H}_2\text{O} \quad (\text{Mohr's salt}) \]
+\[ \text{FeSO}_4\cdot(\text{NH}_4)_2\text{SO}_4\cdot 6\text{H}_2\text{O} \xrightarrow{\text{H}_2\text{O}} \text{Fe}^{2+}_{(aq)} + 2\text{NH}_4^+_{(aq)} + 2\text{SO}_4^{2-}_{(aq)} \]
+</div>
+
+<h3 id="double-salt-vs-complex">Double Salt vs Coordination Complex</h3>
+<p>Addition compounds are divided into two categories: <b>Double Salts</b> and <b>Coordination Complex Compounds</b>.</p>
+
+<table class="compare">
+<tr><th>Property</th><th>Double Salt</th><th>Coordination Complex Compound</th></tr>
+<tr><td><b>Stability</b></td><td>Stable in solid state only.</td><td>Stable in solid state as well as in aqueous medium.</td></tr>
+<tr><td><b>Dissociation in aqueous medium</b></td><td>Dissociates completely and gives tests for all constituent ions in aqueous medium.</td><td>Does not dissociate completely into simple ions; gives test only for ionisable counter-ions outside \([\,]\).</td></tr>
+<tr><td><b>Identity of ions</b></td><td>Loses identity of constituent ions in solution.</td><td>Retains identity of the complex ion in solid as well as aqueous state.</td></tr>
+</table>
+
+<h3 id="alum-isomorphism">Alum &amp; Phenomenon of Isomorphism</h3>
+<div class="formula-box"><span class="box-label">General Formula of Alum</span>
+\[ \text{M}_2\text{SO}_4\cdot\text{M}'_2(\text{SO}_4)_3\cdot 24\text{H}_2\text{O} \quad\text{or}\quad \text{M}\text{M}'(\text{SO}_4)_2\cdot 12\text{H}_2\text{O} \]
+<p>where \(\text{M}\) = monovalent cation (\(\text{Na}^+, \text{K}^+, \text{Rb}^+, \text{Cs}^+, \text{NH}_4^+, \text{Ag}^+, \text{Tl}^+\)) and \(\text{M}'\) = trivalent cation (\(\text{Al}^{3+}, \text{Cr}^{3+}, \text{Fe}^{3+}, \text{Co}^{3+}, \text{Mn}^{3+}\)).</p></div>
+
+<ul>
+<li><b>Potash Alum:</b> \(\text{K}_2\text{SO}_4\cdot\text{Al}_2(\text{SO}_4)_3\cdot 24\text{H}_2\text{O}\)</li>
+<li><b>Chrome Alum:</b> \(\text{K}_2\text{SO}_4\cdot\text{Cr}_2(\text{SO}_4)_3\cdot 24\text{H}_2\text{O}\)</li>
+<li><b>Ferric Alum:</b> \((\text{NH}_4)_2\text{SO}_4\cdot\text{Fe}_2(\text{SO}_4)_3\cdot 24\text{H}_2\text{O}\)</li>
+<li><b>In aqueous solution:</b> An alum dissociates as \(2[\text{M}(\text{H}_2\text{O})_6]^+ + 2[\text{M}'(\text{H}_2\text{O})_6]^{3+} + 4\text{SO}_4^{2-}\). Because \([\text{M}'(\text{H}_2\text{O})_6]^{3+}\) undergoes cationic hydrolysis, the <b>aqueous solution of alum is acidic in nature</b>.</li>
+<li><b>Alum shows the phenomenon of Isomorphism.</b></li>
+</ul>
+
+<div class="def-box"><span class="box-label">Isomorphism</span>
+<p>Compounds having similar crystalline structure are called <b>isomorphs</b>, and the phenomenon is known as <b>isomorphism</b>.</p>
+<p><b>Conditions for Isomorphism:</b></p>
+<ul>
+<li>Both salts must contain the same number of atoms/ions (similar formula type).</li>
+<li>Polarising power of cations and polarisability of anions should be comparable.</li>
+<li>Cations and anions should be isoelectronic or have the same shape and comparable radii (e.g., \(r_{\text{K}^+} \approx r_{\text{NH}_4^+}\), so \(\text{K}_2\text{SO}_4\) and \((\text{NH}_4)_2\text{SO}_4\) are isomorphous).</li>
+</ul></div>
+
+<ul>
+<li><b>Vitriols (Isomorphous with each other, but don't form alum):</b> \(\text{FeSO}_4\cdot 7\text{H}_2\text{O}\) (Green Vitriol), \(\text{ZnSO}_4\cdot 7\text{H}_2\text{O}\) (White Vitriol), \(\text{MgSO}_4\cdot 7\text{H}_2\text{O}\) (Epsom salt) don't form alum.</li>
+<li>\(\text{Na}_2\text{CO}_3\) and \(\text{Na}_2\text{SO}_3\) are <b>not isomorphs</b> (different shapes: \(\text{CO}_3^{2-}\) is trigonal planar while \(\text{SO}_3^{2-}\) is trigonal pyramidal).</li>
+</ul>
+
+<h3 id="fajan-polarisation">Polarising Power &amp; Tendency to Form Complexes</h3>
+<p>From Fajan's rule, <b>polarising power</b> \(\propto \dfrac{\text{Charge on cation } (Z^+)}{\text{Size of cation}}\) (and increases with poor shielding by \(d/f\)-orbitals).</p>
+<ul>
+<li><b>Higher tendency to form complex compounds:</b> <b>\(d\)-block metals</b> have a high tendency to form complexes due to smaller size, high nuclear charge (high polarising power), and presence of low-lying vacant \(d\)-orbitals.</li>
+<li><b>Lower tendency to form complex compounds:</b> <b>\(s\)-block elements</b> have a very low tendency due to large size, low polarising power, and absence of vacant \(d\)-orbitals. (However, \(\text{Be}^{2+}\) and \(\text{Mg}^{2+}\) form complex compounds due to small size and high polarising power).</li>
+<li><b>Order of polarising power / complexing tendency:</b>
+  <ul>
+    <li>Pseudo noble gas configuration \((18\text{e}^-)\) &gt; \((18+2)\text{e}^-\) configuration &gt; Noble gas configuration \((8\text{e}^-)\).</li>
+    <li>\(d\)-block cations &gt; \(p\)-block cations &gt; \(s\)-block cations.</li>
+  </ul>
+</li>
+</ul>
+</section>
+
+<!-- ===================== COORDINATION COMPOUNDS BASICS ===================== -->
+<section class="topic">
+<h2 id="coordination-compounds-basics">Coordination Compounds: Terminology &amp; Classification</h2>
+<div class="def-box"><span class="box-label">Definition</span>
+<p>Compounds which contain at least one coordinate covalent bond (\(\text{M}\leftarrow\text{L}\) bond) are called <b>coordination compounds</b>.</p>
+\[ \text{M} \text{ (Central Metal Atom/Ion)} + n\text{L} \text{ (Ligand)} \longrightarrow [\text{ML}_n] \]</div>
+
+<table class="compare">
+<tr><th>Component</th><th>Role &amp; Nature</th></tr>
+<tr><td><b>Central Metal Atom / Ion (CMA)</b></td><td>Acts as a <b>Lewis acid</b> (electron-pair acceptor) due to smaller size, high positive charge, and presence of vacant orbitals.</td></tr>
+<tr><td><b>Ligand (\(\text{L}\))</b></td><td>Neutral molecules or ions (usually anions, rarely cations) which donate a lone pair of electrons to the central metal atom/ion; acts as a <b>Lewis base</b>.</td></tr>
+</table>
+
+<h3 id="spheres-polyhedra">Coordination Sphere, Ionisation Sphere &amp; Polyhedra</h3>
+<ul>
+<li><b>Coordination Sphere:</b> The central metal atom/ion and the ligands attached to it are enclosed inside square brackets \([\,]\). It behaves as a single non-ionisable unit.</li>
+<li><b>Ionisation Sphere (Counter-ions):</b> The ionisable species written outside the square brackets \([\,]\) are known as counter-ions or the ionisation sphere.</li>
+<li><b>Coordination Polyhedron:</b> The spatial arrangement of the ligand atoms directly attached to the central atom/ion is known as the coordination polyhedron (e.g., octahedral, tetrahedral, square planar).</li>
+</ul>
+
+<div class="example"><div class="ex-h">Example · Schweizer's Reagent &amp; Ionisation Tests</div>
+<p class="ex-q">Identify the components and chemical tests for <b>Schweizer's Reagent</b> \([\text{Cu}(\text{NH}_3)_4]\text{SO}_4\) and \([\text{Co}(\text{NH}_3)_5\text{Cl}]\text{Br}_2\).</p>
+<div class="ex-s">
+<ul>
+<li><b>Schweizer's Reagent \([\text{Cu}(\text{NH}_3)_4]\text{SO}_4\):</b>
+  <ul>
+    <li>Central metal ion: \(\text{Cu}^{2+}\)</li>
+    <li>Ligand: \(\text{NH}_3\) (4 molecules)</li>
+    <li>Counter-ion (ionisation sphere): \(\text{SO}_4^{2-}\)</li>
+    <li><b>Test of \(\text{SO}_4^{2-}\) ion:</b> On adding \(\text{BaCl}_2\), a white precipitate of \(\text{BaSO}_4\) is formed. It does not give a test for \(\text{Cu}^{2+}\) or \(\text{NH}_3\).</li>
+  </ul>
+</li>
+<li><b>Halide tests with \(\text{AgNO}_3\):</b>
+  <ul>
+    <li>\([\text{Co}(\text{NH}_3)_5\text{Br}]\text{Cl} + \text{AgNO}_3 \longrightarrow \text{AgCl}\downarrow\) (white ppt; no \(\text{AgBr}\) ppt because \(\text{Br}^-\) is inside the coordination sphere).</li>
+    <li>\([\text{Co}(\text{NH}_3)_5\text{Cl}]\text{Br} + \text{AgNO}_3 \longrightarrow \text{AgBr}\downarrow\) (pale yellow ppt).</li>
+    <li>Free \(\text{I}^- + \text{AgNO}_3 \longrightarrow \text{AgI}\downarrow\) (dark yellow ppt).</li>
+  </ul>
+</li>
+</ul>
+<p class="ex-a">Only ions present in the ionisation sphere (outside \([\,]\)) give precipitation tests.</p></div></div>
+
+<h3 id="classification-complexes">Classification of Coordination Compounds</h3>
+<p><b>1. On the basis of type of ligands attached to CMA:</b></p>
+<table class="compare">
+<tr><th>Homoleptic Complex</th><th>Heteroleptic Complex</th></tr>
+<tr><td>Complex formed with only one (same) type of ligand.<br>Examples: \([\text{Cu}(\text{NH}_3)_4]^{2+}\), \([\text{Fe}(\text{CN})_6]^{4-}\)</td><td>Complex formed with more than one (different) type of ligands.<br>Examples: \([\text{Pt}(\text{NH}_3)_2\text{ClBr}]\), \([\text{Co}(\text{NH}_3)_4\text{Cl}_2]^+\)</td></tr>
+</table>
+
+<p><b>2. On the basis of charge present on the coordination sphere:</b></p>
+<ul>
+<li><b>Cationic Complex:</b> Coordination sphere carries a net positive charge, e.g., \([\text{Cu}(\text{NH}_3)_4]\text{SO}_4 \rightarrow [\text{Cu}(\text{NH}_3)_4]^{2+} + \text{SO}_4^{2-}\).</li>
+<li><b>Anionic Complex:</b> Coordination sphere carries a net negative charge, e.g., \(\text{K}_4[\text{Fe}(\text{CN})_6] \rightarrow 4\text{K}^+ + [\text{Fe}(\text{CN})_6]^{4-}\).</li>
+<li><b>Neutral Complex:</b> Coordination sphere carries zero net charge, e.g., \([\text{Fe}(\text{CO})_5]\), \([\text{Ni}(\text{CO})_4]\), \([\text{Pt}(\text{NH}_3)_2\text{Cl}_2]\).</li>
+<li><b>Ionic Complex (Complex Cation + Complex Anion):</b> Both cation and anion are complex spheres, e.g., \([\text{Pt}(\text{NH}_3)_4][\text{PtCl}_4]\).</li>
+</ul>
+
+<h3 id="perfect-imperfect-complex">Classification of Complex on the Basis of Dissociation</h3>
+<p>Whether a complex behaves as a <b>perfect complex</b> or an <b>imperfect complex</b> depends on its stability and the reagent used.</p>
+
+<div class="def-box"><span class="box-label">1. Perfect Complex</span>
+<p>A complex that undergoes negligible ionisation towards a given reagent (remains intact in solution) is called a <b>perfect complex</b>.</p>
+\[ \text{CuSO}_4 + 2\text{KCN} \longrightarrow \text{K}_2\text{SO}_4 + \text{Cu}(\text{CN})_2 \text{ (unstable)} \]
+\[ \text{Cu}(\text{CN})_2 \xrightarrow{\text{intramolecular redox}} \text{CuCN} + \tfrac{1}{2}(\text{CN})_2\uparrow \text{ (cyanogen gas)} \]
+\[ \text{CuCN} + 3\text{KCN} \longrightarrow \text{K}_3[\text{Cu}(\text{CN})_4] \]
+<p>Overall: \(\text{CuSO}_4 + 5\text{KCN (excess)} \longrightarrow \text{K}_2\text{SO}_4 + \text{K}_3[\text{Cu}(\text{CN})_4] + \tfrac{1}{2}(\text{CN})_2\).</p>
+<p>In solution: \(\text{K}_3[\text{Cu}(\text{CN})_4] \longrightarrow 3\text{K}^+ + [\text{Cu}(\text{CN})_4]^{3-}\). Because \([\text{Cu}(\text{CN})_4]^{3-}\) is very stable, the concentration of free \(\text{Cu}^+\) is extremely low, so passing \(\text{H}_2\text{S}\) gives <b>no precipitate</b>.</p></div>
+
+<div class="def-box"><span class="box-label">2. Imperfect Complex</span>
+<p>A relatively unstable complex that undergoes dissociation in the presence of certain reagents is called an <b>imperfect complex</b>.</p>
+\[ \text{CdSO}_4 + 2\text{KCN} \longrightarrow \text{K}_2\text{SO}_4 + \text{Cd}(\text{CN})_2 \]
+\[ \text{Cd}(\text{CN})_2 + 2\text{KCN} \longrightarrow \text{K}_2[\text{Cd}(\text{CN})_4] \]
+<p>In solution: \(\text{K}_2[\text{Cd}(\text{CN})_4] \longrightarrow 2\text{K}^+ + [\text{Cd}(\text{CN})_4]^{2-}\), and \([\text{Cd}(\text{CN})_4]^{2-} \rightleftharpoons \text{Cd}^{2+} + 4\text{CN}^-\). On passing \(\text{H}_2\text{S}\), \(\text{Cd}^{2+} + \text{H}_2\text{S} \longrightarrow \text{CdS}\downarrow\) (<b>yellow ppt</b>).</p></div>
+
+<div class="note-box"><span class="box-label">Note · Reagent Decides Perfect vs Imperfect</span>
+<p>An imperfect complex undergoing 100% dissociation behaves like a double salt. The <b>reagent decides</b> whether a complex is perfect or imperfect:</p>
+<ul>
+<li>\([\text{Ag}(\text{NH}_3)_2]^+ + \text{KCl} \longrightarrow\) No ppt (acts as a <b>perfect complex</b> towards \(\text{Cl}^-\))</li>
+<li>\([\text{Ag}(\text{NH}_3)_2]^+ + \text{excess KBr} \longrightarrow \text{AgBr}\downarrow\) (pale yellow ppt; acts as an <b>imperfect complex</b>)</li>
+<li>\([\text{Ag}(\text{NH}_3)_2]^+ + \text{excess KI} \longrightarrow \text{AgI}\downarrow\) (dark yellow ppt; acts as an <b>imperfect complex</b>)</li>
+</ul>
+<p><b>Exam Trap:</b> \(\text{CuSO}_4\) reacts with excess \(\text{KCN}\) to give \([\text{Cu}(\text{CN})_4]^{3-}\) (with \(\text{Cu}\) in \(+1\) state, <i>not</i> \([\text{Cu}(\text{CN})_4]^{2-}\)).</p></div>
+</section>
+
+<!-- ===================== CLASSIFICATION OF LIGANDS ===================== -->
+<section class="topic">
+<h2 id="ligands">Classification of Ligands</h2>
+<p><b>Denticity:</b> The number of electron-pair donating sites (donor atoms) in a single ligand molecule/ion that bind to the central metal atom is called its <b>denticity</b>.</p>
+
+<h3 id="monodentate-ligands">1. Monodentate Ligands (Denticity = 1)</h3>
+<p><b>(A) Neutral Monodentate Ligands:</b></p>
+<table class="compare">
+<tr><th>Formula</th><th>IUPAC Ligand Name</th><th>Donor Atom</th><th>Formula</th><th>IUPAC Ligand Name</th><th>Donor Atom</th></tr>
+<tr><td>\(\text{H}_2\text{O}\)</td><td>aqua</td><td>\(\text{O}\)</td><td>\(\text{NH}_2\text{CONH}_2\)</td><td>urea</td><td>\(\text{O}\) (or \(\text{N}\))</td></tr>
+<tr><td>\(\text{NH}_3\)</td><td>ammine</td><td>\(\text{N}\)</td><td>\(\text{CH}_3\text{NH}_2\)</td><td>methylamine</td><td>\(\text{N}\)</td></tr>
+<tr><td>\(\text{CO}\)</td><td>carbonyl</td><td>\(\text{C}\)</td><td>\((\text{CH}_3)_2\text{O}\)</td><td>dimethylether</td><td>\(\text{O}\)</td></tr>
+<tr><td>\(\text{NO}\)</td><td>nitrosyl</td><td>\(\text{N}\)</td><td>\((\text{CH}_3)_2\text{SO}\) (DMSO)</td><td>dimethylsulphoxide</td><td>\(\text{O}\) / \(\text{S}\)</td></tr>
+<tr><td>\(\text{CS}\)</td><td>thiocarbonyl</td><td>\(\text{C}\)</td><td>\(\text{NH}_2\text{OH}\)</td><td>hydroxylamine</td><td>\(\text{N}\)</td></tr>
+<tr><td>\(\text{NS}\)</td><td>thionitrosyl</td><td>\(\text{N}\)</td><td>\(\text{NH}_2\text{–NH}_2\)</td><td>hydrazine</td><td>\(\text{N}\) (one site)</td></tr>
+<tr><td>\(\text{PH}_3\)</td><td>phosphine</td><td>\(\text{P}\)</td><td>\(\text{PPh}_3\)</td><td>triphenylphosphine</td><td>\(\text{P}\)</td></tr>
+</table>
+
+<p><b>(B) Cationic Monodentate Ligands (Suffix: <i>-ium</i>):</b></p>
+<ul>
+<li>\(\text{O}_2^+\) : oxygenium</li>
+<li>\(\text{NO}^+\) : nitrosonium / nitrosylium</li>
+<li>\(\text{NO}_2^+\) : nitronium</li>
+<li>\(\text{H}_2\text{N–NH}_3^+\) : hydrazinium</li>
+</ul>
+
+<p><b>(C) Anionic Monodentate Ligands (Ending <i>-ide</i> \(\rightarrow\) <i>-ido</i> / <i>-o</i>; <i>-ite</i> \(\rightarrow\) <i>-ito</i>; <i>-ate</i> \(\rightarrow\) <i>-ato</i>):</b></p>
+<table class="compare">
+<tr><th>Formula</th><th>Ligand Name</th><th>Formula</th><th>Ligand Name</th></tr>
+<tr><td>\(\text{X}^-\) (\(\text{F}^-, \text{Cl}^-, \text{Br}^-, \text{I}^-\))</td><td>halido (fluoro, chloro, bromo, iodo)</td><td>\(\text{SO}_4^{2-}\)</td><td>sulphato</td></tr>
+<tr><td>\(\text{H}^-\)</td><td>hydrido</td><td>\(\text{SO}_3^{2-}\)</td><td>sulphito</td></tr>
+<tr><td>\(\text{OH}^-\)</td><td>hydroxido / hydroxo</td><td>\(\text{S}^{2-}\)</td><td>sulphido</td></tr>
+<tr><td>\(\text{O}^{2-}\)</td><td>oxido / oxo</td><td>\(\text{N}^{3-}\)</td><td>nitrido</td></tr>
+<tr><td>\(\text{O}_2^{2-}\)</td><td>peroxido / peroxo (diamagnetic)</td><td>\(\text{CO}_3^{2-}\)</td><td>carbonato</td></tr>
+<tr><td>\(\text{O}_2^-\)</td><td>superoxido / superoxo (paramagnetic)</td><td>\(\text{CH}_3\text{COO}^-\)</td><td>acetato</td></tr>
+<tr><td>\(\text{CN}^-\)</td><td>cyanido / cyano</td><td>\(\text{N}_3^-\)</td><td>azido</td></tr>
+<tr><td>\(\text{SCN}^-\) / \(\text{NCS}^-\)</td><td>thiocyanato-S / thiocyanato-N</td><td>\(\text{NO}_2^-\) / \(\text{ONO}^-\)</td><td>nitro / nitrito-O</td></tr>
+<tr><td>\(\text{NH}_2^-\)</td><td>amido</td><td>\(\text{NH}^{2-}\)</td><td>imido</td></tr>
+</table>
+
+<div class="note-box"><span class="box-label">Species That Are NOT Ligands</span>
+<p>\(\text{CH}_4\), \(\text{H}_3\text{O}^+\), and \(\text{NH}_4^+\) cannot act as ligands because they have no lone pair of electrons to donate. Also, <b>\(\text{NH}_3\) does not form complex compounds in acidic medium</b> because it undergoes protonation to form \(\text{NH}_4^+\).</p></div>
+
+<h3 id="bidentate-ligands">2. Bidentate Ligands (Denticity = 2)</h3>
+<p>Bidentate ligands are classified into <b>Symmetrical Bidentate</b> (both donor atoms are identical) and <b>Unsymmetrical Bidentate</b> (the two donor atoms are different).</p>
+
+<p><b>(A) Symmetrical Bidentate Ligands:</b></p>
+<ul>
+<li><b>en</b> (ethylenediamine / ethane-1,2-diamine): \(\text{H}_2\text{N–CH}_2\text{–CH}_2\text{–NH}_2\) \(\rightarrow\) forms a <b>5-membered</b> chelate ring with metal \(\text{M}\).</li>
+<li><b>pn</b> (propylenediamine / propane-1,2-diamine): \(\text{H}_2\text{N–CH}_2\text{–CH(CH}_3\text{)–NH}_2\) \(\rightarrow\) forms a <b>5-membered</b> ring.</li>
+<li><b>tn</b> (trimethylenediamine / propane-1,3-diamine): \(\text{H}_2\text{N–CH}_2\text{–CH}_2\text{–CH}_2\text{–NH}_2\) \(\rightarrow\) forms a <b>6-membered</b> ring.</li>
+<li><b>bn</b> (butylenediamine): forms a chelate ring with \(\text{M}\).</li>
+<li><b>\(\text{ox}^{2-}\)</b> (oxalato, \(\text{C}_2\text{O}_4^{2-}\)): \(\text{O}^-\text{–C(=O)–C(=O)–O}^-\) \(\rightarrow\) forms a <b>5-membered</b> ring.</li>
+<li><b>dipy / bipy</b> (2,2'-dipyridyl / bipyridine): neutral \(\text{N,N}\)-donor \(\rightarrow\) forms a <b>5-membered</b> ring.</li>
+<li><b>phen</b> (1,10-phenanthroline / orthophenanthroline): neutral \(\text{N,N}\)-donor \(\rightarrow\) forms a <b>5-membered</b> ring.</li>
+<li><b>\(\text{dmg}^-\)</b> (dimethylglyoximato): \(\text{CH}_3\text{–C(=NOH)–C(=NO}^-\text{)–CH}_3\) \(\rightarrow\) forms a <b>5-membered</b> ring (charge \(-1\)).</li>
+<li><b>\(\text{acac}^-\)</b> (acetylacetonato): \(\text{CH}_3\text{–C(=O)–CH=C(O}^-\text{)–CH}_3\) \(\rightarrow\) forms a <b>6-membered</b> ring (charge \(-1\)).</li>
+</ul>
+
+<p><b>(B) Unsymmetrical Bidentate Ligands:</b></p>
+<ul>
+<li><b>\(\text{gly}^-\)</b> (glycinato): \(\text{H}_2\text{N–CH}_2\text{–COO}^-\) (\(\text{N}\) and \(\text{O}\) donors) \(\rightarrow\) forms a <b>5-membered</b> ring.</li>
+<li><b>oxine / 8-hydroxyquinolinato:</b> \(\text{N}\) and \(\text{O}^-\) donors \(\rightarrow\) forms a <b>5-membered</b> ring.</li>
+</ul>
+
+<figure class="fig">
+<svg viewBox="0 0 640 160" role="img" aria-label="Chelate rings of en, oxalato, and glycinato">
+  <!-- en -->
+  <text x="105" y="85" class="s-txt" font-weight="bold">M</text>
+  <text x="55" y="55" class="s-txt">NH₂</text>
+  <text x="55" y="115" class="s-txt">NH₂</text>
+  <text x="15" y="55" class="s-txt">CH₂</text>
+  <text x="15" y="115" class="s-txt">CH₂</text>
+  <path d="M82 52 L102 74" class="s-line ar"/>
+  <path d="M82 108 L102 86" class="s-line ar"/>
+  <path d="M52 50 H38 V110 H52" class="s-thin"/>
+  <text x="20" y="145" class="s-txt">en (5-membered, sym)</text>
+
+  <!-- oxalato -->
+  <text x="315" y="85" class="s-txt" font-weight="bold">M</text>
+  <text x="265" y="55" class="s-txt">O⁻</text>
+  <text x="265" y="115" class="s-txt">O⁻</text>
+  <text x="215" y="55" class="s-txt">C=O</text>
+  <text x="215" y="115" class="s-txt">C=O</text>
+  <path d="M285 52 L312 74" class="s-line ar"/>
+  <path d="M285 108 L312 86" class="s-line ar"/>
+  <path d="M262 50 H245 M262 110 H245 M228 60 V102" class="s-thin"/>
+  <text x="225" y="145" class="s-txt">ox²⁻ (5-membered, sym)</text>
+
+  <!-- glycinato -->
+  <text x="535" y="85" class="s-txt" font-weight="bold">M</text>
+  <text x="480" y="55" class="s-txt">NH₂</text>
+  <text x="485" y="115" class="s-txt">O⁻</text>
+  <text x="435" y="55" class="s-txt">CH₂</text>
+  <text x="430" y="115" class="s-txt">C=O</text>
+  <path d="M506 52 L532 74" class="s-line ar"/>
+  <path d="M506 108 L532 86" class="s-line ar"/>
+  <path d="M476 50 H460 M482 110 H462 M446 60 V102" class="s-thin"/>
+  <text x="435" y="145" class="s-txt">gly⁻ (5-membered, unsym)</text>
+</svg>
+<figcaption>Chelate ring formation in symmetrical (en, ox²⁻) and unsymmetrical (gly⁻) bidentate ligands.</figcaption>
+</figure>
+
+<h3 id="polydentate-ligands">3. Polydentate Ligands (Denticity &ge; 3)</h3>
+<table class="compare">
+<tr><th>Ligand</th><th>Full Name &amp; Structure</th><th>Denticity</th><th>Donor Sites</th></tr>
+<tr><td><b>dien</b></td><td>Diethylenetriamine: \(\text{H}_2\text{N–CH}_2\text{CH}_2\text{–NH–CH}_2\text{CH}_2\text{–NH}_2\)</td><td>Tridentate (3)</td><td>\(3\,\text{N}\)</td></tr>
+<tr><td><b>iminodiacetato</b></td><td>\(\text{HN(CH}_2\text{COO}^-)_2\)</td><td>Tridentate (3)</td><td>\(1\,\text{N} + 2\,\text{O}^-\)</td></tr>
+<tr><td><b>trien</b></td><td>Triethylenetetraamine: \(\text{H}_2\text{N–(CH}_2\text{CH}_2\text{NH)}_2\text{–CH}_2\text{CH}_2\text{NH}_2\)</td><td>Tetradentate (4)</td><td>\(4\,\text{N}\)</td></tr>
+<tr><td><b>\(\text{NTA}^{3-}\)</b></td><td>Nitrilotriacetato: \(\text{N(CH}_2\text{COO}^-)_3\)</td><td>Tetradentate (4)</td><td>\(1\,\text{N} + 3\,\text{O}^-\)</td></tr>
+<tr><td><b>\(\text{EDTA}^{3-}\)</b></td><td>Ethylenediaminetriacetato ion</td><td>Pentadentate (5)</td><td>\(2\,\text{N} + 3\,\text{O}^-\)</td></tr>
+<tr><td><b>\(\text{EDTA}^{4-}\)</b></td><td>Ethylenediaminetetraacetato ion: \((^-\text{OOCCH}_2)_2\text{N–CH}_2\text{CH}_2\text{–N(CH}_2\text{COO}^-)_2\)</td><td>Hexadentate (6)</td><td>\(2\,\text{N} + 4\,\text{O}^-\) (5 five-membered rings)</td></tr>
+</table>
+
+<p><b>Applications of \(\text{EDTA}^{4-}\):</b></p>
+<ul>
+<li><b>Estimation and removal of hardness of water</b> (\(\text{Mg}^{2+} / \text{Ca}^{2+}\)): \(\text{M}^{2+} + \text{EDTA}^{4-} \longrightarrow [\text{M(EDTA)}]^{2-}\) (soluble stable complex).</li>
+<li><b>Removal of lead poisoning:</b> \(\text{Pb}^{2+} + [\text{Ca(EDTA)}]^{2-} \longrightarrow [\text{Pb(EDTA)}]^{2-} + \text{Ca}^{2+}\).</li>
+</ul>
+
+<h3 id="flexidentate-chelating-ambidentate">4. Flexidentate, Chelating &amp; Ambidentate Ligands</h3>
+<div class="def-box"><span class="box-label">Flexidentate Ligands</span>
+<p>Ligands having <b>variable denticity</b> depending on the central metal ion and reaction conditions are called <b>flexidentate ligands</b>. Metal ions with high polarising power favour higher coordination numbers and thus make flexidentate ligands act with higher denticity.</p>
+<ul>
+<li><b>\(\text{SO}_4^{2-}\):</b> Acts as monodentate in \([\text{Co}(\text{NH}_3)_5\text{SO}_4]^+\) (\(\text{CN}=6\)) and bidentate in \([\text{Co}(\text{NH}_3)_4\text{SO}_4]^+\) (\(\text{CN}=6\)).</li>
+<li><b>\(\text{CO}_3^{2-}\), \(\text{CH}_3\text{COO}^-\), \(\text{NO}_3^-\), \(\text{EDTA}^{4-}\)</b> (can show denticity 4, 5, or 6).</li>
+</ul></div>
+
+<div class="note-box"><span class="box-label">Thiosulphate (\(\text{S}_2\text{O}_3^{2-}\)) Is NOT Flexidentate</span>
+<p>Thiosulphate (\(\text{S}_2\text{O}_3^{2-}\)) is <b>not</b> a flexidentate ligand; it is an <b>ambidentate ligand</b> because the donor atom changes (\(\text{S}\)-donor vs \(\text{O}\)-donor), whereas its denticity remains 1.</p></div>
+
+<div class="def-box"><span class="box-label">Chelating Ligands &amp; Chelate Effect</span>
+<p>When a bidentate or polydentate ligand uses two or more donor sites to bind a single central metal atom and forms a strain-free ring (usually 5- or 6-membered), it is called a <b>chelating ligand</b> and the ring is a <b>chelate ring</b>.</p>
+<p><b>Chelate Effect:</b> Complexes formed by chelating ligands are generally much more stable than complexes formed by analogous monodentate ligands. As the <b>number of chelate rings increases, stability increases</b>:</p>
+\[ [\text{Co}(\text{NH}_3)_6]^{3+} \text{ (0 rings)} < [\text{Co}(\text{en})_3]^{3+} \text{ (3 five-membered rings)} < [\text{Co}(\text{dien})_2]^{3+} \text{ (4 five-membered rings)} \]
+<p>Also, 5-membered chelate rings are generally more stable than 6-membered rings (except when \(\pi\)-delocalisation occurs as in \(\text{acac}^-\)): \([\text{Co}(\text{en})_3]^{3+} > [\text{Co}(\text{tn})_3]^{3+}\).</p></div>
+
+<div class="def-box"><span class="box-label">Ambidentate Ligands</span>
+<p>Monodentate ligands having more than one different donating site, which can donate a lone pair to the central metal atom through <b>only one site at a time</b>, are called <b>ambidentate ligands</b>. (The donor atoms must be different.)</p></div>
+
+<table class="compare">
+<tr><th>Linkage 1</th><th>Linkage 2</th><th>Quality as Ambidentate Ligand</th></tr>
+<tr><td>\(\text{M}\leftarrow\text{CN}\) (cyanido / cyano-C)</td><td>\(\text{M}\leftarrow\text{NC}\) (isocyanido / cyano-N)</td><td>Poor ambidentate (\(\Delta\text{EN}\) between C and N is small)</td></tr>
+<tr><td>\(\text{M}\leftarrow\text{NO}_2\) (nitro / nitrito-N)</td><td>\(\text{M}\leftarrow\text{ONO}\) (nitrito / nitrito-O)</td><td>Good ambidentate (\(\Delta\text{EN}\) between N and O is large)</td></tr>
+<tr><td>\(\text{M}\leftarrow\text{SCN}\) (thiocyanato / thiocyanato-S)</td><td>\(\text{M}\leftarrow\text{NCS}\) (isothiocyanato / thiocyanato-N)</td><td>Good ambidentate (\(\Delta\text{EN}\) between S and N is large)</td></tr>
+<tr><td>\(\text{M}\leftarrow\text{OCN}\) (cyanato-O)</td><td>\(\text{M}\leftarrow\text{NCO}\) (isocyanato / cyanato-N)</td><td>Good ambidentate (\(\Delta\text{EN}\) between O and N is large)</td></tr>
+</table>
+
+<p><b>Note:</b> \(\text{CO}\) is <b>not</b> an ambidentate ligand (it always coordinates through C in mononuclear complexes). For a good ambidentate monodentate ligand, the electronegativity difference (\(\Delta\text{EN}\)) between the two donor atoms should be large.</p>
+
+<div class="example"><div class="ex-h">Question · Counting Linkages in \([\text{Co}(\text{EDTA})]^-\)</div>
+<p class="ex-q">In the complex \([\text{Co}(\text{EDTA})]^-\), find the oxidation state of Co, number of chelate rings, number of \(\text{N–M–O}\) linkages, and number of \(\text{O–M–O}\) linkages.</p>
+<div class="ex-s">
+<ul>
+<li>Oxidation state of Co: \(x + (-4) = -1 \Rightarrow x = +3\).</li>
+<li>Number of chelate rings = \(5\) (all 5-membered).</li>
+<li>Since \(\text{EDTA}^{4-}\) has \(2\,\text{N}\) and \(4\,\text{O}\) donor atoms coordinated to \(\text{Co}^{3+}\):
+  <ul>
+    <li>Number of \(\text{N–M–O}\) angles/linkages \(= 2 \times 4 = 8\).</li>
+    <li>Number of \(\text{O–M–O}\) angles/linkages \(= {}^4C_2 = 6\).</li>
+  </ul>
+</li>
+</ul>
+<p class="ex-a">Answer: OS = \(+3\); 5 chelate rings; 8 \(\text{N–M–O}\) linkages; 6 \(\text{O–M–O}\) linkages.</p></div></div>
+
+<h3 id="bridging-ligands">5. Bridging Ligands (Multinuclear Complexes)</h3>
+<p>Ligands having more than one lone pair of electrons (e.g., \(\text{X}^-, \text{OH}^-, \text{NH}_2^-, \text{NH}^{2-}, \text{O}^{2-}, \text{O}_2^{2-}, \text{CO}, \text{SO}_4^{2-}\)) can bind simultaneously to two or more central metal atoms, forming a bridge between them. Complexes formed by bridging ligands are called <b>bridging complexes</b> or <b>multinuclear complexes</b> (denoted by the prefix \(\mu\text{-}\)).</p>
+
+<h3 id="classical-nonclassical">6. Classical &amp; Non-Classical Ligands (On Basis of Donating &amp; Accepting Tendency)</h3>
+<table class="compare">
+<tr><th>Property</th><th>Classical Ligands (\(\sigma\)-donor only)</th><th>Non-Classical Ligands (\(\sigma\)-donor &amp; \(\pi\)-acceptor)</th></tr>
+<tr><td><b>Electron flow</b></td><td>Unidirectional flow of electrons (\(\text{L} \rightarrow \text{M}\)) through a \(\sigma\)-coordinate bond only.</td><td>Bidirectional flow: donates \(\sigma\)-electron pair (\(\text{L} \rightarrow \text{M}\)) and simultaneously accepts \(\pi\)-electron density from filled metal \(d\)-orbitals into vacant \(\pi^*\) or \(d\)-orbitals (\(\text{M} \rightarrow \text{L}\)).</td></tr>
+<tr><td><b>Examples</b></td><td>\(2^{\text{nd}}\) period elements without \(\pi\)-bonds: \(\text{NH}_3, \text{NH}_2^-, \text{NH}^{2-}, \text{F}^-, \text{O}^{2-}, \text{OH}^-, \text{H}_2\text{O}\).</td><td>\(\text{CO}, \text{NO}, \text{CN}^-, \text{NC}^-, \text{PF}_3, \text{PR}_3, \text{AsH}_3, \text{PH}_3, \text{C}_2\text{H}_4, \text{C}_5\text{H}_5^-\).</td></tr>
+</table>
+
+<p><b>Hapticity (\(\eta^x\)):</b> The number of contiguous carbon atoms of a \(\pi\)-ligand directly coordinated/delocalised to the central metal atom, e.g., cyclopentadienyl (\(\text{C}_5\text{H}_5^-\)) shows \(\eta^1, \eta^3, \eta^5\).</p>
+<p><b>Note on \(\text{CuSO}_4\cdot 5\text{H}_2\text{O}\):</b> Written structurally as \([\text{Cu}(\text{H}_2\text{O})_4]\text{SO}_4\cdot\text{H}_2\text{O}\). Four \(\text{H}_2\text{O}\) molecules are coordinated to \(\text{Cu}^{2+}\) in a square plane, while the 5th \(\text{H}_2\text{O}\) molecule is hydrogen-bonded between coordinated \(\text{H}_2\text{O}\) and \(\text{SO}_4^{2-}\) ions.</p>
+</section>
+
+<!-- ===================== ADVANCED MOT ===================== -->
+<section class="topic">
+<h2 id="advanced-mot">Advanced MOT (s–p Mixing &amp; CO/NO Ligands)</h2>
+
+<h3 id="gerade-ungerade-mixing">Gerade / Ungerade Symmetry &amp; s–p Mixing</h3>
+<table class="compare">
+<tr><th>Symmetry Label</th><th>Centre of Symmetry (COS)</th><th>Number of Nodal Planes</th><th>Molecular Orbitals</th></tr>
+<tr><td><b>gerade (g)</b></td><td>Present</td><td>Even (\(0, 2, \dots\))</td><td>\(\sigma_{1s}, \sigma_{2s}, \sigma_{2p_z}, \pi^*_{2p_x}, \pi^*_{2p_y}\)</td></tr>
+<tr><td><b>ungerade (u)</b></td><td>Absent</td><td>Odd (\(1, 3, \dots\))</td><td>\(\sigma^*_{1s}, \sigma^*_{2s}, \sigma^*_{2p_z}, \pi_{2p_x}, \pi_{2p_y}\)</td></tr>
+</table>
+
+<p><b>Condition for s–p mixing:</b> In diatomic molecules up to \(\text{N}_2\) (\(\text{B}_2, \text{C}_2, \text{N}_2\), i.e., \(\le 14\text{e}^-\)), the energy gap between \(2s\) and \(2p\) atomic orbitals is small, so \(\sigma_{2s}\) and \(\sigma_{2p_z}\) (both <i>gerade</i>) and \(\sigma^*_{2s}\) and \(\sigma^*_{2p_z}\) (both <i>ungerade</i>) undergo <b>s–p mixing</b>. As a result, \(\sigma_{2p_z}\) is pushed higher in energy than \(\pi_{2p_x}, \pi_{2p_y}\).</p>
+
+<figure class="fig">
+<svg viewBox="0 0 640 260" role="img" aria-label="Molecular orbital energy diagram before and after s-p mixing">
+  <!-- Without s-p mixing -->
+  <text x="65" y="20" class="s-txt" font-weight="bold">Without s–p mixing (&gt; 14 e⁻, e.g. O₂)</text>
+  <line x1="115" y1="45" x2="175" y2="45" class="s-line"/><text x="182" y="49" class="s-txt">σ*2pz (u)</text>
+  <line x1="95" y1="80" x2="135" y2="80" class="s-line"/><line x1="155" y1="80" x2="195" y2="80" class="s-line"/><text x="202" y="84" class="s-txt">π*2px, π*2py (g)</text>
+  <line x1="95" y1="120" x2="135" y2="120" class="s-line"/><line x1="155" y1="120" x2="195" y2="120" class="s-line"/><text x="202" y="124" class="s-txt">π2px, π2py (u)</text>
+  <line x1="115" y1="155" x2="175" y2="155" class="s-line"/><text x="182" y="159" class="s-txt">σ2pz (g)</text>
+  <line x1="115" y1="195" x2="175" y2="195" class="s-line"/><text x="182" y="199" class="s-txt">σ*2s (u)</text>
+  <line x1="115" y1="235" x2="175" y2="235" class="s-line"/><text x="182" y="239" class="s-txt">σ2s (g)</text>
+
+  <!-- Divider -->
+  <line x1="320" y1="15" x2="320" y2="250" class="s-dash"/>
+
+  <!-- With s-p mixing -->
+  <text x="375" y="20" class="s-txt" font-weight="bold">After s–p mixing (≤ 14 e⁻, e.g. B₂, C₂, N₂)</text>
+  <line x1="425" y1="45" x2="485" y2="45" class="s-line"/><text x="492" y="49" class="s-txt">σ*2pz (u)</text>
+  <line x1="405" y1="80" x2="445" y2="80" class="s-line"/><line x1="465" y1="80" x2="505" y2="80" class="s-line"/><text x="512" y="84" class="s-txt">π*2px, π*2py (g)</text>
+  <line x1="425" y1="115" x2="485" y2="115" class="s-curve"/><text x="492" y="119" class="s-txt">σ2pz (g) [raised]</text>
+  <line x1="405" y1="150" x2="445" y2="150" class="s-line"/><line x1="465" y1="150" x2="505" y2="150" class="s-line"/><text x="512" y="154" class="s-txt">π2px, π2py (u)</text>
+  <line x1="425" y1="195" x2="485" y2="195" class="s-line"/><text x="492" y="199" class="s-txt">σ*2s (u)</text>
+  <line x1="425" y1="240" x2="485" y2="240" class="s-curve"/><text x="492" y="244" class="s-txt">σ2s (g) [lowered]</text>
+</svg>
+<figcaption>Effect of s–p mixing: σ2pz rises above π2px, π2py in B₂, C₂, and N₂.</figcaption>
+</figure>
+
+<h3 id="co-no-mo-diagrams">MO Insights for CO, NO &amp; O₂ Species</h3>
+<ul>
+<li><b>Carbon Monoxide (\(\text{CO}\), \(14\text{e}^-\), \(\text{BO} = 3\)):</b> Because Oxygen is more electronegative than Carbon, its atomic orbitals lie lower in energy. Due to \(s\text{–}p\) mixing on Carbon, the <b>HOMO of \(\text{CO}\) is a slightly antibonding / non-bonding \(\sigma^*_{2s}\) orbital localised mainly on Carbon</b>. Therefore, when \(\text{CO}\) ionises to \(\text{CO}^+\), an electron is removed from this slightly antibonding HOMO, so the <b>bond order increases from \(3.0\) to \(3.5\)</b> and bond length decreases! Moreover, the \(\sigma\)-lone pair is on C, making C the donor atom in metal carbonyls, while the vacant \(\pi^*_{2p}\) LUMO accepts back-donated \(d_\pi\) electrons from the metal.</li>
+<li><b>Nitric Oxide (\(\text{NO}\), \(15\text{e}^-\), \(\text{BO} = 2.5\), paramagnetic):</b> Contains 1 unpaired electron in \(\pi^*_{2p}\). Removal of this \(\pi^*\) electron forms \(\text{NO}^+\) (\(\text{BO} = 3.0\), diamagnetic), which acts as a \(3\text{e}^-\) donor in nitrosyl complexes.</li>
+<li><b>Dioxygen species:</b> \(\text{O}_2\) (\(16\text{e}^-\), \(\text{BO}=2\), paramagnetic), \(\text{O}_2^-\) superoxide (\(17\text{e}^-\), \(\text{BO}=1.5\), paramagnetic), \(\text{O}_2^{2-}\) peroxide (\(18\text{e}^-\), \(\text{BO}=1\), diamagnetic).</li>
+</ul>
+</section>
+
+<!-- ===================== COORDINATION NUMBER ===================== -->
+<section class="topic">
+<h2 id="coordination-number">Coordination Number (CN)</h2>
+<div class="formula-box"><span class="box-label">Formula</span>
+\[ \text{CN} = \text{Number of ligands} \times \text{Denticity} \]
+<p>Coordination number equals the total number of \(\sigma\)-coordinate bonds formed by the ligands with the central metal atom/ion. Generally, \(\text{CN} \propto \text{Oxidation State of CMA}\) and decreases with bulky ligands.</p></div>
+
+<ul>
+<li><b>VLCN (Very Low CN = 2–4):</b> Generally monovalent \(d^{10}\) cations show \(\text{CN} = 2\text{–}4\): \(\text{Cu}^+\), \(\text{Ag}^+\) (always 2 with \(\text{NH}_3, \text{CN}^-\)), \(\text{Au}^+\).</li>
+<li><b>LCN (Low CN = 4–6):</b> Generally divalent \(3d\) cations show \(\text{CN} = 4\text{–}6\): \(\text{V}^{2+}, \text{Cr}^{2+}, \text{Mn}^{2+}, \text{Fe}^{2+}, \text{Co}^{2+}, \text{Ni}^{2+}, \text{Cu}^{2+}\) (\(\text{CN}=4,6\)), \(\text{Zn}^{2+}\) (always 4), \(\text{Cd}^{2+}\) (\(4,6\)). Note: \(\text{Pd}^{2+}, \text{Pt}^{2+}\) show \(\text{CN}=4\); \(\text{Pd}^{4+}, \text{Pt}^{4+}\) show \(\text{CN}=6\).</li>
+<li><b>Trivalent Cations (\(\text{CN} = 6\) or higher):</b> \(\text{Sc}^{3+}, \text{Ti}^{3+}, \text{V}^{3+}, \text{Cr}^{3+}, \text{Mn}^{3+}, \text{Fe}^{3+}, \text{Co}^{3+}, \text{Ru}^{3+}, \text{Rh}^{3+}\); \(\text{Al}^{3+}, \text{Au}^{3+}\) show \(\text{CN}=4,6\) (e.g., \(\text{Al} + \text{NaOH} \rightarrow \text{Na}[\text{Al(OH)}_4]\) has \(\text{CN}=4\), whereas \(\text{Al}_2\text{Cl}_6 + \text{H}_2\text{O} \rightarrow [\text{Al(H}_2\text{O)}_6]^{3+} + 3\text{Cl}^-\) has \(\text{CN}=6\)).</li>
+<li><b>HCN (High CN = 8–14):</b> Shown by \(4d/5d\) metals in high oxidation states and inner transition elements (lanthanides &amp; actinides).</li>
+<li><b>Discovery of Noble Gas Compound (Neil Bartlett, 1962):</b> Because the first ionisation enthalpy of \(\text{O}_2\) (\(1175\text{ kJ/mol}\)) is nearly identical to that of \(\text{Xe}\) (\(1170\text{ kJ/mol}\)), Bartlett reacted \(\text{Xe}\) with \(\text{PtF}_6\) to obtain the first noble gas compound \(\text{Xe}^+[\text{PtF}_6]^-\) (red solid), analogous to \(\text{O}_2^+[\text{PtF}_6]^-\).</li>
+</ul>
+</section>
+
+<!-- ===================== IUPAC NOMENCLATURE ===================== -->
+<section class="topic">
+<h2 id="iupac-nomenclature">IUPAC Nomenclature of Coordination Compounds</h2>
+
+<h3 id="nomenclature-rules">Rules for Naming Complexes</h3>
+<ol>
+<li><b>Order of ions:</b> Cationic part is named first, followed by the anionic part (just like simple ionic salts).</li>
+<li><b>Naming the coordination sphere (written as one continuous word):</b>
+  <ul>
+    <li>Name the <b>ligands first in alphabetical order</b> (ignoring numerical prefixes like <i>di, tri, tetra</i> when alphabetising), followed by the <b>central metal atom/ion</b>, followed immediately by its <b>oxidation state in Roman numerals in parentheses</b>, e.g., \(\text{(II)}\), \(\text{(III)}\), \(\text{(0)}\).</li>
+    <li><b>Numerical prefixes for ligands:</b>
+      <ul>
+        <li>Simple monodentate ligands: <i>di-, tri-, tetra-, penta-, hexa-</i>.</li>
+        <li>Polydentate ligands or ligands already containing a numerical prefix (e.g., ethylenediamine, triphenylphosphine, methylamine): <i>bis-, tris-, tetrakis-, pentakis-, hexakis-</i> with the ligand name in parentheses.</li>
+      </ul>
+    </li>
+    <li><b>Ambidentate ligands:</b> Indicate the donor atom using kappa notation or hyphenated symbol, e.g., <i>thiocyanato-S</i> (\(-\text{SCN}\)) vs <i>thiocyanato-N</i> / <i>isothiocyanato</i> (\(-\text{NCS}\)); <i>nitrito-N</i> / <i>nitro</i> (\(-\text{NO}_2\)) vs <i>nitrito-O</i> (\(-\text{ONO}\)).</li>
+  </ul>
+</li>
+<li><b>Ending of the central metal name:</b>
+  <ul>
+    <li>If the complex sphere is <b>cationic or neutral</b>: use the <b>usual English name</b> of the metal (e.g., cobalt, platinum, iron, nickel).</li>
+    <li>If the complex sphere is <b>anionic</b>: add the suffix <b><i>-ate</i></b> to the Latin/English stem of the metal:</li>
+  </ul>
+</li>
+</ol>
+
+<table class="compare">
+<tr><th>Metal</th><th>Anionic Complex Name</th><th>Metal</th><th>Anionic Complex Name</th></tr>
+<tr><td>\(\text{Fe}\) (Iron)</td><td>ferrate</td><td>\(\text{Cu}\) (Copper)</td><td>cuprate</td></tr>
+<tr><td>\(\text{Ag}\) (Silver)</td><td>argentate</td><td>\(\text{Au}\) (Gold)</td><td>aurate</td></tr>
+<tr><td>\(\text{Pb}\) (Lead)</td><td>plumbate</td><td>\(\text{Sn}\) (Tin)</td><td>stannate</td></tr>
+<tr><td>\(\text{Pt}\) (Platinum)</td><td>platinate</td><td>\(\text{Pd}\) (Palladium)</td><td>palladate</td></tr>
+<tr><td>\(\text{Ni}\) (Nickel)</td><td>nickelate</td><td>\(\text{Zn}\) (Zinc)</td><td>zincate</td></tr>
+<tr><td>\(\text{V}\) (Vanadium)</td><td>vanadate</td><td>\(\text{Sc}\) (Scandium)</td><td>scandate</td></tr>
+</table>
+
+<p><b>Note on simple salt stock notation:</b> \(\text{FeCl}_2\) = Iron(II) chloride; \(\text{FeCl}_3\) = Iron(III) chloride; \(\text{HgCl}_2\) = Mercury(II) chloride; \(\text{Hg}_2\text{Cl}_2\) = Mercury(I) chloride (\(\text{Hg}_2^{2+}\) exists as a dimer; \(\text{Hg}^+\) does not exist independently, and \(\text{Ag}_2^{2+}\) does not exist).</p>
+
+<h3 id="nomenclature-examples">Nomenclature Examples (Including Bridging &amp; Special Complexes)</h3>
+<table class="compare">
+<tr><th>Formula</th><th>IUPAC Name</th></tr>
+<tr><td>\([\text{Co}(\text{en})_2\text{Cl}_2]\text{Cl}\)</td><td>dichloridobis(ethane-1,2-diamine)cobalt(III) chloride</td></tr>
+<tr><td>\([\text{Co}(\text{H}_2\text{O})_5\text{Cl}]\text{Cl}_2\cdot\text{H}_2\text{O}\)</td><td>pentaaquachloridocobalt(III) chloride hydrate</td></tr>
+<tr><td>\(\text{K}_4[\text{Fe}(\text{CN})_6]\)</td><td>potassium hexacyanidoferrate(II)</td></tr>
+<tr><td>\(\text{Fe}_4[\text{Fe}(\text{CN})_6]_3\)</td><td>iron(III) hexacyanidoferrate(II) <i>(Prussian blue)</i></td></tr>
+<tr><td>\([\text{Cu}(\text{NH}_3)_4]\text{SO}_4\)</td><td>tetraamminecopper(II) sulphate</td></tr>
+<tr><td>\(\text{K}_3[\text{Al}(\text{C}_2\text{O}_4)_3]\)</td><td>potassium trioxalatoaluminate(III)</td></tr>
+<tr><td>\([\text{NiCl}_2(\text{PPh}_3)_2]\)</td><td>dichloridobis(triphenylphosphine)nickel(II)</td></tr>
+<tr><td>\([\text{Pt}(\text{NH}_3)_2\text{Cl}(\text{CH}_3\text{NH}_2)]\text{Cl}\)</td><td>diamminechlorido(methylamine)platinum(II) chloride</td></tr>
+<tr><td>\(\text{Hg}[\text{Co}(\text{SCN})_4]\)</td><td>mercury(II) tetrathiocyanato-S-cobaltate(II)</td></tr>
+<tr><td>\([\text{PtCl}_2(\text{en})_2](\text{NO}_3)_2\)</td><td>dichloridobis(ethane-1,2-diamine)platinum(IV) nitrate</td></tr>
+<tr><td>\([\text{Co}(\text{en})_2(\text{C}_2\text{O}_4)]\text{Cl}\)</td><td>bis(ethane-1,2-diamine)oxalatocobalt(III) chloride</td></tr>
+<tr><td>\([\text{Ni}(\text{CO})_4]\)</td><td>tetracarbonylnickel(0)</td></tr>
+<tr><td>\([\text{Ni}(\text{dmg})_2]\)</td><td>bis(dimethylglyoximato)nickel(II)</td></tr>
+<tr><td>\(\text{K}_2[\text{HgI}_4]\)</td><td>potassium tetraiodidomercurate(II) <i>(Nessler's reagent)</i></td></tr>
+<tr><td>\([\text{RhCl}(\text{PPh}_3)_3]\)</td><td>chloridotris(triphenylphosphine)rhodium(I) <i>(Wilkinson's catalyst)</i></td></tr>
+<tr><td>\([\text{Fe}(\text{H}_2\text{O})_5(\text{NO})]\text{SO}_4\)</td><td>pentaaquanitrosoniumiron(I) sulphate <i>(Brown ring complex; \(\text{NO}\) is \(\text{NO}^+\) in Fe complexes)</i></td></tr>
+<tr><td>\(\text{Na}_2[\text{Fe}(\text{CN})_5(\text{NO})]\)</td><td>sodium pentacyanidonitrosoniumferrate(II) <i>(Sodium nitroprusside)</i></td></tr>
+<tr><td>\([\text{Ag}(\text{NH}_3)_2][\text{Ag}(\text{CN})_2]\)</td><td>diamminesilver(I) dicyanidoargentate(I)</td></tr>
+<tr><td>\([\text{Pt}(\text{NH}_3)_4][\text{PtCl}_4]\)</td><td>tetraammineplatinum(II) tetrachloridoplatinate(II)</td></tr>
+<tr><td>\([\text{Pt}(\text{NH}_3)_4(\text{SCN})_2][\text{Zn}(\text{CN})_4]\)</td><td>tetraamminedithiocyanato-S-platinum(IV) tetracyanidozincate(II)</td></tr>
+<tr><td>\([(\text{NH}_3)_4\text{Co}(\mu\text{-NH}_2)(\mu\text{-OH})\text{Co}(\text{NH}_3)_4](\text{SO}_4)_2\)</td><td>\(\mu\)-amido-\(\mu\)-hydroxido-bis(tetraamminecobalt(III)) sulphate</td></tr>
+<tr><td>\([(\text{en})_2\text{Co}(\mu\text{-OH})_2\text{Co}(\text{en})_2]^{4+}\)</td><td>di-\(\mu\)-hydroxido-tetrakis(ethane-1,2-diamine)dicobalt(III) ion</td></tr>
+<tr><td>\([\text{Be}_4\text{O}(\text{CH}_3\text{COO})_6]\)</td><td>hexa-\(\mu\)-acetato-\(\mu_4\)-oxido-tetraberyllium(II) <i>(Basic beryllium acetate; \(\text{O}^{2-}\) coordinates to 4 Be atoms)</i></td></tr>
+<tr><td>\(\text{K}_2[\text{Cr}(\text{CN})_2(\text{O})_2(\text{O}_2)(\text{NH}_3)]\)</td><td>potassium amminedicyanidodioxidoperoxidochromate(VI)</td></tr>
+<tr><td>\(\text{H}_2[\text{PtCl}_6]\)</td><td>hexachloridoplatinic(IV) acid</td></tr>
+<tr><td>\([\text{Fe}(\eta^5\text{-C}_5\text{H}_5)_2]\)</td><td>bis(\(\eta^5\)-cyclopentadienyl)iron(II) <i>(Ferrocene)</i></td></tr>
+</table>
+</section>
+<!-- ===================== SIDGWICK EAN & SYNERGIC BONDING ===================== -->
+<section class="topic">
+<h2 id="ean-synergic-bonding">Sidgwick EAN Rule &amp; Synergic Bonding</h2>
+
+<h3 id="ean-rule">Effective Atomic Number (EAN)</h3>
+<div class="def-box"><span class="box-label">Definition</span>
+<p>The total number of electrons present on the central metal atom/ion including those gained from the ligands is known as the <b>Effective Atomic Number (EAN)</b>.</p></div>
+
+<div class="formula-box"><span class="box-label">Formula &amp; Sidgwick Rule</span>
+\[ \text{EAN} = (Z - x) + 2 \times \text{CN} \]
+<p>where \(Z\) = atomic number of central metal, \(x\) = oxidation state of metal, and \(\text{CN}\) = coordination number (each coordinate bond contributes 2 electrons).</p>
+<p><b>Sidgwick Rule:</b> \(\text{EAN} = Z_{\text{noble gas of the same period}}\) (\(36\) for \(3d\) series, \(54\) for \(4d\) series, \(86\) for \(5d\) series).</p></div>
+
+<p><b>Note:</b> When a ligand is a \(1\text{e}^-\) or \(3\text{e}^-\) donor (such as \(\text{NO}\) as a \(3\text{e}^-\) donor or \(\eta^5\text{-C}_5\text{H}_5\) as a \(5\text{e}^-\) donor), coordination number in the classical sense is not used directly; instead, sum the electrons contributed by each ligand.</p>
+
+<table class="compare">
+<tr><th>Complex</th><th>Calculation of EAN</th><th>EAN</th><th>Obeys Sidgwick Rule?</th></tr>
+<tr><td>\([\text{Fe}(\text{CN})_6]^{4-}\)</td><td>\((26 - 2) + 2 \times 6\)</td><td>\(36\)</td><td>Yes</td></tr>
+<tr><td>\([\text{Fe}(\text{CN})_6]^{3-}\)</td><td>\((26 - 3) + 2 \times 6\)</td><td>\(35\)</td><td>No</td></tr>
+<tr><td>\([\text{Co}(\text{en})_2\text{Cl}_2]^+\)</td><td>\((27 - 3) + 2(4) + 2(2)\)</td><td>\(36\)</td><td>Yes</td></tr>
+<tr><td>\([\text{Ni}(\text{CO})_4]\)</td><td>\(28 + 4 \times 2\)</td><td>\(36\)</td><td>Yes</td></tr>
+<tr><td>\([\text{Fe}(\text{CO})_5]\)</td><td>\(26 + 5 \times 2\)</td><td>\(36\)</td><td>Yes</td></tr>
+<tr><td>\([\text{Cr}(\text{CO})_6]\)</td><td>\(24 + 6 \times 2\)</td><td>\(36\)</td><td>Yes</td></tr>
+<tr><td>\([\text{V}(\text{CO})_6]\)</td><td>\(23 + 6 \times 2\)</td><td>\(35\) (1 unpaired \(e^-\), paramagnetic)</td><td>No (does not dimerise due to small size / steric crowding; acts as oxidising agent, gets reduced to \([\text{V}(\text{CO})_6]^-\) with \(\text{EAN}=36\))</td></tr>
+<tr><td>\([\text{Mn}(\text{CO})_5]\)</td><td>\(25 + 5 \times 2\)</td><td>\(35\) (1 unpaired \(e^-\), paramagnetic)</td><td>Obeys EAN rule by dimerisation to \(\text{Mn}_2(\text{CO})_{10}\) (diamagnetic, \(\text{EAN}=36\) per Mn)</td></tr>
+<tr><td>\([\text{Co}(\text{CO})_4]\)</td><td>\(27 + 4 \times 2\)</td><td>\(35\) (1 unpaired \(e^-\))</td><td>Obeys EAN rule by dimerisation to \(\text{Co}_2(\text{CO})_8\) (\(\text{EAN}=36\) per Co)</td></tr>
+<tr><td>\([\text{Fe}(\eta^5\text{-C}_5\text{H}_5)(\eta^6\text{-C}_6\text{H}_6)(\text{CO})]^+\)</td><td>\((26 - 1) + 5 + 6 + 2\)</td><td>\(38\) (or for \([\text{Mn}(\eta^5\text{-C}_5\text{H}_5)(\text{CO})_3]\): \(25 + 5 + 6 = 36\))</td><td>Check per formula</td></tr>
+</table>
+
+<p><b>Polynuclear Metal Carbonyls &amp; Structures (There should be no steric crowding after dimer formation):</b></p>
+<ul>
+<li><b>\(\text{Mn}_2(\text{CO})_{10}\):</b> Each \(\text{Mn}\) is bonded to \(5\) terminal \(\text{CO}\) groups and \(1\text{ Mn–Mn}\) \(\sigma\)-bond (\(0\) bridging \(\text{CO}\)). \(\text{EAN per Mn} = 25 + 5(2) + 1 = 36\) (diamagnetic).</li>
+<li><b>\(\text{Co}_2(\text{CO})_8\):</b>
+  <ul>
+    <li><b>Liquid / solution phase:</b> Non-bridged isomer with \(1\text{ Co–Co}\) bond and \(8\) terminal \(\text{CO}\) groups (\(\text{EAN} = 27 + 4(2) + 1 = 36\)).</li>
+    <li><b>Solid phase (more stable):</b> Bridged isomer with \(2\) bridging \(\text{CO}\) groups, \(6\) terminal \(\text{CO}\) groups, and \(1\text{ Co–Co}\) bond (\(\text{EAN} = 27 + 3(2) + 2(1) + 1 = 36\)).</li>
+  </ul>
+</li>
+<li><b>\(\text{Fe}_2(\text{CO})_9\):</b> \(3\) bridging \(\text{CO}\) groups, \(6\) terminal \(\text{CO}\) groups, and \(1\text{ Fe–Fe}\) bond (\(\text{EAN per Fe} = 26 + 3(2) + 3(1) + 1 = 36\)).</li>
+<li><b>\([\text{Re}_4(\text{CO})_{16}]^{2-}\):</b> \(\text{EAN per Re} = 75 + \frac{2}{4} + 4(2) + \dots = 86\).</li>
+</ul>
+
+<figure class="fig">
+<svg viewBox="0 0 640 165" role="img" aria-label="Structures of Mn2(CO)10, Co2(CO)8 solid, and Fe2(CO)9">
+  <!-- Mn2(CO)10 -->
+  <text x="55" y="85" class="s-txt" font-weight="bold">Mn</text>
+  <text x="135" y="85" class="s-txt" font-weight="bold">Mn</text>
+  <line x1="78" y1="81" x2="132" y2="81" class="s-line"/>
+  <line x1="52" y1="81" x2="22" y2="81" class="s-thin"/><text x="2" y="85" class="s-txt">OC</text>
+  <line x1="62" y1="70" x2="45" y2="42" class="s-thin"/><text x="32" y="38" class="s-txt">CO</text>
+  <line x1="62" y1="92" x2="45" y2="120" class="s-thin"/><text x="32" y="132" class="s-txt">CO</text>
+  <line x1="158" y1="81" x2="188" y2="81" class="s-thin"/><text x="190" y="85" class="s-txt">CO</text>
+  <line x1="145" y1="70" x2="162" y2="42" class="s-thin"/><text x="158" y="38" class="s-txt">CO</text>
+  <line x1="145" y1="92" x2="162" y2="120" class="s-thin"/><text x="158" y="132" class="s-txt">CO</text>
+  <text x="45" y="154" class="s-txt">Mn₂(CO)₁₀ (0 bridging CO)</text>
+
+  <!-- Co2(CO)8 solid -->
+  <text x="275" y="85" class="s-txt" font-weight="bold">Co</text>
+  <text x="355" y="85" class="s-txt" font-weight="bold">Co</text>
+  <line x1="295" y1="81" x2="352" y2="81" class="s-line"/>
+  <path d="M285 70 L322 45 L360 70" class="s-thin"/><text x="312" y="40" class="s-txt">CO</text>
+  <path d="M285 92 L322 117 L360 92" class="s-thin"/><text x="312" y="130" class="s-txt">CO</text>
+  <text x="245" y="65" class="s-txt">(OC)₃</text><text x="372" y="65" class="s-txt">(CO)₃</text>
+  <text x="255" y="154" class="s-txt">Co₂(CO)₈ solid (2 bridging CO)</text>
+
+  <!-- Fe2(CO)9 -->
+  <text x="495" y="85" class="s-txt" font-weight="bold">Fe</text>
+  <text x="575" y="85" class="s-txt" font-weight="bold">Fe</text>
+  <line x1="513" y1="81" x2="572" y2="81" class="s-line"/>
+  <path d="M505 70 L542 40 L580 70" class="s-thin"/><text x="532" y="35" class="s-txt">CO</text>
+  <path d="M505 75 L542 60 L580 75" class="s-dash"/><text x="532" y="56" class="s-txt">CO</text>
+  <path d="M505 92 L542 120 L580 92" class="s-thin"/><text x="532" y="133" class="s-txt">CO</text>
+  <text x="462" y="65" class="s-txt">(OC)₃</text><text x="592" y="65" class="s-txt">(CO)₃</text>
+  <text x="475" y="154" class="s-txt">Fe₂(CO)₉ (3 bridging CO)</text>
+</svg>
+<figcaption>Structures of dimeric metal carbonyls obeying the Sidgwick EAN rule (EAN = 36 per metal).</figcaption>
+</figure>
+
+<h3 id="synergic-bonding">Synergic Bonding &amp; \(\pi\)-Back Bonding</h3>
+<p>In metal carbonyls \([\text{M(CO)}_n]\), the \(\text{M–C}\) bond possesses both \(\sigma\) and \(\pi\) character due to <b>synergic bonding</b>:</p>
+<ol>
+<li><b>\(\sigma\)-bond formation (\(\text{OC} \rightarrow \text{M}\)):</b> Formed by donation of a lone pair of electrons from the filled \(\sigma\)-HOMO of Carbon (in \(\text{CO}\)) into a vacant hybrid orbital of the central metal atom.</li>
+<li><b>\(d\pi\text{–}p\pi^*\) back bonding (\(\text{M} \rightarrow \text{CO}\)):</b> Formed by sideways overlapping of filled \(d\)-orbitals (\(d_{xy}, d_{yz}, d_{xz}\)) of the metal with the vacant \(\pi^*\) antibonding LUMO of \(\text{CO}\).</li>
+</ol>
+
+<figure class="fig">
+<svg viewBox="0 0 540 175" role="img" aria-label="Synergic bonding between metal d-orbital and CO pi-star orbital">
+  <text x="115" y="88" class="s-txt" font-weight="bold" font-size="15">M</text>
+  <text x="360" y="88" class="s-txt" font-weight="bold" font-size="15">C ≡ O</text>
+  <!-- Sigma donation -->
+  <line x1="350" y1="84" x2="142" y2="84" class="s-line arb"/>
+  <text x="195" y="76" class="s-txt" fill="var(--c-accent)">σ-donation (HOMO of CO → vacant M orbital)</text>
+  <!-- Pi back bonding -->
+  <path d="M135 65 C 200 25, 300 25, 355 62" class="s-line arr"/>
+  <path d="M135 105 C 200 145, 300 145, 355 108" class="s-line arr"/>
+  <text x="175" y="22" class="s-txt" fill="var(--c-pos)">dπ → π* back bonding (filled M d-orbital → vacant LUMO of CO)</text>
+  <text x="175" y="160" class="s-txt" fill="var(--c-pos)">dπ → π* back bonding</text>
+</svg>
+<figcaption>Synergic interaction: σ-donation strengthens π-back donation, and vice versa.</figcaption>
+</figure>
+
+<h3 id="stretching-frequency">Effect of Back Bonding on C–O Bond Order &amp; Stretching Frequency</h3>
+<p>As electron density is donated into the \(\pi^*\) antibonding orbital of \(\text{CO}\):</p>
+<ul>
+<li><b>\(\text{M–C}\) bond order increases</b> \(\implies \text{M–C}\) bond strength &amp; bond energy increase, and \(\text{M–C}\) bond length decreases.</li>
+<li><b>\(\text{C–O}\) bond order decreases</b> (slightly) \(\implies \text{C–O}\) bond strength &amp; IR stretching frequency (\(\bar{\nu}_{\text{CO}}\)) decrease, and \(\text{C–O}\) bond length increases.</li>
+</ul>
+
+<div class="result-box"><span class="box-label">Factors Increasing Extent of Back Bonding</span>
+<ul class="std-list">
+<li><b>Negative charge / lower oxidation state on central metal:</b> Greater electron density on metal enhances \(\text{M} \rightarrow \text{CO}\) back donation:<br>
+<b>Anionic carbonyl &gt; Neutral carbonyl &gt; Cationic carbonyl</b></li>
+<li><b>Presence of strong \(\sigma\)-donor / electron-donating co-ligands:</b> Co-ligands that are \(\sigma\)-donors only (like \(\text{NH}_3, \text{en}, \text{dien}, \text{PR}_3\)) increase electron density on the metal and push more \(\pi\)-back donation onto the remaining \(\text{CO}\) groups.</li>
+<li><b>Type of \(\text{CO}\) ligand:</b> Bridging \(\text{CO}\) (\(\mu_2\text{-CO}\) or \(\mu_3\text{-CO}\)) receives back bonding from two or three metal atoms simultaneously, so \(\bar{\nu}_{\text{CO}}\): <b>Terminal \(\text{CO}\) &gt; \(\mu_2\)-Bridging \(\text{CO}\) &gt; \(\mu_3\)-Bridging \(\text{CO}\)</b>.</li>
+</ul></div>
+
+<div class="example"><div class="ex-h">Question 1 · Comparing C–O Stretching Frequency &amp; M–C Bond Strength</div>
+<p class="ex-q">Compare \([\text{V}(\text{CO})_6]^-\), \([\text{Cr}(\text{CO})_6]\), \([\text{Mn}(\text{CO})_6]^+\), and \([\text{Fe}(\text{CO})_6]^{2+}\) (or \([\text{Fe}(\text{CO})_5]\)) for: (i) Extent of back bonding, (ii) \(\text{M–C}\) bond order &amp; strength, (iii) \(\text{C–O}\) bond order &amp; IR stretching frequency.</p>
+<div class="ex-s">
+<ul>
+<li>Higher negative charge on the complex means greater electron density on the metal and greater back bonding:
+\[ [\text{V}(\text{CO})_6]^- > [\text{Cr}(\text{CO})_6] > [\text{Mn}(\text{CO})_6]^+ > [\text{Fe}(\text{CO})_6]^{2+} \]</li>
+<li><b>\(\text{M–C}\) bond order &amp; strength:</b> \([\text{V}(\text{CO})_6]^- > [\text{Cr}(\text{CO})_6] > [\text{Mn}(\text{CO})_6]^+ > [\text{Fe}(\text{CO})_6]^{2+}\).</li>
+<li><b>\(\text{C–O}\) bond order &amp; stretching frequency:</b> Opposite order!</li>
+</ul>
+<p class="ex-a">Answer: Minimum \(\text{C–O}\) stretching frequency and maximum \(\text{M–C}\) bond strength is in \([\text{V}(\text{CO})_6]^-\).</p></div></div>
+
+<div class="example"><div class="ex-h">Question 2 · Effect of Co-Ligands on Back Bonding in Nickel Carbonyls</div>
+<p class="ex-q">Compare (1) \([\text{Ni}(\text{CO})_4]\), (2) \([\text{Ni}(\text{CO})_2(\text{en})]\), and (3) \([\text{Ni}(\text{CO})(\text{dien})]\) for extent of back bonding, \(\text{M–C}\) bond order, and \(\text{C–O}\) stretching frequency.</p>
+<div class="ex-s">
+<p>\(\text{en}\) and \(\text{dien}\) are \(\sigma\)-donor-only ligands, whereas \(\text{CO}\) is a \(\pi\)-acceptor ligand. Fewer \(\text{CO}\) ligands competing for metal \(d_\pi\) electrons (and more \(\sigma\)-donation from \(\text{dien} > \text{en}\)) increases back bonding per \(\text{CO}\) in the order \((3) > (2) > (1)\).</p>
+<p class="ex-a">Answer: Back bonding &amp; \(\text{M–C}\) BO: \((3) > (2) > (1)\); \(\text{C–O}\) BO &amp; stretching frequency: \((1) > (2) > (3)\).</p></div></div>
+
+<p><b>Additional Concept Check:</b></p>
+<ul>
+<li>Can a ligand with only pure \(s\)-orbitals show synergic bonding? <b>No</b>, because \(\pi\)-overlap requires \(p\) or \(d\) orbitals with nodal planes (e.g., \(\text{PH}_3\) uses vacant \(d\)-orbitals for \(\pi\)-acceptance, whereas \(\text{NH}_3\) cannot).</li>
+<li>Between \(\text{CO}\) and \(\text{PF}_3\), which has better \(\pi\)-accepting tendency? <b>\(\text{PF}_3\)</b> is an even stronger \(\pi\)-acceptor than \(\text{CO}\) due to three highly electronegative \(\text{F}\) atoms lowering its \(\pi^*/d\) acceptor orbital energy.</li>
+</ul>
+</section>
+
+<!-- ===================== BONDING: WERNER & VBT ===================== -->
+<section class="topic">
+<h2 id="bonding-werner-vbt">Bonding in Coordination Compounds: Werner's Theory &amp; VBT</h2>
+
+<h3 id="werner-theory">1. Werner's Theory</h3>
+<p>Experimental techniques used in Werner's theory to determine structure and ionisation: (1) Cryoscopic measurement (depression in freezing point \(\Delta T_f \propto i\), decides number of ions), (2) Conductometric measurement (molar conductivity decides number of ions — priority over cryoscopy), and (3) Precipitate analysis (with \(\text{AgNO}_3\) decides number of ionisable halides).</p>
+
+<table class="compare">
+<tr><th>Primary Valency (PV)</th><th>Secondary Valency (SV)</th></tr>
+<tr><td>Corresponds to <b>oxidation state</b> of central metal ion.</td><td>Corresponds to <b>coordination number (CN)</b> of central metal atom/ion.</td></tr>
+<tr><td><b>Ionisable</b> valency.</td><td><b>Non-ionisable</b> valency.</td></tr>
+<tr><td>Satisfied by <b>anions</b> only.</td><td>Satisfied by <b>neutral molecules or anions</b> (or cations).</td></tr>
+<tr><td>Written <b>outside</b> the coordination sphere \([\,]\).</td><td>Written <b>inside</b> the coordination sphere \([\,]\).</td></tr>
+<tr><td><b>Non-directional</b>; represented by dotted lines (\(\cdots\)).</td><td><b>Directional</b> (decides geometry/shape); represented by solid lines (—).</td></tr>
+</table>
+
+<table class="compare">
+<tr><th>Secondary Valency (CN)</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th></tr>
+<tr><td><b>Shape / Geometry</b></td><td>Linear</td><td>Trigonal planar</td><td>Tetrahedral / Square planar</td><td>Trigonal bipyramidal / Square pyramidal</td><td>Octahedral</td></tr>
+</table>
+
+<p><b>Werner's Cobalt(III) Ammine Chloride Series:</b></p>
+<table class="compare">
+<tr><th>Formula</th><th>Werner Formulation</th><th>Ions in Solution</th><th>Electrolyte Type</th><th>\(\text{AgCl}\) ppt with \(\text{AgNO}_3\)</th><th>PV / SV</th></tr>
+<tr><td>\(\text{CoCl}_3\cdot 6\text{NH}_3\)</td><td>\([\text{Co}(\text{NH}_3)_6]\text{Cl}_3\)</td><td>\(4\) ions</td><td>\(1:3\)</td><td>\(3\text{ mol AgCl}\)</td><td>\(\text{PV}=3, \text{SV}=6\)</td></tr>
+<tr><td>\(\text{CoCl}_3\cdot 5\text{NH}_3\)</td><td>\([\text{Co}(\text{NH}_3)_5\text{Cl}]\text{Cl}_2\)</td><td>\(3\) ions</td><td>\(1:2\)</td><td>\(2\text{ mol AgCl}\)</td><td>\(\text{PV}=3, \text{SV}=6\)</td></tr>
+<tr><td>\(\text{CoCl}_3\cdot 4\text{NH}_3\)</td><td>\([\text{Co}(\text{NH}_3)_4\text{Cl}_2]\text{Cl}\) (<i>cis</i> &amp; <i>trans</i>)</td><td>\(2\) ions</td><td>\(1:1\)</td><td>\(1\text{ mol AgCl}\)</td><td>\(\text{PV}=3, \text{SV}=6\)</td></tr>
+<tr><td>\(\text{CoCl}_3\cdot 3\text{NH}_3\)</td><td>\([\text{Co}(\text{NH}_3)_3\text{Cl}_3]\) (<i>fac</i> &amp; <i>mer</i>)</td><td>\(0\) ions (non-electrolyte)</td><td>Non-electrolyte</td><td>No ppt</td><td>\(\text{PV}=3, \text{SV}=6\)</td></tr>
+</table>
+
+<p><b>Note:</b> An anion inside \([\,]\) satisfies <b>both</b> primary and secondary valencies and is treated as a ligand. Also, \(\text{CoCl}_3\cdot 6\text{NH}_3\) does not react with conc. \(\text{H}_2\text{SO}_4\) to lose \(\text{NH}_3\) because all \(6\,\text{NH}_3\) molecules are strongly coordinated inside \([\,]\).</p>
+
+<p><b>Dehydration Test of \(\text{CrCl}_3\cdot 6\text{H}_2\text{O}\) Hydrate Isomers with Conc. \(\text{H}_2\text{SO}_4\) (Excellent Dehydrating Agent):</b></p>
+<ul>
+<li>\([\text{Cr}(\text{H}_2\text{O})_6]\text{Cl}_3 \xrightarrow{\text{conc. H}_2\text{SO}_4} 0\%\) mass loss (no water of crystallisation outside \([\,]\)).</li>
+<li>\([\text{Cr}(\text{H}_2\text{O})_5\text{Cl}]\text{Cl}_2\cdot\text{H}_2\text{O} \xrightarrow{\text{conc. H}_2\text{SO}_4} 6.75\%\) mass loss (\(1\text{ mol H}_2\text{O}\) lost; \(\frac{18}{266.5} \times 100 = 6.75\%\)).</li>
+<li>\([\text{Cr}(\text{H}_2\text{O})_4\text{Cl}_2]\text{Cl}\cdot 2\text{H}_2\text{O} \xrightarrow{\text{conc. H}_2\text{SO}_4} 13.5\%\) mass loss (\(2\text{ mol H}_2\text{O}\) lost; \(\frac{36}{266.5} \times 100 = 13.5\%\)).</li>
+</ul>
+
+<h3 id="vbt">2. Valence Bond Theory (VBT)</h3>
+<p>According to VBT, the central metal atom/ion provides a required number of vacant orbitals equal to its coordination number. These atomic orbitals hybridise to form equivalent hybrid orbitals of definite geometry, which overlap with filled donor orbitals of ligands to form \(\text{M}\leftarrow\text{L}\) \(\sigma\)-bonds.</p>
+
+<table class="compare">
+<tr><th>CN</th><th>Hybridisation</th><th>Orbitals Involved</th><th>Geometry / Shape</th></tr>
+<tr><td>\(2\)</td><td>\(sp\)</td><td>\(s + p_z\)</td><td>Linear</td></tr>
+<tr><td>\(3\)</td><td>\(sp^2\)</td><td>\(s + p_x + p_y\)</td><td>Trigonal planar</td></tr>
+<tr><td>\(4\)</td><td>\(sp^3\)</td><td>\(s + p_x + p_y + p_z\)</td><td>Tetrahedral</td></tr>
+<tr><td>\(4\)</td><td>\(dsp^2\)</td><td>\((n-1)d_{x^2-y^2} + ns + np_x + np_y\)</td><td>Square planar</td></tr>
+<tr><td>\(5\)</td><td>\(sp^3d\) / \(dsp^3\)</td><td>\(ns + np^3 + nd_{z^2}\) / \((n-1)d_{z^2} + ns + np^3\)</td><td>Trigonal bipyramidal (TBP)</td></tr>
+<tr><td>\(5\)</td><td>\(dsp^3\) / \(sp^3d\)</td><td>uses \(d_{x^2-y^2}\)</td><td>Square pyramidal</td></tr>
+<tr><td>\(6\)</td><td>\(d^2sp^3\)</td><td>\((n-1)d_{x^2-y^2}, (n-1)d_{z^2} + ns + np^3\)</td><td>Inner orbital octahedral (IOC)</td></tr>
+<tr><td>\(6\)</td><td>\(sp^3d^2\)</td><td>\(ns + np^3 + nd_{x^2-y^2}, nd_{z^2}\)</td><td>Outer orbital octahedral (OOC)</td></tr>
+</table>
+
+<p><b>Magnetic Moment Formula:</b> \(\mu_s = \sqrt{n(n+2)}\text{ BM}\), where \(n\) = number of unpaired electrons.</p>
+<ul>
+<li>If \(n = 0 \implies\) <b>Diamagnetic</b>. If \(n \ge 1 \implies\) <b>Paramagnetic</b>.</li>
+<li>Quick values of \(\mu_s\): \(n=1 \rightarrow 1.73\text{ BM}\); \(n=2 \rightarrow 2.83\text{ BM}\); \(n=3 \rightarrow 3.87\text{ BM}\); \(n=4 \rightarrow 4.90\text{ BM}\); \(n=5 \rightarrow 5.92\text{ BM}\).</li>
+<li><b>Non-transition metal octahedral complexes</b> (e.g., \([\text{AlF}_6]^{3-}, [\text{Al(H}_2\text{O)}_6]^{3+}, [\text{SiF}_6]^{2-}\)) have no vacant \((n-1)d\) orbitals, so they always use outer \(nd\) orbitals (\(sp^3d^2\)) and are diamagnetic.</li>
+</ul>
+
+<h3 id="vbt-cn6">VBT Analysis for Coordination Number 6</h3>
+<ul>
+<li><b>\(d^1, d^2, d^3\) configurations:</b> Two vacant \((n-1)d\) orbitals are already available! Hence <b>no \(d\text{–}d\) pairing is needed</b> whether the ligand is strong or weak; they always form <b>\(d^2sp^3\) inner orbital complexes (IOC)</b>:
+  <ul>
+    <li>\(d^1\) (e.g., \([\text{Ti(H}_2\text{O)}_6]^{3+}\)): \(d^2sp^3\), IOC, \(n=1\) (paramagnetic).</li>
+    <li>\(d^2\) (e.g., \([\text{V(H}_2\text{O)}_6]^{3+}\)): \(d^2sp^3\), IOC, \(n=2\) (paramagnetic).</li>
+    <li>\(d^3\) (e.g., \([\text{Cr(H}_2\text{O)}_6]^{3+}, [\text{Cr(NH}_3)_6]^{3+}, [\text{Cr(en)}_3]^{3+}\)): \(d^2sp^3\), IOC, \(n=3\) (paramagnetic).</li>
+  </ul>
+</li>
+<li><b>\(d^4, d^5, d^6, d^7\) configurations:</b>
+  <ul>
+    <li><b>With Weak Field Ligands (WFL):</b> No \(d\text{–}d\) pairing occurs (Hund's rule followed); uses outer \(nd\) orbitals \(\rightarrow\) <b>\(sp^3d^2\) outer orbital complex (OOC)</b> / <b>High Spin (HS)</b> / spin-free complex.</li>
+    <li><b>With Strong Field Ligands (SFL):</b> \((n-1)d\) electrons undergo forced pairing (pairing energy is compensated by bond formation energy), vacating two \((n-1)d\) orbitals \(\rightarrow\) <b>\(d^2sp^3\) inner orbital complex (IOC)</b> / <b>Low Spin (LS)</b> / spin-paired complex.</li>
+    <li><b>Special case of \(d^7\) with SFL (e.g., \([\text{Co(CN)}_6]^{4-}\) or \([\text{Co(NO}_2)_6]^{4-}\)):</b> Two electrons pair up and <b>1 unpaired electron is promoted to the \(4d\) orbital</b> to vacate two \(3d\) orbitals \(\rightarrow\) \(d^2sp^3\) (IOC, \(n=1\)). Because this outer \(4d^1\) electron is easily lost, \([\text{Co(CN)}_6]^{4-}\) acts as a <b>strong reducing agent</b> and oxidises to diamagnetic \([\text{Co(CN)}_6]^{3-}\) (\(\text{EAN}=36\)).</li>
+  </ul>
+</li>
+<li><b>\(d^8, d^9, d^{10}\) configurations (e.g., \([\text{Ni(H}_2\text{O)}_6]^{2+}, [\text{Ni(NH}_3)_6]^{2+}, [\text{Ni(en)}_3]^{2+}, [\text{Zn(NH}_3)_6]^{2+}\)):</b> Two vacant \((n-1)d\) orbitals cannot be created even after pairing; hence they <b>always form \(sp^3d^2\) (OOC)</b> whether the ligand is strong or weak (no HS/LS distinction).</li>
+</ul>
+
+<figure class="fig">
+<svg viewBox="0 0 640 245" role="img" aria-label="VBT orbital box diagrams for Fe(CN)6 4- and Fe(H2O)6 2+">
+  <!-- Case 1: Fe(CN)6 4- -->
+  <text x="15" y="22" class="s-txt" font-weight="bold">1. [Fe(CN)₆]⁴⁻ : Fe²⁺ (3d⁶) + Strong Field Ligand (CN⁻)</text>
+  <text x="15" y="46" class="s-txt">3d⁶ (paired):</text>
+  <rect x="110" y="32" width="24" height="20" class="s-orb"/><text x="115" y="47" class="s-txt">↑↓</text>
+  <rect x="134" y="32" width="24" height="20" class="s-orb"/><text x="139" y="47" class="s-txt">↑↓</text>
+  <rect x="158" y="32" width="24" height="20" class="s-orb"/><text x="163" y="47" class="s-txt">↑↓</text>
+  <rect x="182" y="32" width="24" height="20" class="s-orb-hyb"/>
+  <rect x="206" y="32" width="24" height="20" class="s-orb-hyb"/>
+  <text x="242" y="46" class="s-txt">4s:</text>
+  <rect x="265" y="32" width="24" height="20" class="s-orb-hyb"/>
+  <text x="302" y="46" class="s-txt">4p:</text>
+  <rect x="325" y="32" width="24" height="20" class="s-orb-hyb"/>
+  <rect x="349" y="32" width="24" height="20" class="s-orb-hyb"/>
+  <rect x="373" y="32" width="24" height="20" class="s-orb-hyb"/>
+  <path d="M182 58 V66 H397 V58" class="s-line"/>
+  <text x="215" y="82" class="s-txt" fill="var(--c-accent)" font-weight="bold">d²sp³ hybridisation (IOC, Low Spin, n = 0, Diamagnetic)</text>
+
+  <line x1="15" y1="105" x2="620" y2="105" class="s-dash"/>
+
+  <!-- Case 2: Fe(H2O)6 2+ -->
+  <text x="15" y="130" class="s-txt" font-weight="bold">2. [Fe(H₂O)₆]²⁺ : Fe²⁺ (3d⁶) + Weak Field Ligand (H₂O)</text>
+  <text x="15" y="156" class="s-txt">3d⁶ (unpaired):</text>
+  <rect x="110" y="142" width="24" height="20" class="s-orb"/><text x="115" y="157" class="s-txt">↑↓</text>
+  <rect x="134" y="142" width="24" height="20" class="s-orb"/><text x="142" y="157" class="s-txt">↑</text>
+  <rect x="158" y="142" width="24" height="20" class="s-orb"/><text x="166" y="157" class="s-txt">↑</text>
+  <rect x="182" y="142" width="24" height="20" class="s-orb"/><text x="190" y="157" class="s-txt">↑</text>
+  <rect x="206" y="142" width="24" height="20" class="s-orb"/><text x="214" y="157" class="s-txt">↑</text>
+  <text x="242" y="156" class="s-txt">4s:</text>
+  <rect x="265" y="142" width="24" height="20" class="s-orb-hyb"/>
+  <text x="302" y="156" class="s-txt">4p:</text>
+  <rect x="325" y="142" width="24" height="20" class="s-orb-hyb"/>
+  <rect x="349" y="142" width="24" height="20" class="s-orb-hyb"/>
+  <rect x="373" y="142" width="24" height="20" class="s-orb-hyb"/>
+  <text x="410" y="156" class="s-txt">4d:</text>
+  <rect x="435" y="142" width="24" height="20" class="s-orb-hyb"/>
+  <rect x="459" y="142" width="24" height="20" class="s-orb-hyb"/>
+  <rect x="483" y="142" width="24" height="20" class="s-orb"/>
+  <rect x="507" y="142" width="24" height="20" class="s-orb"/>
+  <rect x="531" y="142" width="24" height="20" class="s-orb"/>
+  <path d="M265 168 V176 H483 V168" class="s-line"/>
+  <text x="275" y="194" class="s-txt" fill="var(--c-accent)" font-weight="bold">sp³d² hybridisation (OOC, High Spin, n = 4, Paramagnetic)</text>
+</svg>
+<figcaption>Comparison of inner orbital (d²sp³) and outer orbital (sp³d²) octahedral complexes in VBT.</figcaption>
+</figure>
+
+<table class="compare">
+<tr><th>Complex</th><th>Metal Ion &amp; Config</th><th>Ligand Type</th><th>Hybridisation</th><th>Type</th><th>Unpaired \(e^-\) (\(n\))</th><th>Magnetic Nature</th></tr>
+<tr><td>\([\text{Fe(CN)}_6]^{4-}\)</td><td>\(\text{Fe}^{2+}\) (\(3d^6\))</td><td>SFL</td><td>\(d^2sp^3\)</td><td>IOC / LS</td><td>\(0\)</td><td>Diamagnetic</td></tr>
+<tr><td>\([\text{Fe(H}_2\text{O)}_6]^{2+}\)</td><td>\(\text{Fe}^{2+}\) (\(3d^6\))</td><td>WFL</td><td>\(sp^3d^2\)</td><td>OOC / HS</td><td>\(4\)</td><td>Paramagnetic</td></tr>
+<tr><td>\([\text{Fe(CN)}_6]^{3-}\)</td><td>\(\text{Fe}^{3+}\) (\(3d^5\))</td><td>SFL</td><td>\(d^2sp^3\)</td><td>IOC / LS</td><td>\(1\)</td><td>Paramagnetic</td></tr>
+<tr><td>\([\text{FeF}_6]^{3-}\) / \([\text{Fe(H}_2\text{O)}_6]^{3+}\)</td><td>\(\text{Fe}^{3+}\) (\(3d^5\))</td><td>WFL</td><td>\(sp^3d^2\)</td><td>OOC / HS</td><td>\(5\)</td><td>Paramagnetic</td></tr>
+<tr><td>\([\text{Co(NH}_3)_6]^{3+}\) / \([\text{Co(C}_2\text{O}_4)_3]^{3-}\)</td><td>\(\text{Co}^{3+}\) (\(3d^6\))</td><td>SFL (\(\text{O}\)-donor acts SFL with \(\text{Co}^{3+}\))</td><td>\(d^2sp^3\)</td><td>IOC / LS</td><td>\(0\)</td><td>Diamagnetic</td></tr>
+<tr><td>\([\text{CoF}_6]^{3-}\)</td><td>\(\text{Co}^{3+}\) (\(3d^6\))</td><td>WFL</td><td>\(sp^3d^2\)</td><td>OOC / HS</td><td>\(4\)</td><td>Paramagnetic</td></tr>
+<tr><td>\([\text{Co(H}_2\text{O)}_6]^{2+}\) / \([\text{Co(NH}_3)_6]^{2+}\)</td><td>\(\text{Co}^{2+}\) (\(3d^7\))</td><td>WFL (\(\text{NH}_3\) acts WFL with \(\text{Co}^{2+}\))</td><td>\(sp^3d^2\)</td><td>OOC / HS</td><td>\(3\)</td><td>Paramagnetic</td></tr>
+<tr><td>\([\text{Mn(CN)}_6]^{3-}\)</td><td>\(\text{Mn}^{3+}\) (\(3d^4\))</td><td>SFL</td><td>\(d^2sp^3\)</td><td>IOC / LS</td><td>\(2\)</td><td>Paramagnetic</td></tr>
+<tr><td>\([\text{MnF}_6]^{3-}\)</td><td>\(\text{Mn}^{3+}\) (\(3d^4\))</td><td>WFL</td><td>\(sp^3d^2\)</td><td>OOC / HS</td><td>\(4\)</td><td>Paramagnetic</td></tr>
+<tr><td>\([\text{Mn(CN)}_6]^{4-}\)</td><td>\(\text{Mn}^{2+}\) (\(3d^5\))</td><td>SFL</td><td>\(d^2sp^3\)</td><td>IOC / LS</td><td>\(1\)</td><td>Paramagnetic</td></tr>
+<tr><td>\([\text{Mn(H}_2\text{O)}_6]^{2+}\)</td><td>\(\text{Mn}^{2+}\) (\(3d^5\))</td><td>WFL</td><td>\(sp^3d^2\)</td><td>OOC / HS</td><td>\(5\)</td><td>Paramagnetic</td></tr>
+<tr><td>\([\text{Ni(NH}_3)_6]^{2+}\) / \([\text{Ni(H}_2\text{O)}_6]^{2+}\)</td><td>\(\text{Ni}^{2+}\) (\(3d^8\))</td><td>SFL / WFL</td><td>\(sp^3d^2\)</td><td>OOC</td><td>\(2\)</td><td>Paramagnetic</td></tr>
+<tr><td>\([\text{PtF}_6]^{2-}\) / \([\text{Rh(H}_2\text{O)}_6]^{3+}\)</td><td>\(5d^6\) / \(4d^6\)</td><td>All ligands act SFL</td><td>\(d^2sp^3\)</td><td>IOC / LS</td><td>\(0\)</td><td>Diamagnetic</td></tr>
+<tr><td>\([\text{Zn(NH}_3)_2(\text{H}_2\text{O})_2\text{Cl}_2]\)</td><td>\(\text{Zn}^{2+}\) (\(3d^{10}\))</td><td>—</td><td>\(sp^3d^2\)</td><td>OOC</td><td>\(0\)</td><td>Diamagnetic</td></tr>
+</table>
+
+<h3 id="vbt-cn4">VBT for Coordination Number 4 &amp; Huggins' Suggestion</h3>
+<p>For \(\text{CN} = 4\), the complex is either <b>Tetrahedral (\(sp^3\))</b> or <b>Square Planar (\(dsp^2\))</b>:</p>
+<ul>
+<li><b>\(3d^8\) system (\(\text{Ni}^{2+}\)):</b>
+  <ul>
+    <li>With SFL (e.g., \([\text{Ni(CN)}_4]^{2-}\), \([\text{Ni(dmg)}_2]\)): Pairing occurs \(\rightarrow\) <b>\(dsp^2\)</b>, Square Planar, \(n=0\), Diamagnetic.</li>
+    <li>With WFL (e.g., \([\text{NiCl}_4]^{2-}\), \([\text{Ni(CO)}_4]\) where \(\text{Ni}^0\) is \(3d^{10}\)): No pairing \(\rightarrow\) <b>\(sp^3\)</b>, Tetrahedral, \(n=2\) (for \(\text{Ni}^{2+}\), Paramagnetic) or \(n=0\) (for \(\text{Ni}^0\), Diamagnetic).</li>
+  </ul>
+</li>
+<li><b>All \(4d^8\) and \(5d^8\) complexes:</b> Because \(4d\) and \(5d\) orbitals have much higher crystal field splitting, <b>all ligands act as Strong Field Ligands</b> \(\rightarrow\) always <b>\(dsp^2\) Square Planar, \(n=0\), Diamagnetic</b>!
+  <br>Examples: \([\text{Pt(NH}_3)_2\text{Cl}_2]\), \(\text{K}_2[\text{PtCl}_4]\), \([\text{Pd(NH}_3)_2\text{Cl}_2]\), \([\text{PdCl}_4]^{2-}\), \([\text{AuCl}_4]^-\), \([\text{IrCl(PPh}_3)_3]\), \([\text{RhCl(PPh}_3)_3]\), \([\text{AgF}_4]^-\).</li>
+<li><b>\(d^{10}\) system (\(\text{Cu}^+, \text{Zn}^{2+}\)):</b> Always <b>\(sp^3\) Tetrahedral, \(n=0\), Diamagnetic</b> (e.g., \([\text{Cu(CN)}_4]^{3-}\), \([\text{Zn(NH}_3)_4]^{2+}\), \([\text{Zn(OH)}_4]^{2-}\)).</li>
+</ul>
+
+<div class="proof-box"><span class="box-label">Special Case · \(3d^9\) System (\([\text{Cu(NH}_3)_4]^{2+}\)) &amp; Huggins' Suggestion</span>
+<p>Consider \([\text{Cu(NH}_3)_4]^{2+}\) where \(\text{Cu}^{2+}\) has \(3d^9\) configuration:</p>
+<ul>
+<li><b>With WFL</b> (e.g., \([\text{CuCl}_4]^{2-}\)): Uses \(4s + 4p^3 \rightarrow\) <b>\(sp^3\)</b>, Tetrahedral, \(n=1\), Paramagnetic.</li>
+<li><b>With SFL</b> (e.g., \([\text{Cu(NH}_3)_4]^{2+}\), \([\text{Cu(CN)}_4]^{2-}\)): Experimentally, \([\text{Cu(NH}_3)_4]^{2+}\) is <b>Square Planar (\(dsp^2\))</b> with \(n=1\) (paramagnetic).</li>
+<li><b>VBT Explanation:</b> To vacate one \(3d_{x^2-y^2}\) orbital for \(dsp^2\) hybridisation, VBT assumed that the \(9^{\text{th}}\) unpaired electron of \(3d\) is promoted to the higher energy \(4p_z\) orbital.</li>
+<li><b>Huggins' Suggestion (Objection to VBT):</b> Huggins pointed out that if the unpaired electron were really promoted to the high-energy outer \(4p_z\) orbital, it would be loosely bound and \([\text{Cu(NH}_3)_4]^{2+}\) should be easily oxidised (\([\text{Cu(NH}_3)_4]^{2+} \rightarrow [\text{Cu(NH}_3)_4]^{3+} + e^-\)), acting as a strong reducing agent. However, <b>experiments do not support this</b>—this oxidation is thermodynamically not possible.</li>
+<li><b>Actual Reason (CFT Explanation):</b> In a square planar field, the \(d_{x^2-y^2}\) orbital rises highest in energy while \(d_{z^2}, d_{xy}, d_{xz}, d_{yz}\) are lower. Thus the \(9^{\text{th}}\) electron simply occupies the \(3d_{x^2-y^2}\) orbital (no promotion to \(4p\) occurs!), and square planar geometry is favoured due to extra CFSE stability.</li>
+</ul></div>
+</section>
+<!-- ===================== CRYSTAL FIELD THEORY ===================== -->
+<section class="topic">
+<h2 id="crystal-field-theory">Crystal Field Theory (CFT)</h2>
+<div class="def-box"><span class="box-label">Core Postulates of CFT</span>
+<p>CFT assumes that the interaction between the central metal ion and ligands is <b>purely electrostatic</b> in nature:</p>
+<ul>
+<li><b>Anionic ligands</b> are treated as stationary negative point charges \(\implies\) purely <b>ion–ion interaction</b>.</li>
+<li><b>Neutral ligands</b> are treated as point dipoles with their negative end directed towards the metal cation \(\implies\) purely <b>ion–dipole interaction</b>.</li>
+<li>When ligands are infinitely far from the central metal ion, all five \((n-1)d\) orbitals (\(d_{xy}, d_{yz}, d_{xz}, d_{x^2-y^2}, d_{z^2}\)) are <b>degenerate</b> (equal in energy).</li>
+<li>As ligands approach in a hypothetical spherical field, all five \(d\)-orbitals experience uniform repulsion and rise equally in energy (the <b>Barycentre</b> / average energy state).</li>
+</ul></div>
+
+<h3 id="cft-octahedral">1. Crystal Field Splitting in an Octahedral Field</h3>
+<p>In an octahedral complex, 6 ligands approach the central metal ion along the \(\pm x, \pm y, \pm z\) axes (the 6 face centres of a cube).</p>
+<ul>
+<li><b>Axial \(d\)-orbitals (\(e_g\) set: \(d_{x^2-y^2}, d_{z^2}\)):</b> Lobes point directly along the axes towards the approaching ligands \(\implies\) experience <b>high repulsion</b> \(\implies\) energy rises by <b>\(+0.6\,\Delta_o\)</b> (or \(+6\,Dq\)).</li>
+<li><b>Non-axial \(d\)-orbitals (\(t_{2g}\) set: \(d_{xy}, d_{yz}, d_{xz}\)):</b> Lobes point in between the axes \(\implies\) experience <b>less repulsion</b> \(\implies\) energy lowers by <b>\(-0.4\,\Delta_o\)</b> (or \(-4\,Dq\)).</li>
+<li>The energy separation between \(t_{2g}\) and \(e_g\) sets is called the <b>Crystal Field Splitting Energy (\(\Delta_o\) or \(10\,Dq\))</b>.</li>
+</ul>
+
+<figure class="fig">
+<svg viewBox="0 0 620 270" role="img" aria-label="Crystal field splitting diagram for an octahedral complex">
+  <!-- Free metal ion -->
+  <text x="20" y="210" class="s-txt" font-weight="bold">Free Metal Ion</text>
+  <line x1="25" y1="185" x2="125" y2="185" class="s-line"/>
+  <text x="20" y="226" class="s-txt">5 degenerate d-orbitals</text>
+
+  <!-- Spherical field -->
+  <path d="M125 185 L185 135" class="s-dash"/>
+  <text x="175" y="105" class="s-txt" font-weight="bold">Spherical Field</text>
+  <line x1="185" y1="135" x2="285" y2="135" class="s-line"/>
+  <text x="180" y="152" class="s-txt">Average energy (Barycentre)</text>
+
+  <!-- Barycentre line -->
+  <line x1="285" y1="135" x2="540" y2="135" class="s-dash"/>
+
+  <!-- Splitting to eg and t2g -->
+  <path d="M285 135 L365 65" class="s-thin"/>
+  <path d="M285 135 L365 185" class="s-thin"/>
+
+  <!-- eg set -->
+  <line x1="365" y1="65" x2="405" y2="65" class="s-curve"/>
+  <line x1="420" y1="65" x2="460" y2="65" class="s-curve"/>
+  <text x="365" y="48" class="s-txt" font-weight="bold" fill="var(--c-pos)">e_g set (dx²−y², dz²)</text>
+
+  <!-- t2g set -->
+  <line x1="350" y1="185" x2="385" y2="185" class="s-curve"/>
+  <line x1="398" y1="185" x2="433" y2="185" class="s-curve"/>
+  <line x1="446" y1="185" x2="481" y2="185" class="s-curve"/>
+  <text x="350" y="206" class="s-txt" font-weight="bold" fill="var(--c-accent)">t₂g set (dxy, dyz, dxz)</text>
+
+  <!-- Arrows and labels -->
+  <path d="M510 135 V68" class="s-line arr"/>
+  <text x="518" y="102" class="s-txt" fill="var(--c-pos)">+0.6 Δₒ (+6 Dq)</text>
+  <path d="M510 135 V182" class="s-line arb"/>
+  <text x="518" y="164" class="s-txt" fill="var(--c-accent)">−0.4 Δₒ (−4 Dq)</text>
+  <path d="M595 68 V182" class="s-line" marker-start="url(#arw)" marker-end="url(#arw)"/>
+  <text x="545" y="235" class="s-txt" font-weight="bold">Δₒ = 10 Dq</text>
+</svg>
+<figcaption>Crystal field splitting of (n−1)d orbitals in an octahedral field.</figcaption>
+</figure>
+
+<h3 id="cfse-octahedral">2. Crystal Field Stabilisation Energy (CFSE)</h3>
+<div class="formula-box"><span class="box-label">Formula</span>
+\[ \text{CFSE} = \left[-0.4\,n(t_{2g}) + 0.6\,n(e_g)\right]\Delta_o + n_p\,P \]
+<p>where \(n(t_{2g})\) = number of electrons in \(t_{2g}\), \(n(e_g)\) = number of electrons in \(e_g\), \(P\) = mean pairing energy, and \(n_p\) = number of <b>extra</b> electron pairs formed due to the ligand field compared to the free metal ion (\(n_p = \text{Total paired orbitals in complex} - \text{Paired orbitals in free ion}\)).</p></div>
+
+<ul>
+<li><b>Strong Field Ligand (\(\Delta_o > P\)):</b> Pairing takes place in \(t_{2g}\) before \(e_g\) is occupied (Low Spin).</li>
+<li><b>Weak Field Ligand (\(\Delta_o < P\)):</b> Electrons occupy \(e_g\) singly before pairing in \(t_{2g}\) (High Spin).</li>
+</ul>
+
+<table class="compare">
+<tr><th>Config</th><th>Weak Field (\(\Delta_o < P\))</th><th>CFSE (WFL)</th><th>Strong Field (\(\Delta_o > P\))</th><th>CFSE (SFL)</th></tr>
+<tr><td>\(d^1\)</td><td>\(t_{2g}^1 e_g^0\) (\(n=1\))</td><td>\(-0.4\,\Delta_o\)</td><td>\(t_{2g}^1 e_g^0\) (\(n=1\))</td><td>\(-0.4\,\Delta_o\)</td></tr>
+<tr><td>\(d^2\)</td><td>\(t_{2g}^2 e_g^0\) (\(n=2\))</td><td>\(-0.8\,\Delta_o\)</td><td>\(t_{2g}^2 e_g^0\) (\(n=2\))</td><td>\(-0.8\,\Delta_o\)</td></tr>
+<tr><td>\(d^3\)</td><td>\(t_{2g}^3 e_g^0\) (\(n=3\))</td><td>\(-1.2\,\Delta_o\)</td><td>\(t_{2g}^3 e_g^0\) (\(n=3\))</td><td>\(-1.2\,\Delta_o\)</td></tr>
+<tr><td>\(d^4\)</td><td>\(t_{2g}^3 e_g^1\) (\(n=4\))</td><td>\(-0.6\,\Delta_o\)</td><td>\(t_{2g}^4 e_g^0\) (\(n=2\))</td><td>\(-1.6\,\Delta_o + 1P\)</td></tr>
+<tr><td>\(d^5\)</td><td>\(t_{2g}^3 e_g^2\) (\(n=5\))</td><td>\(0.0\,\Delta_o\)</td><td>\(t_{2g}^5 e_g^0\) (\(n=1\))</td><td>\(-2.0\,\Delta_o + 2P\)</td></tr>
+<tr><td>\(d^6\)</td><td>\(t_{2g}^4 e_g^2\) (\(n=4\))</td><td>\(-0.4\,\Delta_o\)</td><td>\(t_{2g}^6 e_g^0\) (\(n=0\))</td><td>\(-2.4\,\Delta_o + 2P\)</td></tr>
+<tr><td>\(d^7\)</td><td>\(t_{2g}^5 e_g^2\) (\(n=3\))</td><td>\(-0.8\,\Delta_o\)</td><td>\(t_{2g}^6 e_g^1\) (\(n=1\))</td><td>\(-1.8\,\Delta_o + 1P\)</td></tr>
+<tr><td>\(d^8\)</td><td>\(t_{2g}^6 e_g^2\) (\(n=2\))</td><td>\(-1.2\,\Delta_o\)</td><td>\(t_{2g}^6 e_g^2\) (\(n=2\))</td><td>\(-1.2\,\Delta_o\)</td></tr>
+<tr><td>\(d^9\)</td><td>\(t_{2g}^6 e_g^3\) (\(n=1\))</td><td>\(-0.6\,\Delta_o\)</td><td>\(t_{2g}^6 e_g^3\) (\(n=1\))</td><td>\(-0.6\,\Delta_o\)</td></tr>
+<tr><td>\(d^{10}\)</td><td>\(t_{2g}^6 e_g^4\) (\(n=0\))</td><td>\(0.0\,\Delta_o\)</td><td>\(t_{2g}^6 e_g^4\) (\(n=0\))</td><td>\(0.0\,\Delta_o\)</td></tr>
+</table>
+
+<p><b>Key Point:</b> For \(d^8, d^9, d^{10}\), the number of paired orbitals in the complex equals that in the free ion, so \(n_p = 0\) (no extra pairing due to ligand).</p>
+
+<h3 id="jahn-teller">3. Jahn–Teller Distortion</h3>
+<div class="def-box"><span class="box-label">Jahn–Teller Theorem</span>
+<p>In a non-linear octahedral molecule, if the \(d\)-orbitals (\(t_{2g}\) or \(e_g\)) are <b>unsymmetrically filled</b>, the molecule undergoes geometrical distortion to remove degeneracy and lower its overall energy.</p></div>
+
+<ul>
+<li><b>\(t_{2g}\text{ (sym)} + e_g\text{ (sym)}\)</b> (e.g., \(d^3, d^8, \text{HS } d^5, \text{LS } d^6, d^{10}\)): <b>No Jahn–Teller distortion</b> \(\implies\) all 6 \(\text{M–L}\) bond lengths are equal (perfect octahedron).</li>
+<li><b>\(t_{2g}\text{ (unsym)} + e_g\text{ (sym)}\)</b> (e.g., \(t_{2g}^1, t_{2g}^2, t_{2g}^4, t_{2g}^5\)): <b>Slight (weak) distortion</b>.</li>
+<li><b>\(t_{2g}\text{ (sym)} + e_g\text{ (unsym)}\)</b> (i.e. \(e_g\) has an odd number of electrons: \(e_g^1\) as in \(\text{HS } d^4, \text{LS } d^7\); or \(e_g^3\) as in \(d^9\) like \([\text{Cu(NH}_3)_6]^{2+}, [\text{Cu(H}_2\text{O)}_6]^{2+}\)): <b>Strong Jahn–Teller distortion</b>!</li>
+</ul>
+
+<p><b>Two Types of Tetragonal Distortion (along \(z\)-axis):</b></p>
+<ul>
+<li><b>Tetragonal Elongation (Z-out, most common):</b> \(d_{z^2}\) has more electron density than \(d_{x^2-y^2}\) (e.g., \(d_{z^2}^2 d_{x^2-y^2}^1\) in \(d^9\)), so ligands along \(\pm z\) are repelled further away \(\implies\) <b>2 axial bonds are longer</b> and 4 equatorial bonds are shorter.</li>
+<li><b>Tetragonal Compression (Z-in):</b> \(d_{x^2-y^2}\) has more electron density than \(d_{z^2}\), so ligands along \(\pm z\) move closer \(\implies\) <b>2 axial bonds are shorter</b> and 4 equatorial bonds are longer.</li>
+</ul>
+
+<h3 id="cft-tetrahedral-sqplanar">4. Splitting in Tetrahedral &amp; Square Planar Fields</h3>
+<p><b>(A) Tetrahedral Field:</b></p>
+<ul>
+<li>4 ligands approach along <b>alternate corners of a cube</b> (i.e., between the axes). None of the ligands directly faces any \(d\)-orbital.</li>
+<li>The non-axial \(t_2\) set (\(d_{xy}, d_{yz}, d_{xz}\)) lies closer to the ligands and rises in energy by <b>\(+0.4\,\Delta_t\)</b>, while the axial \(e\) set (\(d_{x^2-y^2}, d_{z^2}\)) lowers in energy by <b>\(-0.6\,\Delta_t\)</b>. (Note: no <i>g</i> subscript because a tetrahedron lacks a centre of symmetry).</li>
+<li><b>Relation between \(\Delta_t\) and \(\Delta_o\):</b> \(\Delta_t \approx \dfrac{4}{9}\,\Delta_o\).</li>
+<li>\(\Delta_t\) is much smaller than \(\Delta_o\) because: (i) there are only 4 ligands instead of 6, and (ii) no ligand approaches directly along any \(d\)-orbital lobe. Because \(\Delta_t < P\) always, <b>no low-spin tetrahedral complexes exist</b> (all tetrahedral complexes are high spin).</li>
+</ul>
+
+<figure class="fig">
+<svg viewBox="0 0 640 245" role="img" aria-label="Crystal field splitting in tetrahedral and square planar fields">
+  <!-- Tetrahedral -->
+  <text x="45" y="20" class="s-txt" font-weight="bold">Tetrahedral Splitting (Δt ≈ 4/9 Δₒ)</text>
+  <line x1="20" y1="125" x2="80" y2="125" class="s-line"/><text x="15" y="142" class="s-txt">Barycentre</text>
+  <line x1="80" y1="125" x2="275" y2="125" class="s-dash"/>
+  <path d="M80 125 L130 75" class="s-thin"/>
+  <path d="M80 125 L130 185" class="s-thin"/>
+  <line x1="125" y1="75" x2="155" y2="75" class="s-curve"/>
+  <line x1="165" y1="75" x2="195" y2="75" class="s-curve"/>
+  <line x1="205" y1="75" x2="235" y2="75" class="s-curve"/>
+  <text x="125" y="58" class="s-txt" font-weight="bold" fill="var(--c-pos)">t₂ (dxy, dyz, dxz) +0.4 Δt</text>
+  <line x1="145" y1="185" x2="180" y2="185" class="s-curve"/>
+  <line x1="195" y1="185" x2="230" y2="185" class="s-curve"/>
+  <text x="135" y="205" class="s-txt" font-weight="bold" fill="var(--c-accent)">e (dx²−y², dz²) −0.6 Δt</text>
+
+  <!-- Divider -->
+  <line x1="315" y1="15" x2="315" y2="235" class="s-dash"/>
+
+  <!-- Square Planar -->
+  <text x="375" y="20" class="s-txt" font-weight="bold">Square Planar Splitting (Δsp ≈ 1.3 Δₒ)</text>
+  <line x1="460" y1="45" x2="520" y2="45" class="s-curve"/><text x="530" y="49" class="s-txt" font-weight="bold" fill="var(--c-pos)">dx²−y² (highest)</text>
+  <line x1="460" y1="95" x2="520" y2="95" class="s-curve"/><text x="530" y="99" class="s-txt">dxy</text>
+  <line x1="460" y1="145" x2="520" y2="145" class="s-curve"/><text x="530" y="149" class="s-txt">dz²</text>
+  <line x1="440" y1="195" x2="480" y2="195" class="s-curve"/>
+  <line x1="495" y1="195" x2="535" y2="195" class="s-curve"/><text x="545" y="199" class="s-txt">dxz, dyz (lowest)</text>
+  <text x="345" y="226" class="s-txt">Order: dx²−y² &gt; dxy &gt; dz² &gt; dxz = dyz</text>
+</svg>
+<figcaption>d-Orbital energy ordering in tetrahedral (left) and square planar (right) crystal fields.</figcaption>
+</figure>
+
+<p><b>Special Cases of Tetrahedral Complexes (\(d^0\) systems with \(d^3s\) hybridisation):</b></p>
+<ul>
+<li><b>\(\text{MnO}_4^-\) (Permanganate ion):</b> \(\text{Mn}^{7+}\) (\(3d^0\)), \(d^3s\) hybridisation, Tetrahedral, Diamagnetic, intense purple colour due to <b>Ligand-to-Metal Charge Transfer (LMCT)</b>.</li>
+<li><b>\(\text{MnO}_4^{2-}\) (Manganate ion):</b> \(\text{Mn}^{6+}\) (\(3d^1\)), \(d^3s\) hybridisation, Tetrahedral, Paramagnetic (\(n=1\)), green colour.</li>
+<li><b>\(\text{CrO}_4^{2-}\) (Chromate, yellow) &amp; \(\text{Cr}_2\text{O}_7^{2-}\) (Dichromate, orange):</b> \(\text{Cr}^{6+}\) (\(3d^0\)), \(d^3s\), Tetrahedral, Diamagnetic (colour due to LMCT).</li>
+<li><b>\(\text{FeO}_4^{2-}\) (Ferrate):</b> \(\text{Fe}^{6+}\) (\(3d^2\)), Tetrahedral, Paramagnetic (\(n=2\)).</li>
+</ul>
+
+<p><b>(B) Square Planar Field:</b></p>
+<ul>
+<li>Obtained by removing the two axial (\(\pm z\)) ligands from an octahedron; electron density along \(z\) drops, lowering \(d_{z^2}, d_{xz}, d_{yz}\).</li>
+<li>Energy order of \(d\)-orbitals: <b>\(d_{x^2-y^2} > d_{xy} > d_{z^2} > d_{xz} = d_{yz}\)</b>.</li>
+<li>\(\Delta_{sp} \approx 1.3\,\Delta_o\) (so \(\Delta_{sp} > \Delta_o > \Delta_t\)).</li>
+<li>Most common for \(d^8\) systems (\(\text{Ni}^{2+}\) with SFL, \(\text{Pd}^{2+}, \text{Pt}^{2+}, \text{Au}^{3+}\)) and \(d^9\) (\(\text{Cu}^{2+}\)).</li>
+</ul>
+
+<h3 id="factors-stability-colour">5. Factors Affecting \(\Delta\), Complex Stability &amp; Colour</h3>
+<p><b>Factors Increasing Crystal Field Splitting (\(\Delta\)):</b></p>
+<ol>
+<li><b>Higher oxidation state / charge density on metal cation:</b> \(\Delta_o \propto \text{Oxidation state}\) (e.g., \([\text{Fe(H}_2\text{O)}_6]^{3+} > [\text{Fe(H}_2\text{O)}_6]^{2+}\)).</li>
+<li><b>Period / Principal quantum number of \(d\)-orbitals:</b> \(\Delta_o\) increases by \(30\text{–}50\%\) on moving down a group: <b>\(3d < 4d < 5d\)</b> (due to higher \(Z_{\text{eff}}\) and better spatial overlap). Hence all \(4d\) and \(5d\) complexes behave as Strong Field (Low Spin).</li>
+<li><b>Nature of Ligands (Spectrochemical Series):</b>
+\[ \text{I}^- < \text{Br}^- < \text{S}^{2-} < \text{SCN}^- < \text{Cl}^- < \text{NO}_3^- < \text{N}_3^- < \text{F}^- < \text{OH}^- < \text{C}_2\text{O}_4^{2-} \approx \text{H}_2\text{O} < \text{NCS}^- < \text{EDTA}^{4-} < \text{NH}_3 < \text{en} < \text{NO}_2^- < \text{CN}^- < \text{CO} \]
+<p><i>Memory Mnemonic (Hindi):</i> <b>"आई बर्बादी शनि क्लास से फरार, ऑक्सालेटो वाली पानी में नाचे; EDTA, NH₃, en, NO₂, CN, CO"</b> (\(\text{I}^- < \text{Br}^- < \text{S}^{2-} < \text{SCN}^- < \text{Cl}^- < \text{F}^- < \text{OH}^- < \text{C}_2\text{O}_4^{2-} < \text{H}_2\text{O} < \text{NCS}^- < \text{EDTA}^{4-} < \text{NH}_3 < \text{en} < \text{NO}_2^- < \text{CN}^- < \text{CO}\)).</p>
+<p>General donor trend: <b>Halide donor (\(\text{X}^-\)) &lt; \(\text{O}\)-donor &lt; \(\text{N}\)-donor &lt; \(\text{P}\)-donor &lt; \(\text{C}\)-donor</b>.</p></li>
+<li><b>Geometry:</b> \(\Delta_{sp} > \Delta_o > \Delta_t\).</li>
+</ol>
+
+<p><b>Stepwise &amp; Overall Formation Constants:</b></p>
+<div class="formula-box"><span class="box-label">Stability Constants</span>
+\[ \text{M} + \text{L} \rightleftharpoons \text{ML} \quad (K_1), \qquad \text{ML} + \text{L} \rightleftharpoons \text{ML}_2 \quad (K_2), \quad \dots \quad \text{ML}_{n-1} + \text{L} \rightleftharpoons \text{ML}_n \quad (K_n) \]
+\[ \beta_n = \frac{[\text{ML}_n]}{[\text{M}][\text{L}]^n} = K_1 \times K_2 \times K_3 \times \cdots \times K_n \]
+\[ \log\beta_n = \log K_1 + \log K_2 + \cdots + \log K_n, \qquad K_{\text{dissociation}} = \frac{1}{\beta_n} \]
+<p>Generally, stepwise stability constants follow \(K_1 > K_2 > K_3 > \cdots > K_n\) (due to statistical and steric factors).</p></div>
+
+<p><b>Colour of Coordination Compounds (Complementary Colour Wheel):</b></p>
+<ul>
+<li>Colour arises primarily due to <b>\(d\text{–}d\) electronic transition</b> in the visible region (requires at least one unpaired \(d\)-electron in split \(d\)-orbitals; \(d^0\) and \(d^{10}\) complexes are generally colourless unless charge transfer occurs).</li>
+<li>Energy absorbed: \(\Delta_o = \dfrac{hc}{\lambda_{\text{absorbed}}} \implies \Delta_o \propto \dfrac{1}{\lambda_{\text{absorbed}}}\).</li>
+<li><b>Example:</b> \([\text{Ti(H}_2\text{O)}_6]^{3+}\) (\(3d^1\)) absorbs blue-green/yellow-green light and appears <b>violet/purple</b>. On heating, water is lost and anhydrous \(\text{TiCl}_3\) becomes colourless. Similarly, \(\text{CuSO}_4\cdot 5\text{H}_2\text{O}\) is <b>blue</b>, while anhydrous \(\text{CuSO}_4\) is <b>white/colourless</b>.</li>
+<li><b>Effect of ligand strength on absorbed wavelength:</b> For \([\text{Ni(H}_2\text{O)}_6]^{2+}\) (green), \([\text{Ni(NH}_3)_6]^{2+}\) (blue), and \([\text{Ni(en)}_3]^{2+}\) (violet): ligand strength increases \(\text{H}_2\text{O} < \text{NH}_3 < \text{en}\), so \(\Delta_o\) increases and \(\lambda_{\text{absorbed}}\) decreases (\(\text{Red} > \text{Orange} > \text{Yellow/Green}\)).</li>
+<li><i>Hydrated Transition Metal Ion Colour Mnemonic:</i>
+  <ul>
+    <li>\(\text{Fe}^{2+}, \text{Ni}^{2+}, \text{Cr}^{3+}\) \(\rightarrow\) <b>Green</b> (<i>"फेनी करेला Green"</i>)</li>
+    <li>\(\text{Mn}^{2+}, \text{Co}^{2+}\) \(\rightarrow\) <b>Pink</b> (<i>"मन को Pink पसंद है"</i>)</li>
+    <li>\(\text{Cu}^{2+}\) \(\rightarrow\) <b>Blue</b> (<i>"कुकर Blue"</i>); \(\text{Fe}^{3+}\) \(\rightarrow\) <b>Yellow</b>.</li>
+  </ul>
+</li>
+<li><b>Energy unit conversion:</b> \(1\text{ kJ mol}^{-1} = 83.7\text{ cm}^{-1}\).</li>
+</ul>
+</section>
+<!-- ===================== ISOMERISM ===================== -->
+<section class="topic">
+<h2 id="isomerism">Isomerism in Coordination Compounds</h2>
+<p>Compounds having the same molecular formula but different structural or spatial arrangements of ligands around the central metal atom are called <b>isomers</b>. During isomer formation, the <b>oxidation state</b> and <b>coordination number</b> of the central metal atom do not change.</p>
+
+<h3 id="structural-isomerism">1. Structural Isomerism</h3>
+<ol>
+<li><b>Ionisation Isomerism:</b>
+  <ul>
+    <li>Arises when exchange of an anionic ligand takes place between the coordination sphere \([\,]\) and the ionisation sphere (counter-ion).</li>
+    <li>Produces different ions in solution, distinguished by precipitation tests, molar conductivity, and colour:
+      <br>\([\text{Co}(\text{NH}_3)_5\text{SO}_4]\text{Br}\) (red-violet; gives pale yellow \(\text{AgBr}\) ppt with \(\text{AgNO}_3\), no ppt with \(\text{BaCl}_2\)) and \([\text{Co}(\text{NH}_3)_5\text{Br}]\text{SO}_4\) (red; gives white \(\text{BaSO}_4\) ppt with \(\text{BaCl}_2\), no ppt with \(\text{AgNO}_3\)).
+    </li>
+    <li>For \([\text{Co}(\text{NH}_3)_4\text{ClBr}]\text{NO}_3\): \(3\) ionisation isomers exist (depending on whether \(\text{NO}_3^-\), \(\text{Br}^-\), or \(\text{Cl}^-\) is outside).</li>
+  </ul>
+</li>
+<li><b>Hydrate (Solvate) Isomerism:</b>
+  <ul>
+    <li>Similar to ionisation isomerism, where \(\text{H}_2\text{O}\) molecules are exchanged between the coordination sphere and water of crystallisation outside \([\,]\).</li>
+    <li>Distinguished by \(\text{AgNO}_3\) precipitate amount, dehydrating agent (conc. \(\text{H}_2\text{SO}_4\)) mass loss, and conductivity:
+      <ul>
+        <li>\([\text{Cr}(\text{H}_2\text{O})_6]\text{Cl}_3\) (violet, \(3\text{ mol AgCl}\) ppt)</li>
+        <li>\([\text{Cr}(\text{H}_2\text{O})_5\text{Cl}]\text{Cl}_2\cdot\text{H}_2\text{O}\) (blue-green, \(2\text{ mol AgCl}\) ppt)</li>
+        <li>\([\text{Cr}(\text{H}_2\text{O})_4\text{Cl}_2]\text{Cl}\cdot 2\text{H}_2\text{O}\) (dark green, \(1\text{ mol AgCl}\) ppt)</li>
+      </ul>
+    </li>
+    <li><b>Both ionisation and hydrate isomers:</b> e.g., \([\text{Co}(\text{H}_2\text{O})_5\text{Cl}]\text{Br}_2\), \([\text{Co}(\text{H}_2\text{O})_5\text{Br}]\text{ClBr}\), \([\text{Co}(\text{H}_2\text{O})_4\text{ClBr}]\text{Br}\cdot\text{H}_2\text{O}\), \([\text{Co}(\text{H}_2\text{O})_4\text{Br}_2]\text{Cl}\cdot\text{H}_2\text{O}\), etc. (up to 16 total structural/stereo combinations).</li>
+  </ul>
+</li>
+<li><b>Coordination Isomerism:</b>
+  <ul>
+    <li>Shown by ionic complexes in which <b>both cation and anion are complex spheres</b>; arises by interchange of ligands between the cationic and anionic coordination spheres.</li>
+    <li><b>Same metal in both spheres (e.g., \([\text{Co}(\text{NH}_3)_6][\text{Co}(\text{CN})_6]\)):</b>
+      <br>\([\text{Co}(\text{NH}_3)_6][\text{Co}(\text{CN})_6]\), \([\text{Co}(\text{NH}_3)_5(\text{CN})][\text{Co}(\text{NH}_3)(\text{CN})_5]\), \([\text{Co}(\text{NH}_3)_4(\text{CN})_2][\text{Co}(\text{NH}_3)_2(\text{CN})_4]\) (note: \([\text{Co}(\text{NH}_3)_3(\text{CN})_3]\) is neutral, not ionic) \(\implies\) <b>3 coordination isomers</b>.</li>
+    <li><b>Different metals in both spheres (e.g., \([\text{Co}(\text{NH}_3)_6][\text{Cr}(\text{CN})_6]\)):</b>
+      <br>\((6,0)/(0,6)\), \((5,1)/(1,5)\), \((4,2)/(2,4)\), \((2,4)/(4,2)\), \((1,5)/(5,1)\), \((0,6)/(6,0)\) \(\implies\) <b>6 coordination isomers</b>.</li>
+    <li>For \(\text{CN} = 4\): \([\text{Pt}(\text{NH}_3)_4][\text{CuCl}_4]\) (different metals \(\rightarrow\) <b>4 isomers</b>); \([\text{Pt}(\text{NH}_3)_4][\text{PtCl}_4]\) (same metal \(\rightarrow\) <b>2 isomers</b>: \([\text{Pt}(\text{NH}_3)_4][\text{PtCl}_4]\) and \([\text{Pt}(\text{NH}_3)_3\text{Cl}][\text{Pt}(\text{NH}_3)\text{Cl}_3]\)).</li>
+  </ul>
+</li>
+<li><b>Linkage Isomerism:</b>
+  <ul>
+    <li>Shown by complexes containing <b>ambidentate ligands</b> (e.g., \(\text{NO}_2^-/\text{ONO}^-\), \(\text{SCN}^-/\text{NCS}^-\), \(\text{CN}^-/\text{NC}^-\)), where the donor atom linked to the central metal atom is different.</li>
+    <li>Distinguished by colour intensity and IR spectroscopy (not by ionisation tests).</li>
+    <li>Examples: \([\text{Co}(\text{NH}_3)_5(\text{NO}_2)]\text{Cl}_2\) (yellow) &amp; \([\text{Co}(\text{NH}_3)_5(\text{ONO})]\text{Cl}_2\) (red); \([\text{Co}(\text{NH}_3)_5(\text{SCN})]\text{SO}_4\) &amp; \([\text{Co}(\text{NH}_3)_5(\text{NCS})]\text{SO}_4\).</li>
+    <li><b>Counting linkage isomers:</b>
+      <ul>
+        <li>\([\text{Pt}(\text{NH}_3)_2(\text{CN})_2]\): \((\text{CN})_2\), \((\text{CN})(\text{NC})\), \((\text{NC})_2\) \(\implies\) <b>3 linkage isomers</b>.</li>
+        <li>\([\text{Pt}(\text{NH}_3)_2(\text{CN})(\text{SCN})]\): \((\text{CN})(\text{SCN})\), \((\text{CN})(\text{NCS})\), \((\text{NC})(\text{SCN})\), \((\text{NC})(\text{NCS})\) \(\implies\) <b>4 linkage isomers</b> (and each is \([\text{M}a_2bc]\) with 2 GI \(\implies\) <b>8 total stereoisomers</b>!).</li>
+        <li>\([\text{Pt}(\text{CN})_4]^{2-}\): \((\text{CN})_4\), \((\text{CN})_3(\text{NC})\), \((\text{CN})_2(\text{NC})_2\), \((\text{CN})(\text{NC})_3\), \((\text{NC})_4\) \(\implies\) <b>5 linkage isomers</b>.</li>
+      </ul>
+    </li>
+  </ul>
+</li>
+<li><b>Ligand Isomerism:</b>
+  <ul>
+    <li>Arises when the ligand itself exists as two or more organic isomers, e.g., <b>pn</b> (propane-1,2-diamine) vs <b>tn</b> (propane-1,3-diamine) in \([\text{Co}(\text{pn})_3]^{3+}\) and \([\text{Co}(\text{tn})_3]^{3+}\).</li>
+  </ul>
+</li>
+<li><b>Coordination Position Isomerism:</b>
+  <ul>
+    <li>Shown by <b>bridging (multinuclear) complexes</b> when non-bridging ligands are distributed differently between the two metal centres:
+      <br>Unsymmetrical: \([(\text{NH}_3)_4\text{Co}(\mu\text{-OH})_2\text{Co}(\text{NH}_3)_2\text{Cl}_2]^{2+}\) vs Symmetrical: \([\text{Cl}(\text{NH}_3)_3\text{Co}(\mu\text{-OH})_2\text{Co}(\text{NH}_3)_3\text{Cl}]^{2+}\).</li>
+  </ul>
+</li>
+<li><b>Polymerisation Isomerism (Not True Isomers):</b>
+  <ul>
+    <li>Compounds having the <b>same empirical formula</b> but different molecular formulas (different formula weights and boiling points), e.g., \([\text{Pt}(\text{NH}_3)_2\text{Cl}_2]\) (1x), \([\text{Pt}(\text{NH}_3)_4][\text{PtCl}_4]\) (2x), \([\text{Pt}(\text{NH}_3)_3\text{Cl}]_2[\text{PtCl}_4]\) (3x); or \([\text{Fe}(\text{NH}_3)_3(\text{CN})_3]\) and \([\text{Fe}(\text{NH}_3)_6][\text{Fe}(\text{CN})_6]\).</li>
+  </ul>
+</li>
+</ol>
+
+<h3 id="non-existing-complexes">Non-Existing Complexes (Redox / Precipitation Instability)</h3>
+<p>Certain combinations of metal cations and ligands do not form stable complexes because spontaneous <b>redox reaction</b> or <b>insoluble precipitate</b> formation takes place:</p>
+<ul>
+<li>\(\text{Cu}^{2+} + \text{I}^- \longrightarrow \text{Cu}_2\text{I}_2\downarrow + \text{I}_2\) (\([\text{CuI}_4]^{2-}\) does not exist).</li>
+<li>\(\text{Fe}^{3+} + \text{I}^- \longrightarrow \text{Fe}^{2+} + \frac{1}{2}\text{I}_2\) (\([\text{FeI}_6]^{3-}\) does not exist).</li>
+<li>\(\text{Cu}^{2+} + \text{CN}^- \longrightarrow \text{CuCN}\downarrow + \frac{1}{2}(\text{CN})_2\) (\([\text{Cu}(\text{CN})_4]^{2-}\) is unstable and reduces to \([\text{Cu}(\text{CN})_4]^{3-}\)).</li>
+<li>\(\text{Ni}^{2+} + \text{S}^{2-} \longrightarrow \text{NiS}\downarrow\) (black ppt); \(\text{Zn}^{2+} + \text{S}^{2-} \longrightarrow \text{ZnS}\downarrow\).</li>
+<li>\([\text{CoF}_6]^{2-}\) does not exist (\(\text{Co}^{4+}\) oxidises \(\text{F}^-\) / unstable).</li>
+</ul>
+
+<h3 id="stereoisomerism-cn4">2. Stereoisomerism (CN = 2, 3, and 4)</h3>
+<ul>
+<li><b>\(\text{CN} = 2\) (Linear) &amp; \(\text{CN} = 3\) (Trigonal Planar):</b> All relative positions are identical \(\implies\) <b>No Geometrical Isomerism (GI)</b> and <b>No Optical Isomerism (OI)</b> (due to plane of symmetry).</li>
+<li><b>\(\text{CN} = 4\) (Tetrahedral):</b>
+  <ul>
+    <li>All bond angles are \(109^\circ 28'\) and all 4 positions are equidistant from each other \(\implies\) <b>Tetrahedral complexes NEVER show Geometrical Isomerism (GI)</b>.</li>
+    <li><b>Optical Isomerism (OI) in Tetrahedral Complexes:</b>
+      <ul>
+        <li>\([\text{M}a_4]\), \([\text{M}a_3b]\), \([\text{M}a_2b_2]\), \([\text{M}a_2bc]\): Have a plane of symmetry \(\implies\) <b>Optically Inactive (No OI)</b>.</li>
+        <li>\([\text{M}abcd]\) (all 4 monodentate ligands different): Chiral \(\implies\) <b>Shows Optical Isomerism (2 enantiomers)</b>.</li>
+        <li>\([\text{M}(\text{AA})_2]\) with symmetrical bidentate ligands having no chiral centre (e.g., \([\text{Zn}(\text{acac})_2]\), \([\text{Be}(\text{acac})_2]\)): Has planes of symmetry \(\implies\) <b>Optically Inactive</b>.</li>
+        <li>\([\text{M}(\text{AB})_2]\) with <b>unsymmetrical bidentate ligands</b> (e.g., \([\text{Zn}(\text{gly})_2]\), \([\text{Be}(\text{gly})_2]\), \([\text{Be}(\text{benzoylacetonato})_2]\)): Lacks plane/centre of symmetry \(\implies\) <b>Optically Active (2 enantiomers)!</b></li>
+      </ul>
+    </li>
+  </ul>
+</li>
+</ul>
+
+<p><b>\(\text{CN} = 4\) (Square Planar Complexes):</b></p>
+<p><i>Pair Method Trick:</i> Group the 4 ligands into two <i>trans</i> pairs \((x\,y)(z\,w)\). Two isomers are identical if their set of <i>trans</i> pairs is identical.</p>
+<table class="compare">
+<tr><th>Complex Type</th><th>Trans Pair Combinations</th><th>Geometrical Isomers (GI)</th><th>Optical Isomers (OI)</th><th>Total Stereoisomers</th></tr>
+<tr><td>\([\text{M}a_4]\)</td><td>\((aa)(aa)\)</td><td>\(0\)</td><td>\(0\)</td><td>\(1\)</td></tr>
+<tr><td>\([\text{M}a_3b]\)</td><td>\((aa)(ab)\)</td><td>\(0\)</td><td>\(0\)</td><td>\(1\)</td></tr>
+<tr><td>\([\text{M}a_2b_2]\)</td><td>\((aa)(bb)\) [<i>trans</i>], \((ab)(ab)\) [<i>cis</i>]</td><td>\(2\)</td><td>\(0\)</td><td>\(2\)</td></tr>
+<tr><td>\([\text{M}a_2bc]\)</td><td>\((aa)(bc)\) [<i>trans</i>], \((ab)(ac)\) [<i>cis</i>]</td><td>\(2\)</td><td>\(0\)</td><td>\(2\)</td></tr>
+<tr><td>\([\text{M}abcd]\)</td><td>\((ab)(cd)\), \((ac)(bd)\), \((ad)(bc)\)</td><td>\(3\) (2 <i>trans</i>, 1 <i>cis</i>)</td><td>\(0\)</td><td>\(3\)</td></tr>
+<tr><td>\([\text{M}(\text{AA})_2]\), \([\text{M}(\text{AA})a_2]\), \([\text{M}(\text{AA})ab]\), \([\text{M}(\text{AA})(\text{AB})]\)</td><td>Bidentate \(\text{AA}\) can only span <i>cis</i></td><td>\(0\)</td><td>\(0\)</td><td>\(1\)</td></tr>
+<tr><td>\([\text{M}(\text{AB})_2]\)</td><td><i>cis</i> (A <i>trans</i> to B) &amp; <i>trans</i> (A <i>trans</i> to A)</td><td>\(2\)</td><td>\(0^*\)</td><td>\(2^*\)</td></tr>
+<tr><td>\([\text{M}(\text{AB})ab]\)</td><td>(A <i>trans</i> to \(a\)) &amp; (A <i>trans</i> to \(b\))</td><td>\(2\)</td><td>\(0^*\)</td><td>\(2^*\)</td></tr>
+<tr><td>\([\text{M}(\text{AB})(cd)]\)</td><td>(A <i>trans</i> to \(c\)) &amp; (A <i>trans</i> to \(d\))</td><td>\(2\)</td><td>\(0^*\)</td><td>\(2^*\)</td></tr>
+</table>
+
+<div class="note-box"><span class="box-label">*Optical Isomerism in Square Planar Complexes (Chiral Ligand Exception)</span>
+<p>Normally, square planar complexes are optically inactive because the molecular plane itself acts as a plane of symmetry. However, if a bidentate ligand contains a <b>chiral carbon centre</b>, the complex becomes non-planar and <b>optically active</b>:</p>
+<ul>
+<li>\([\text{Pt}(\text{en})_2]^{2+}\) (achiral ligand) \(\implies\) Optically inactive.</li>
+<li>\([\text{Pt}(\text{bn})_2]^{2+}\) where \(\text{bn} = \text{H}_2\text{N–CH(CH}_3\text{)–CH(CH}_3\text{)–NH}_2\) (contains chiral centres) \(\implies\) Shows optically active (<i>d/l</i>) as well as meso forms!</li>
+<li>\([\text{Pd}(\text{alaninato})_2]\) where \(\text{alaninato} = \text{H}_2\text{N–CH(CH}_3\text{)–COO}^-\) (chiral \(\text{AB}\) ligand) \(\implies\) Shows both geometrical (<i>cis/trans</i>) and optical isomerism!</li>
+</ul></div>
+
+<h3 id="stereoisomerism-cn6">3. Stereoisomerism in Octahedral Complexes (CN = 6)</h3>
+<p><b>Pair Method for Octahedral Complexes:</b> Represent the 6 positions as three mutually perpendicular <i>trans</i> pairs: \((1,6)\), \((2,4)\), and \((3,5)\). Group the 6 ligands into three <i>trans</i> pairs \((xy)(zw)(uv)\). Note that a symmetrical or unsymmetrical bidentate ligand \((\text{AA})\) or \((\text{AB})\) can <b>never</b> span a <i>trans</i> position (i.e., \((AA)\) cannot be a pair).</p>
+
+<figure class="fig">
+<svg viewBox="0 0 640 215" role="img" aria-label="Octahedral numbering and facial vs meridional isomers of Ma3b3">
+  <!-- Numbering -->
+  <text x="80" y="75" class="s-txt" font-weight="bold" font-size="14">M</text>
+  <line x1="85" y1="25" x2="85" y2="125" class="s-line"/>
+  <line x1="35" y1="70" x2="135" y2="70" class="s-line"/>
+  <line x1="55" y1="100" x2="115" y2="40" class="s-thin"/>
+  <text x="81" y="18" class="s-txt">1</text>
+  <text x="81" y="140" class="s-txt">6</text>
+  <text x="22" y="74" class="s-txt">2</text>
+  <text x="140" y="74" class="s-txt">4</text>
+  <text x="118" y="38" class="s-txt">3</text>
+  <text x="45" y="112" class="s-txt">5</text>
+  <text x="20" y="165" class="s-txt">Trans pairs: (1,6), (2,4), (3,5)</text>
+  <text x="20" y="183" class="s-txt">Cis pairs: all other 12 pairs</text>
+
+  <!-- fac isomer -->
+  <text x="295" y="95" class="s-txt" font-weight="bold">Co</text>
+  <line x1="302" y1="40" x2="302" y2="150" class="s-line"/>
+  <line x1="247" y1="92" x2="357" y2="92" class="s-line"/>
+  <line x1="270" y1="125" x2="334" y2="58" class="s-thin"/>
+  <text x="292" y="34" class="s-txt" fill="var(--c-accent)" font-weight="bold">NH₃</text>
+  <text x="220" y="96" class="s-txt" fill="var(--c-accent)" font-weight="bold">NH₃</text>
+  <text x="255" y="138" class="s-txt" fill="var(--c-accent)" font-weight="bold">NH₃</text>
+  <text x="336" y="55" class="s-txt" fill="var(--c-pos)">Cl</text>
+  <text x="362" y="96" class="s-txt" fill="var(--c-pos)">Cl</text>
+  <text x="296" y="165" class="s-txt" fill="var(--c-pos)">Cl</text>
+  <text x="235" y="195" class="s-txt" font-weight="bold">fac-isomer: (ab)(ab)(ab)</text>
+
+  <!-- mer isomer -->
+  <text x="515" y="95" class="s-txt" font-weight="bold">Co</text>
+  <line x1="522" y1="40" x2="522" y2="150" class="s-line"/>
+  <line x1="467" y1="92" x2="577" y2="92" class="s-line"/>
+  <line x1="490" y1="125" x2="554" y2="58" class="s-thin"/>
+  <text x="512" y="34" class="s-txt" fill="var(--c-accent)" font-weight="bold">NH₃</text>
+  <text x="440" y="96" class="s-txt" fill="var(--c-accent)" font-weight="bold">NH₃</text>
+  <text x="512" y="165" class="s-txt" fill="var(--c-accent)" font-weight="bold">NH₃</text>
+  <text x="556" y="55" class="s-txt" fill="var(--c-pos)">Cl</text>
+  <text x="582" y="96" class="s-txt" fill="var(--c-pos)">Cl</text>
+  <text x="478" y="138" class="s-txt" fill="var(--c-pos)">Cl</text>
+  <text x="455" y="195" class="s-txt" font-weight="bold">mer-isomer: (aa)(bb)(ab)</text>
+</svg>
+<figcaption>Octahedral coordination positions and facial (fac) vs meridional (mer) isomers of [Co(NH₃)₃Cl₃].</figcaption>
+</figure>
+
+<p><b>Golden Rules for Optical Activity in Octahedral Complexes:</b></p>
+<ul>
+<li>If any <b>two identical monodentate ligands are <i>trans</i></b> to each other, i.e., a \((aa)\) pair exists (and remaining ligands don't destroy symmetry), or if two identical symmetrical bidentate ligands are <i>trans</i>, a plane of symmetry is present \(\implies\) <b>Optically Inactive</b>.</li>
+<li>For \([\text{M}(\text{AA})_2 a_2]\) or \([\text{M}(\text{AA})_2 ab]\): the <b><i>trans</i></b> isomer is optically inactive, whereas the <b><i>cis</i></b> isomer is non-planar and <b>optically active</b> (gives a \(d/l\) enantiomeric pair)!</li>
+<li>For \([\text{M}(\text{AA})_3]\) (e.g., \([\text{Co}(\text{en})_3]^{3+}\)) and \([\text{M}(\text{AB})_3]\): Non-planar propeller structure \(\implies\) <b>Optically Active</b>!</li>
+</ul>
+
+<table class="compare">
+<tr><th>Octahedral Complex Formula</th><th>Geometrical Isomers (GI)</th><th>Optically Active Forms (OA)</th><th>Enantiomeric Pairs (E)</th><th>Total Stereoisomers</th></tr>
+<tr><td>\([\text{M}a_6]\)</td><td>\(0\)</td><td>\(0\)</td><td>\(0\)</td><td>\(1\)</td></tr>
+<tr><td>\([\text{M}a_5b]\)</td><td>\(0\)</td><td>\(0\)</td><td>\(0\)</td><td>\(1\)</td></tr>
+<tr><td>\([\text{M}a_4b_2]\)</td><td>\(2\) (<i>cis, trans</i>)</td><td>\(0\)</td><td>\(0\)</td><td>\(2\)</td></tr>
+<tr><td>\([\text{M}a_4bc]\)</td><td>\(2\) (<i>cis, trans</i>)</td><td>\(0\)</td><td>\(0\)</td><td>\(2\)</td></tr>
+<tr><td>\([\text{M}a_3b_3]\)</td><td>\(2\) (<i>fac, mer</i>)</td><td>\(0\)</td><td>\(0\)</td><td>\(2\)</td></tr>
+<tr><td>\([\text{M}a_3b_2c]\)</td><td>\(3\)</td><td>\(0\)</td><td>\(0\)</td><td>\(3\)</td></tr>
+<tr><td>\([\text{M}a_3bcd]\)</td><td>\(4\)</td><td>\(2\) (from \((ab)(ac)(ad)\))</td><td>\(1\)</td><td>\(5\)</td></tr>
+<tr><td>\([\text{M}a_2b_2c_2]\)</td><td>\(5\)</td><td>\(2\) (from \((ab)(bc)(ac)\))</td><td>\(1\)</td><td>\(6\)</td></tr>
+<tr><td>\([\text{M}a_2b_2cd]\)</td><td>\(6\)</td><td>\(4\)</td><td>\(2\)</td><td>\(8\)</td></tr>
+<tr><td>\([\text{M}a_2bcde]\)</td><td>\(9\)</td><td>\(12\) (\(6 \times 2\))</td><td>\(6\)</td><td>\(15\)</td></tr>
+<tr><td>\([\text{M}abcdef]\)</td><td>\(15\)</td><td>\(30\) (\(15 \times 2\))</td><td>\(15\)</td><td>\(30\)</td></tr>
+<tr><td>\([\text{M}(\text{AA})_3]\)</td><td>\(0\)</td><td>\(2\) (<i>d, l</i>)</td><td>\(1\)</td><td>\(2\)</td></tr>
+<tr><td>\([\text{M}(\text{AA})_2 a_2]\)</td><td>\(2\) (<i>cis, trans</i>)</td><td>\(2\) (<i>cis</i> only)</td><td>\(1\)</td><td>\(3\)</td></tr>
+<tr><td>\([\text{M}(\text{AA})_2 ab]\)</td><td>\(2\) (<i>cis, trans</i>)</td><td>\(2\) (<i>cis</i> only)</td><td>\(1\)</td><td>\(3\)</td></tr>
+<tr><td>\([\text{M}(\text{AA}) a_3b]\)</td><td>\(2\)</td><td>\(0\)</td><td>\(0\)</td><td>\(2\)</td></tr>
+<tr><td>\([\text{M}(\text{AA}) a_2b_2]\)</td><td>\(3\)</td><td>\(2\) (all-<i>cis</i> form)</td><td>\(1\)</td><td>\(4\)</td></tr>
+<tr><td>\([\text{M}(\text{AA}) abcd]\)</td><td>\(6\)</td><td>\(12\)</td><td>\(6\)</td><td>\(12\)</td></tr>
+<tr><td>\([\text{M}(\text{AB})_3]\)</td><td>\(2\) (<i>fac, mer</i>)</td><td>\(4\) (both <i>fac &amp; mer</i> active)</td><td>\(2\)</td><td>\(4\)</td></tr>
+</table>
+
+<div class="example"><div class="ex-h">Question · Reaction of \([\text{Co}(\text{en})_2\text{Cl}_2]^+\) with \(\text{NH}_3\)</div>
+<p class="ex-q">\([\text{Co}(\text{en})_2\text{Cl}_2]^+ + \text{NH}_3 \longrightarrow [\text{Co}(\text{en})_2(\text{NH}_3)\text{Cl}]^{2+} + \text{Cl}^-\). How many stereoisomeric products are obtained if the reactant is (i) pure <i>trans</i>, (ii) pure <i>cis</i>?</p>
+<div class="ex-s">
+<ul>
+<li><b>(i) If reactant is <i>trans</i>-\([\text{Co}(\text{en})_2\text{Cl}_2]^+\):</b> Assuming retention of configuration, substitution of one \(\text{Cl}^-\) gives only the <b><i>trans</i></b> product (optically inactive) \(\implies\) <b>1 stereoisomeric product</b>.</li>
+<li><b>(ii) If reactant is <i>cis</i>-\([\text{Co}(\text{en})_2\text{Cl}_2]^+\):</b> Substitution gives the <b><i>cis</i></b> product, which is optically active and exists as a pair of enantiomers (<i>d</i> and <i>l</i>) \(\implies\) <b>2 stereoisomeric products</b>.</li>
+</ul>
+<p class="ex-a">Answer: (i) 1 product (<i>trans</i>); (ii) 2 products (<i>d-cis</i> and <i>l-cis</i>).</p></div></div>
+</section>
+
+<!-- ===================== ORGANOMETALLIC COMPOUNDS ===================== -->
+<section class="topic">
+<h2 id="organometallic-compounds">Organometallic Compounds (OMC)</h2>
+<div class="def-box"><span class="box-label">Definition</span>
+<p>Compounds that contain <b>at least one direct metal–carbon (\(\text{M–C}\)) bond</b>, where the carbon atom is part of an <b>organic group</b>, are called <b>organometallic compounds</b>.</p>
+<p><b>Important Exclusion:</b> Metal cyanides (\(\text{NaCN}, \text{KCN}\)), metal carbides (\(\text{CaC}_2, \text{Al}_4\text{C}_3\)), and metal carbonates (\(\text{CaCO}_3\)) are <b>not</b> considered organometallic compounds due to their predominantly ionic nature and inorganic carbon group.</p></div>
+
+<h3 id="omc-types">Types of Organometallic Compounds</h3>
+<ol>
+<li><b>\(\sigma\)-Bonded Organometallic Compounds:</b>
+  <ul>
+    <li>Contain a direct two-electron covalent \(\text{M–C}\) \(\sigma\)-bond.</li>
+    <li>Examples:
+      <ul>
+        <li><b>Grignard Reagent:</b> \(\text{R–Mg–X}\)</li>
+        <li><b>Frankland Reagent:</b> \(\text{R}_2\text{Zn}\), e.g., \(\text{Zn}(\text{CH}_3)_2\) (dimethylzinc)</li>
+        <li><b>Ziegler–Natta Catalyst:</b> \(\text{TiCl}_4 + \text{Al}(\text{C}_2\text{H}_5)_3\) (triethylaluminium)</li>
+        <li><b>Tetramethyltin (TMT):</b> \(\text{Sn}(\text{CH}_3)_4\)</li>
+        <li><b>Tetraethyllead (TEL):</b> \(\text{Pb}(\text{C}_2\text{H}_5)_4\) (used as an anti-knocking agent in petrol)</li>
+      </ul>
+    </li>
+  </ul>
+</li>
+<li><b>\(\pi\)-Bonded Organometallic Compounds (Show Synergic Bonding):</b>
+  <ul>
+    <li>Contain unsaturated organic ligands (\(\text{C}_2\text{H}_4, \text{C}_5\text{H}_5^-, \text{C}_6\text{H}_6\)) bonded to metal via \(\pi\)-electron clouds:
+      <ul>
+        <li><b>Zeise's Salt:</b> \(\text{K}[\text{PtCl}_3(\eta^2\text{-C}_2\text{H}_4)]\)</li>
+        <li><b>Ferrocene:</b> \([\text{Fe}(\eta^5\text{-C}_5\text{H}_5)_2]\) (sandwich structure)</li>
+        <li><b>Dibenzenechromium:</b> \([\text{Cr}(\eta^6\text{-C}_6\text{H}_6)_2]\) (sandwich structure)</li>
+      </ul>
+    </li>
+  </ul>
+</li>
+<li><b>Both \(\sigma\)- and \(\pi\)-Bonded Organometallic Compounds:</b>
+  <ul>
+    <li>Metal carbonyls exhibit both \(\sigma\)-donation (\(\text{OC} \rightarrow \text{M}\)) and \(\pi\)-back donation (\(\text{M} \rightarrow \text{CO}\)), e.g., \([\text{Ni}(\text{CO})_4]\), \([\text{Fe}(\text{CO})_5]\), \([\text{Cr}(\text{CO})_6]\).</li>
+  </ul>
+</li>
+</ol>
+
+<h3 id="zeises-salt">Zeise's Salt: \(\text{K}[\text{PtCl}_3(\eta^2\text{-C}_2\text{H}_4)]\)</h3>
+<p>Potassium trichlorido(\(\eta^2\)-ethene)platinate(II) is the first synthesised organometallic compound containing an alkene:</p>
+<ul>
+<li><b>Geometry &amp; Orientation:</b> Square planar around \(\text{Pt}^{2+}\) (\(5d^8, dsp^2\)), where the \(\eta^2\text{-C}_2\text{H}_4\) molecule occupies the fourth coordination site with its <b>\(\text{C=C}\) axis aligned perpendicular to the \(\text{PtCl}_3\) plane</b>.</li>
+<li><b>Bonding:</b> Synergic bonding occurs—filled \(\pi\)-bonding orbital of ethene donates electrons to a vacant hybrid orbital of \(\text{Pt}^{2+}\) (\(\sigma\)-bond), while filled \(d\)-orbital of \(\text{Pt}^{2+}\) donates back into the vacant \(\pi^*\) antibonding orbital of ethene (\(d\pi\text{–}p\pi^*\) back bonding).</li>
+<li><b>Structural Consequences:</b>
+  <ul>
+    <li>Due to \(\pi^*\) population, the \(\text{C=C}\) bond order decreases and \(\text{C–C}\) bond length increases (\(1.34\text{ \AA} \rightarrow 1.375\text{ \AA}\)).</li>
+    <li>The four \(\text{H}\) atoms of ethene bend away from \(\text{Pt}\) (loss of planarity of ethene; \(\text{C}\) rehybridises slightly from \(sp^2\) towards \(sp^3\)) by an angle of <b>\(32.5^\circ\)</b>.</li>
+    <li>Both \(\text{C}\) atoms are almost equidistant from the \(\text{Pt}^{2+}\) ion.</li>
+    <li>Due to strong <i>trans</i>-effect of ethene, the <b>\(\text{Pt–Cl}\) bond <i>trans</i> to \(\text{C}_2\text{H}_4\) is slightly longer</b> than the two <i>cis</i> \(\text{Pt–Cl}\) bonds.</li>
+  </ul>
+</li>
+</ul>
+
+<figure class="fig">
+<svg viewBox="0 0 420 185" role="img" aria-label="Structure of Zeise's salt anion [PtCl3(C2H4)]-">
+  <text x="195" y="96" class="s-txt" font-weight="bold" font-size="14">Pt²⁺</text>
+  <!-- Three Cl ligands -->
+  <line x1="215" y1="92" x2="295" y2="92" class="s-line"/>
+  <text x="302" y="96" class="s-txt" font-weight="bold">Cl (trans, longer)</text>
+  <line x1="205" y1="80" x2="235" y2="38" class="s-line"/>
+  <text x="235" y="32" class="s-txt">Cl</text>
+  <line x1="205" y1="104" x2="235" y2="146" class="s-line"/>
+  <text x="235" y="158" class="s-txt">Cl</text>
+
+  <!-- Perpendicular C=C -->
+  <line x1="120" y1="62" x2="120" y2="122" class="s-wire"/>
+  <line x1="126" y1="62" x2="126" y2="122" class="s-thin"/>
+  <text x="115" y="54" class="s-txt" font-weight="bold">C</text>
+  <text x="115" y="138" class="s-txt" font-weight="bold">C</text>
+  <!-- Bent H atoms -->
+  <line x1="114" y1="52" x2="88" y2="36" class="s-thin"/><text x="74" y="34" class="s-txt">H</text>
+  <line x1="114" y1="56" x2="86" y2="62" class="s-thin"/><text x="72" y="66" class="s-txt">H</text>
+  <line x1="114" y1="128" x2="88" y2="144" class="s-thin"/><text x="74" y="150" class="s-txt">H</text>
+  <line x1="114" y1="124" x2="86" y2="118" class="s-thin"/><text x="72" y="120" class="s-txt">H</text>
+
+  <!-- Eta-2 coordination lines -->
+  <line x1="130" y1="75" x2="190" y2="90" class="s-dash"/>
+  <line x1="130" y1="108" x2="190" y2="94" class="s-dash"/>
+  <text x="45" y="176" class="s-txt">C=C perpendicular to PtCl₃ plane; H atoms bent away by 32.5°</text>
+</svg>
+<figcaption>Structure of the [PtCl₃(η²-C₂H₄)]⁻ anion in Zeise's salt.</figcaption>
+</figure>
+</section>
+
+<!-- ===================== BIOLOGICAL IMPORTANCE & APPLICATIONS ===================== -->
+<section class="topic">
+<h2 id="biological-applications">Biological Importance &amp; Applications of Coordination Compounds</h2>
+<table class="compare">
+<tr><th>Compound / System</th><th>Central Metal Ion</th><th>Role &amp; Application</th></tr>
+<tr><td><b>Chlorophyll</b></td><td>\(\text{Mg}^{2+}\)</td><td>Green pigment responsible for photosynthesis in plants.</td></tr>
+<tr><td><b>Haemoglobin (\(\text{Hb}\)) &amp; Myoglobin</b></td><td>\(\text{Fe}^{2+}\)</td><td>Oxygen carrier in blood (\(\text{HbO}_2\)) and oxygen storage in muscles.</td></tr>
+<tr><td><b>Vitamin \(\text{B}_{12}\) (Cyanocobalamin)</b></td><td>\(\text{Co}^{3+}\) (corrin ring)</td><td>Prevents pernicious anaemia.</td></tr>
+<tr><td><b>Insulin</b></td><td>\(\text{Zn}^{2+}\)</td><td>Hormone regulating blood glucose metabolism.</td></tr>
+<tr><td><b>Carboxypeptidase &amp; Carbonic Anhydrase</b></td><td>\(\text{Zn}^{2+}\)</td><td>Metalloenzymes catalysing peptide hydrolysis and \(\text{CO}_2\) hydration.</td></tr>
+<tr><td><b>Cis-platin: <i>cis</i>-\([\text{Pt}(\text{NH}_3)_2\text{Cl}_2]\)</b></td><td>\(\text{Pt}^{2+}\)</td><td>Chemotherapeutic agent used in cancer treatment (inhibits tumour growth).</td></tr>
+<tr><td><b>D-Penicillamine &amp; Desferrioxamine B</b></td><td>Chelating ligands</td><td>Chelation therapy for removal of excess \(\text{Cu}\) and \(\text{Fe}\) toxicity from body.</td></tr>
+<tr><td><b>\(\text{EDTA}^{4-}\)</b></td><td>Hexadentate chelator</td><td>Removal of lead poisoning (\([\text{Ca(EDTA)}]^{2-}\)) and estimation of water hardness (\(\text{Ca}^{2+}/\text{Mg}^{2+}\)).</td></tr>
+<tr><td><b>\(\text{K}[\text{Ag(CN)}_2]\) &amp; \(\text{K}[\text{Au(CN)}_2]\)</b></td><td>\(\text{Ag}^+, \text{Au}^+\)</td><td>Used in electroplating for smooth, uniform silver and gold coatings, and in cyanide extraction (MacArthur–Forrest process).</td></tr>
+<tr><td><b>Photography (Fixing)</b></td><td>\(\text{Ag}^+\)</td><td>Hypo (\(\text{Na}_2\text{S}_2\text{O}_3\)) removes unexposed \(\text{AgBr}\) from photographic film by forming soluble sodium dithiosulphatoargentate(I):<br>\(\text{AgBr} + 2\text{Na}_2\text{S}_2\text{O}_3 \longrightarrow \text{Na}_3[\text{Ag}(\text{S}_2\text{O}_3)_2] + \text{NaBr}\).</td></tr>
+</table>
+</section>
+
+</main>
+</div>
+
+<script>
+(function () {
+  var toc = document.getElementById('toc');
+  var toggle = document.querySelector('.toc-toggle');
+  var links = [].slice.call(toc.querySelectorAll('a[href^="#"]'));
+  var byId = {};
+  links.forEach(function (a) { byId[a.getAttribute('href').slice(1)] = a; });
+  var heads = [].slice.call(document.querySelectorAll('main [id]')).filter(function (el) { return byId[el.id]; });
+  var current = null;
+
+  function setActive(id) {
+    if (current === id) return;
+    current = id;
+    links.forEach(function (a) { a.classList.remove('active'); });
+    var a = byId[id];
+    if (!a) return;
+    a.classList.add('active');
+    var box = toc.getBoundingClientRect(), r = a.getBoundingClientRect();
+    if (r.top < box.top + 60 || r.bottom > box.bottom - 20) {
+      toc.scrollTop += r.top - box.top - box.height / 2;
+    }
+  }
+
+  function onScroll() {
+    var y = 120, best = heads[0];
+    for (var i = 0; i < heads.length; i++) {
+      if (heads[i].getBoundingClientRect().top - y <= 0) best = heads[i]; else break;
+    }
+    if (best) setActive(best.id);
+  }
+
+  var ticking = false;
+  window.addEventListener('scroll', function () {
+    if (!ticking) {
+      ticking = true;
+      window.requestAnimationFrame(function () { onScroll(); ticking = false; });
+    }
+  }, { passive: true });
+  window.addEventListener('resize', onScroll);
+  window.addEventListener('load', onScroll);
+
+  toggle.addEventListener('click', function () {
+    var open = toc.classList.toggle('is-open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  links.forEach(function (a) {
+    a.addEventListener('click', function () {
+      toc.classList.remove('is-open');
+      toggle.setAttribute('aria-expanded', 'false');
+    });
+  });
+  onScroll();
+})();
+</script>
+</body>
+</html>

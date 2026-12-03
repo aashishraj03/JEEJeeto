@@ -1,0 +1,1087 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Electromagnetic Induction and AC – JEE Physics Notes</title>
+<link rel="stylesheet" href="/css/notes-content.css">
+<link rel="stylesheet" href="emi.css">
+<script>
+window.MathJax = { tex: { inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']] }, svg: { fontCache: 'global' } };
+</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<marker id="arw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" style="fill:var(--c-text)"/></marker>
+<marker id="arwr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" style="fill:var(--c-pos)"/></marker>
+<marker id="arwb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" style="fill:var(--c-accent)"/></marker>
+<symbol id="qp" viewBox="-10 -10 20 20"><circle r="9" class="s-pos"/><text y="4.5" class="s-mid">+</text></symbol>
+<symbol id="qn" viewBox="-10 -10 20 20"><circle r="9" class="s-neg"/><text y="4.5" class="s-mid">−</text></symbol>
+</defs>
+</svg>
+
+<header class="notes-header">
+  <button class="toc-toggle" type="button" aria-controls="toc" aria-expanded="false">☰ Contents</button>
+  <div>
+    <h1 class="notes-title">Electromagnetic Induction and Alternating Current</h1>
+    <p class="notes-sub">JEE Physics · Class 12 · Chapter Notes</p>
+  </div>
+</header>
+
+<div class="notes-layout">
+
+<nav class="toc" id="toc" aria-label="Table of contents">
+  <p class="toc-title">Contents</p>
+  <ul>
+    <li><a href="#magnetic-flux">Magnetic Flux</a></li>
+    <li><a href="#faradays-laws">Faraday's Experiment and Laws</a>
+      <ul>
+        <li><a href="#faradays-experiment">Faraday's experiment</a></li>
+        <li><a href="#first-law">First law</a></li>
+        <li><a href="#second-law">Second law</a></li>
+      </ul>
+    </li>
+    <li><a href="#lenz-law">Lenz's Law</a>
+      <ul>
+        <li><a href="#induced-current-charge">Induced current, charge and heat</a></li>
+        <li><a href="#ex-faraday">Solved examples</a></li>
+      </ul>
+    </li>
+    <li><a href="#motional-emf">Motional EMF</a>
+      <ul>
+        <li><a href="#motional-emf-derivation">Derivation</a></li>
+        <li><a href="#motional-emf-special">Special cases</a></li>
+        <li><a href="#ex-motional">Solved examples</a></li>
+      </ul>
+    </li>
+    <li><a href="#rotational-emf">Rotational EMF</a>
+      <ul><li><a href="#ex-rotational">Solved examples</a></li></ul>
+    </li>
+    <li><a href="#induced-electric-field">Induced Electric Field</a>
+      <ul>
+        <li><a href="#induced-field-expression">Expression for E</a></li>
+        <li><a href="#induced-field-properties">Properties</a></li>
+        <li><a href="#ex-induced-field">Solved examples</a></li>
+      </ul>
+    </li>
+    <li><a href="#self-induction">Self Induction</a>
+      <ul>
+        <li><a href="#inductor-sign">Inductor and sign convention</a></li>
+        <li><a href="#energy-inductor">Energy stored</a></li>
+        <li><a href="#solenoid-inductance">Solenoid</a></li>
+        <li><a href="#inductors-series-parallel">Series and parallel</a></li>
+        <li><a href="#ex-self">Solved examples</a></li>
+      </ul>
+    </li>
+    <li><a href="#mutual-inductance">Mutual Inductance</a>
+      <ul>
+        <li><a href="#reciprocity-coupling">Reciprocity and coupling</a></li>
+        <li><a href="#coils-series-parallel">Coils in series and parallel</a></li>
+        <li><a href="#ex-mutual">Solved examples</a></li>
+      </ul>
+    </li>
+    <li><a href="#lr-circuit">L–R Circuit</a>
+      <ul>
+        <li><a href="#lr-growth">Growth of current</a></li>
+        <li><a href="#lr-decay">Decay of current</a></li>
+      </ul>
+    </li>
+    <li><a href="#lc-oscillations">LC Oscillations</a></li>
+    <li><a href="#alternating-current">Alternating Current</a>
+      <ul>
+        <li><a href="#origin-of-ac">Origin of AC</a></li>
+        <li><a href="#mean-value">Mean value</a></li>
+        <li><a href="#rms-value">RMS value</a></li>
+      </ul>
+    </li>
+    <li><a href="#ac-circuits">AC Circuits (Series)</a>
+      <ul>
+        <li><a href="#resistive-circuit">Purely resistive</a></li>
+        <li><a href="#inductive-circuit">Purely inductive</a></li>
+        <li><a href="#capacitive-circuit">Purely capacitive</a></li>
+        <li><a href="#lr-ac-circuit">LR circuit</a></li>
+        <li><a href="#rc-ac-circuit">RC circuit</a></li>
+        <li><a href="#lcr-ac-circuit">LCR circuit</a></li>
+      </ul>
+    </li>
+    <li><a href="#resonance-series">Resonance and Quality Factor</a>
+      <ul><li><a href="#quality-factor">Bandwidth and quality factor</a></li></ul>
+    </li>
+    <li><a href="#parallel-ac-circuits">Parallel AC Circuits</a>
+      <ul>
+        <li><a href="#parallel-lr">Parallel LR</a></li>
+        <li><a href="#parallel-rc">Parallel RC</a></li>
+        <li><a href="#parallel-lcr">Parallel LCR and resonance</a></li>
+      </ul>
+    </li>
+    <li><a href="#ac-power">Power in AC Circuits</a></li>
+    <li><a href="#transformer">Transformer</a></li>
+    <li><a href="#eddy-currents">Eddy Currents</a></li>
+  </ul>
+</nav>
+
+<main class="notes-main">
+
+<!-- ===================== MAGNETIC FLUX ===================== -->
+<section class="topic">
+<h2 id="magnetic-flux">Magnetic Flux</h2>
+<div class="def-box"><span class="box-label">Definition</span>
+<p>Magnetic flux is the measure of the number of magnetic field lines passing through a surface. For a flat area \(\vec S\) in a uniform field:</p>
+\[ \Phi_B=\vec B\cdot\vec S=BS\cos\theta,\qquad \Phi_B=\int\vec B\cdot d\vec S \text{ (general case)} \]</div>
+<p>Here \(\vec S\) is the <b>area vector</b>: perpendicular to the surface, magnitude equal to its area, and \(\theta\) is the angle between \(\vec B\) and \(\vec S\). Flux is largest when the surface faces the field (\(\theta=0\)) and zero when the field slides along the surface (\(\theta=90^\circ\)).</p>
+<div class="formula-box"><span class="box-label">SI unit</span><p>Weber (Wb), where \(1\ \text{Wb}=1\ \text{T m}^2\).</p></div>
+</section>
+
+<!-- ===================== FARADAY ===================== -->
+<section class="topic">
+<h2 id="faradays-laws">Faraday's Experiment and Laws</h2>
+<h3 id="faradays-experiment">Faraday's experiment</h3>
+<figure class="fig"><svg viewBox="0 0 360 120" role="img" aria-label="Bar magnet moving towards a coil connected to a galvanometer">
+<path d="M70 40 q10 -22 20 0 q10 22 20 0 q10 -22 20 0 q10 22 20 0 q10 -22 20 0" class="s-line"/>
+<path d="M70 40 V90 H100" class="s-line"/><circle cx="120" cy="90" r="14" class="s-thin"/><text x="115" y="95" class="s-txt">G</text><path d="M134 90 H170 V40" class="s-line"/>
+<rect x="215" y="28" width="40" height="22" class="s-thin" style="fill:var(--c-accent-soft)"/><rect x="255" y="28" width="40" height="22" class="s-thin" style="fill:var(--c-surface)"/>
+<text x="230" y="44" class="s-txt">N</text><text x="270" y="44" class="s-txt">S</text><path d="M210 39 H180" class="s-line arr"/><text x="190" y="24" class="s-txt">v</text></svg>
+<figcaption>Moving the magnet towards or away from the coil makes the galvanometer deflect.</figcaption></figure>
+<p>When a bar magnet is moved towards or away from a coil, a current appears in the coil while the magnet moves. This current is the <b>induced current</b>, and the phenomenon is <b>electromagnetic induction</b>. Faster motion gives a larger deflection.</p>
+
+<h3 id="first-law">First law</h3>
+<div class="def-box"><span class="box-label">Faraday's first law</span>
+<p>Whenever the magnetic flux linked with a coil or loop changes with time, an EMF is induced in that loop. If the loop is closed, an induced current flows in it.</p></div>
+
+<h3 id="second-law">Second law</h3>
+<div class="def-box"><span class="box-label">Faraday's second law</span>
+<p>The induced EMF is directly proportional to the rate of change of magnetic flux linked with the coil.</p></div>
+<div class="formula-box"><span class="box-label">Formula</span>
+\[ e=-\frac{d\Phi_B}{dt}\quad(\text{1 turn}),\qquad e=-N\frac{d\Phi_B}{dt}\quad(N\text{ turns}) \]</div>
+<p>\(\Phi_B\) is the flux through one turn. The negative sign says the induced EMF opposes the cause producing it (see <a class="xref" href="#lenz-law">Lenz's law</a>).</p>
+</section>
+
+<!-- ===================== LENZ ===================== -->
+<section class="topic">
+<h2 id="lenz-law">Lenz's Law</h2>
+<div class="def-box"><span class="box-label">Statement</span>
+<p>The induced EMF (and current) always opposes the cause that produces it. This is based on <b>conservation of energy</b>: if it aided the change, energy would be created from nothing.</p></div>
+<p>In terms of flux, the induced EMF opposes the <i>change in flux</i>:</p>
+<ul>
+<li>When \(\Phi_B\) increases, the induced current tries to <b>reduce</b> it (its own field points against \(\vec B\)).</li>
+<li>When \(\Phi_B\) decreases, the induced current tries to <b>increase</b> it (its own field points along \(\vec B\)).</li>
+</ul>
+<figure class="fig"><svg viewBox="0 0 520 150" role="img" aria-label="Magnet approaching a loop with N pole nearest, and with S pole nearest">
+<ellipse cx="100" cy="75" rx="22" ry="52" class="s-thin"/><path d="M104 22 L104 22" class="s-thin"/><path d="M96 24 l8 -4 l-2 9" class="s-thin"/>
+<rect x="150" y="62" width="40" height="22" class="s-thin" style="fill:var(--c-accent-soft)"/><rect x="190" y="62" width="40" height="22" class="s-thin" style="fill:var(--c-surface)"/>
+<text x="165" y="78" class="s-txt">N</text><text x="205" y="78" class="s-txt">S</text><path d="M240 73 H270" class="s-line arr" style="display:none"/><path d="M148 40 H128" class="s-line arr"/><text x="130" y="34" class="s-txt">v</text><text x="48" y="145" class="s-txt">N near: anticlockwise</text>
+<ellipse cx="360" cy="75" rx="22" ry="52" class="s-thin"/>
+<rect x="410" y="62" width="40" height="22" class="s-thin" style="fill:var(--c-surface)"/><rect x="450" y="62" width="40" height="22" class="s-thin" style="fill:var(--c-accent-soft)"/>
+<text x="425" y="78" class="s-txt">S</text><text x="465" y="78" class="s-txt">N</text><path d="M408 40 H388" class="s-line arr"/><text x="390" y="34" class="s-txt">v</text><text x="318" y="145" class="s-txt">S near: clockwise</text></svg>
+<figcaption>Seen from the magnet's side: the loop shows the same pole to the approaching magnet (N–N or S–S repulsion).</figcaption></figure>
+<p>Approaching N pole: the loop's face towards the magnet must become a north pole to repel it, so the current is <b>anticlockwise</b> as seen from the magnet. Approaching S pole: the current is <b>clockwise</b>.</p>
+
+<h3 id="induced-current-charge">Induced current, charge and heat</h3>
+<p>Let the loop have resistance \(R\). The induced current is \(i=e/R\), and the charge that flows follows by integrating \(dq=i\,dt\).</p>
+<div class="proof-box"><span class="box-label">Charge through the loop</span>
+\[ i=-\frac1R\frac{d\Phi_B}{dt}\ \Rightarrow\ \int_0^q dq=-\frac1R\int_{\Phi_i}^{\Phi_f}d\Phi_B \]</div>
+<div class="formula-box"><span class="box-label">Formulas</span>
+\[ q=-\frac{\Phi_f-\Phi_i}{R}=\frac{|\Delta\Phi_B|}{R},\qquad H=\int_0^t i^2R\,dt \]</div>
+<p>Note that the total charge depends only on the <b>change in flux and resistance</b>, not on how fast the change happens.</p>
+
+<h3 id="ex-faraday">Solved examples</h3>
+
+<div class="example"><div class="ex-h">Example 1 · Direction of current: loop near a current-carrying wire</div>
+<p class="ex-q">A square loop is near a long straight wire carrying current \(I\). Find the induced current when (a) the loop moves parallel to the wire, (b) the loop moves away/towards the wire, (c) the current in the wire is \(I=\alpha t^2\).</p>
+<figure class="fig"><svg viewBox="0 0 320 130" role="img" aria-label="Square loop beside a long wire">
+<path d="M40 10 V120" class="s-line ar"/><text x="20" y="20" class="s-txt">I</text><rect x="110" y="40" width="60" height="50" class="s-thin"/><path d="M190 65 H240" class="s-line ar"/><text x="212" y="58" class="s-txt">v</text></svg>
+<figcaption>Loop beside the wire; the field of the wire is into the page on the loop's side.</figcaption></figure>
+<div class="ex-s">
+<p><b>(a) Moving parallel to the wire:</b> the loop stays at the same distance, so \(B\) through it does not change. \(\Phi\) is constant, so \(e=0\) and \(i=0\).</p>
+<p><b>(b) Moving away from the wire:</b> the field weakens, so \(\Phi\) (into the page) decreases. The induced current opposes the decrease by adding a field into the page: <b>clockwise</b>. Moving towards the wire, \(\Phi\) increases, so the current is <b>anticlockwise</b>.</p>
+<p><b>(c) \(I=\alpha t^2\):</b> the current grows, \(B\) grows, so \(\Phi\) into the page increases. The induced current opposes it by producing a field out of the page: <b>anticlockwise</b>.</p>
+<p class="ex-a">Answer: (a) zero; (b) clockwise when moving away, anticlockwise when moving closer; (c) anticlockwise.</p></div></div>
+
+<div class="example"><div class="ex-h">Example 2 · Magnet falling through a coil (\(a&lt;g\))</div>
+<p class="ex-q">A bar magnet falls vertically through a horizontal loop. Explain why its acceleration is less than \(g\), and give the current direction when the magnet is above and below the loop.</p>
+<figure class="fig"><svg viewBox="0 0 280 150" role="img" aria-label="Magnet falling towards a loop">
+<rect x="120" y="10" width="26" height="30" class="s-thin" style="fill:var(--c-surface)"/><rect x="120" y="40" width="26" height="30" class="s-thin" style="fill:var(--c-accent-soft)"/><text x="127" y="30" class="s-txt">S</text><text x="127" y="60" class="s-txt">N</text>
+<path d="M133 76 V104" class="s-line arr"/><text x="140" y="96" class="s-txt">mg</text><path d="M160 76 V50" class="s-line arb"/><text x="166" y="62" class="s-txt">F_m</text>
+<path d="M60 122 L110 108 H230 L180 122 z" class="s-thin"/></svg>
+<figcaption>The upward magnetic force \(F_m\) on the magnet opposes \(mg\).</figcaption></figure>
+<div class="ex-s">
+<p>As the magnet nears the loop, flux through the loop rises. By Lenz's law the loop produces a field that repels the approaching magnet (loop face acts like N facing N), so \(F_m\) acts <b>upward</b>.</p>
+<p>After it passes, flux through the loop falls; the loop now attracts the leaving magnet (face acts like S below N), so \(F_m\) is still <b>upward</b>.</p>
+<p>Hence \(mg-F_m=ma\), giving \(a=g-\dfrac{F_m}{m}<g\). The current directions are opposite in the two cases (anticlockwise as the N pole approaches from above, clockwise as it leaves, seen from above).</p>
+<p class="ex-a">Answer: Lenz's law always makes the force on the magnet upward, so \(a&lt;g\).</p></div></div>
+
+<div class="example"><div class="ex-h">Example 3 · Sector loop rotating into a field</div>
+<p class="ex-q">A semicircular loop of radius \(r\) rotates about its centre with constant angular speed \(\omega\), entering and leaving a region of uniform field \(B\) (into the page) that occupies a half-plane. Find the induced EMF and draw its graph.</p>
+<figure class="fig"><svg viewBox="0 0 300 150" role="img" aria-label="Semicircular loop rotating about its centre in a field region">
+<path d="M150 75 m-50 0 a50 50 0 0 1 100 0 z" class="s-thin" style="fill:var(--c-accent-soft)"/><circle cx="150" cy="75" r="3" class="s-fill"/>
+<path d="M125 40 a40 40 0 0 1 40 -8" class="s-line arr" style="fill:none"/><text x="140" y="26" class="s-txt">ω</text>
+<text x="220" y="40" class="s-txt">× × ×</text><text x="220" y="75" class="s-txt">× × ×</text><text x="220" y="110" class="s-txt">× × ×</text></svg>
+<figcaption>The area inside the field changes at a constant rate as the loop turns.</figcaption></figure>
+<div class="ex-s">
+<p>After time \(t\), the angle turned is \(\theta=\omega t\) and the area inside the field is \(\tfrac12r^2\omega t\). Flux (taking \(\vec B\) and \(\vec S\) along the same line):</p>
+\[ \Phi_B=B\cdot\text{Area}\cdot\cos0^\circ=B\,\frac{r^2\omega t}{2} \]
+\[ e=-\frac{d\Phi_B}{dt}\ \Rightarrow\ |e|=\frac{B\omega r^2}{2}\quad(\text{constant}) \]
+<p>When the loop has turned through \(\pi\) and starts coming out of the field, the flux decreases, so the current direction <b>reverses</b>. The graph is a constant EMF of one sign for a stretch \(\pi/\omega\), then the opposite sign for the next stretch of equal duration, and so on: a square wave.</p>
+<p class="ex-a">Answer: \(|e|=\dfrac{B\omega r^2}{2}\), alternating in sign every \(\pi/\omega\).</p></div></div>
+
+<div class="example"><div class="ex-h">Example 4 · Sector with angle increasing as \(\theta\propto t^2\)</div>
+<p class="ex-q">A sector of radius \(r\) turns into the field (into the page) so that its angle at time \(t\) is \(\theta=\tfrac12\alpha t^2\). Find the induced EMF.</p>
+<figure class="fig"><svg viewBox="0 0 240 140" role="img" aria-label="Sector of angle theta inside a field">
+<path d="M60 110 L60 20 A90 90 0 0 1 130 40 z" class="s-thin" style="fill:var(--c-accent-soft)"/><text x="72" y="84" class="s-txt">θ</text><text x="30" y="60" class="s-txt">R</text><text x="150" y="60" class="s-txt">× × ×</text><text x="150" y="100" class="s-txt">× × ×</text></svg>
+<figcaption>Area in the field is the sector of angle θ.</figcaption></figure>
+<div class="ex-s">
+\[ \text{Area}=\frac{r^2\theta}{2}=\frac{r^2}{2}\cdot\frac{\alpha t^2}{2}=\frac{r^2\alpha t^2}{4},\qquad \Phi_B=B\cdot\text{Area}\cdot\cos180^\circ=-\frac{Br^2\alpha t^2}{4} \]
+\[ e=-\frac{d\Phi_B}{dt}=\frac{Br^2\alpha t}{2} \]
+<p>The EMF grows linearly with time, so its graph is a straight line through the origin. (When the sign of the flux change reverses, the line continues with negative slope.)</p>
+<p class="ex-a">Answer: \(e=\dfrac{Br^2\alpha t}{2}\).</p></div></div>
+
+<div class="example"><div class="ex-h">Example 5 · Rhombus loop with changing diagonal</div>
+<p class="ex-q">A rhombus loop of side \(a\) is in a uniform field \(B\) normal to its plane. Its half-diagonal along the horizontal, \(x=a\cos\theta\), shrinks at the rate \(u\). Find the EMF when \(\theta=30^\circ\).</p>
+<figure class="fig"><svg viewBox="0 0 260 150" role="img" aria-label="Rhombus with half-diagonals a cos theta and a sin theta">
+<path d="M130 20 L220 75 L130 130 L40 75 z" class="s-thin"/><path d="M40 75 H220" class="s-dash"/><path d="M130 20 V130" class="s-dash"/><text x="170" y="52" class="s-txt">a</text><text x="86" y="92" class="s-txt">x = a cosθ</text><text x="136" y="64" class="s-txt">a sinθ</text><text x="205" y="68" class="s-txt" style="display:none"></text></svg>
+<figcaption>Four right triangles of legs \(a\cos\theta,\ a\sin\theta\).</figcaption></figure>
+<div class="ex-s">
+\[ \Phi_B=B\cdot4\cdot\tfrac12(a\cos\theta)(a\sin\theta)=Ba^2\sin2\theta \]
+\[ |e|=\left|\frac{d\Phi_B}{dt}\right|=2Ba^2\cos2\theta\,\frac{d\theta}{dt} \]
+<p>From \(x=a\cos\theta\): \(\dfrac{dx}{dt}=-a\sin\theta\,\dfrac{d\theta}{dt}\), and \(\dfrac{dx}{dt}=-u\), so \(\dfrac{d\theta}{dt}=\dfrac{u}{a\sin\theta}\).</p>
+\[ |e|=2Ba^2\cos2\theta\cdot\frac{u}{a\sin\theta}=\frac{2Bau\cos2\theta}{\sin\theta}\xrightarrow{\ \theta=30^\circ\ }2Bau\cdot\frac{1/2}{1/2} \]
+<p class="ex-a">Answer: \(e=2Bau\).</p></div></div>
+</section>
+
+<!-- ===================== MOTIONAL EMF ===================== -->
+<section class="topic">
+<h2 id="motional-emf">Motional EMF</h2>
+<p>When a conductor moves in a magnetic field, a potential difference develops across its ends. This is the <b>motional EMF</b>.</p>
+
+<h3 id="motional-emf-derivation">Derivation</h3>
+<figure class="fig"><svg viewBox="0 0 300 160" role="img" aria-label="Rod PQ moving with velocity v in a field into the page">
+<rect x="130" y="25" width="16" height="110" class="s-thin" style="fill:var(--c-accent-soft)"/><text x="134" y="40" class="s-txt">+</text><text x="135" y="128" class="s-txt">−</text><text x="122" y="20" class="s-txt">P</text><text x="123" y="150" class="s-txt">Q</text>
+<path d="M155 80 H215" class="s-line ar"/><text x="190" y="72" class="s-txt">v</text><path d="M138 60 V45" class="s-line arr" style="display:none"/>
+<text x="30" y="40" class="s-txt">× × ×</text><text x="30" y="80" class="s-txt">× × ×</text><text x="30" y="120" class="s-txt">× × ×</text><text x="230" y="40" class="s-txt">× ×</text><text x="230" y="120" class="s-txt">× ×</text></svg>
+<figcaption>Free electrons are pushed towards Q, leaving P positive.</figcaption></figure>
+<p>The magnetic force on the free electrons drives them along the rod until an electric field builds up that stops further flow. Balance of forces (\(\vec F_e+\vec F_m=0\)):</p>
+<div class="proof-box"><span class="box-label">Derivation</span>
+\[ -e\vec E+(-e)(\vec v\times\vec B)=0\ \Rightarrow\ \vec E=-(\vec v\times\vec B) \]
+\[ dV=-\vec E\cdot d\vec l\ \Rightarrow\ \int_{V_P}^{V_Q}dV=\int_P^Q(\vec v\times\vec B)\cdot d\vec l \]
+\[ V_Q-V_P=\int_P^Q(\vec v\times\vec B)\cdot d\vec l \]</div>
+<div class="formula-box"><span class="box-label">General formula</span>
+\[ e=\int_{\text{low}}^{\text{high}}(\vec v\times\vec B)\cdot d\vec l \]</div>
+<p>The EMF is evaluated from the low-potential end to the high-potential end. For constant \(\vec v\) and \(\vec B\) it becomes \(e=(\vec v\times\vec B)\cdot\vec l\).</p>
+
+<h3 id="motional-emf-special">Special cases</h3>
+<p>For a straight rod of length \(l\) with \(\vec v\perp\vec B\) and \(\vec v\perp\vec l\), e.g. \(\vec v=v\hat i\), \(\vec B=B(-\hat k)\), \(\vec l=l\hat j\):</p>
+\[ e=(v\hat i\times B(-\hat k))\cdot l\hat j=vB\hat j\cdot l\hat j \]
+<div class="formula-box"><span class="box-label">Formula</span>
+\[ e=Bvl \qquad\text{in general}\qquad e=Bvl\sin\theta \]</div>
+<p>In the general form, \(v\sin\theta\) is the component of velocity perpendicular to \(\vec B\), where \(\theta\) is the angle between \(\vec v\) and \(\vec B\). Use the <b>effective length</b> (component perpendicular to both \(\vec v\) and \(\vec B\)).</p>
+<div class="note-box"><span class="box-label">No EMF when</span>
+<ul>
+<li>the rod moves along its own length (\(\vec l\parallel\vec v\)), so \((\vec v\times\vec B)\cdot\vec l=0\);</li>
+<li>the rod moves parallel to \(\vec B\) (\(\vec v\times\vec B=0\));</li>
+<li>the rod lies along \(\vec B\) while moving across it: \(\vec v\times\vec B\) is then perpendicular to the rod, so \((\vec v\times\vec B)\cdot\vec l=0\).</li>
+</ul></div>
+
+<h3 id="ex-motional">Solved examples</h3>
+
+<div class="example"><div class="ex-h">Example 1 · Rod sliding on rails with constant velocity</div>
+<p class="ex-q">A rod of mass \(m\), resistance \(r\) and length \(l\) is pulled with constant velocity \(v_0\) on frictionless rails joined by resistance \(R\) in a field \(B\). Find \(e\), \(I\), the magnetic force, the external force and the power delivered.</p>
+<figure class="fig"><svg viewBox="0 0 320 150" role="img" aria-label="Rod on rails with resistance R at one end, field into the page">
+<path d="M40 30 H290" class="s-line"/><path d="M40 120 H290" class="s-line"/><path d="M40 30 q-10 10 0 18 q-10 8 0 16 q-10 8 0 16 q-10 4 0 8" class="s-thin" style="display:none"/><path d="M40 30 V120" class="s-line"/><text x="14" y="80" class="s-txt">R</text>
+<rect x="170" y="26" width="10" height="98" class="s-thin" style="fill:var(--c-accent-soft)"/><text x="185" y="80" class="s-txt">l, m, r</text><path d="M184 100 H245" class="s-line arr"/><text x="215" y="115" class="s-txt" style="display:none"></text><text x="226" y="96" class="s-txt">v₀</text><path d="M166 80 H120" class="s-line arb"/><text x="124" y="72" class="s-txt">F_m</text>
+<text x="70" y="62" class="s-txt">× × ×</text><text x="70" y="102" class="s-txt">× × ×</text><text x="230" y="62" class="s-txt">×</text></svg>
+<figcaption>\(F_m\) opposes motion, so the external force must equal \(F_m\).</figcaption></figure>
+<div class="ex-s">
+\[ e=Blv_0,\qquad I=\frac{Blv_0}{R+r} \]
+\[ F_m=IBl=\frac{B^2l^2v_0}{R+r}=F_{ext}\quad(\text{constant speed}) \]
+\[ P=F_{ext}\,v_0=\frac{B^2l^2v_0^2}{R+r}=\frac{e^2}{R+r} \]
+<p>The power supplied by the external force equals the electrical power dissipated.</p>
+<p class="ex-a">Answer: \(I=\dfrac{Blv_0}{R+r}\), \(F=\dfrac{B^2l^2v_0}{R+r}\), \(P=\dfrac{B^2l^2v_0^2}{R+r}\).</p></div></div>
+
+<div class="example"><div class="ex-h">Example 2 · Same rod released with no external force</div>
+<p class="ex-q">The rod has initial speed \(v_0\) at \(t=0\) and no external force acts. Find (i) \(v(t)\), (ii) position \(x(t)\), (iii) acceleration \(a(t)\), and sketch the graphs.</p>
+<figure class="fig"><svg viewBox="0 0 440 130" role="img" aria-label="Graphs of v, x and a against t">
+<path d="M20 15 V105 H130" class="s-axis"/><path d="M20 25 C 50 80, 90 98, 125 102" class="s-curve"/><text x="24" y="14" class="s-txt">v</text><text x="118" y="120" class="s-txt">t</text>
+<path d="M170 15 V105 H280" class="s-axis"/><path d="M170 95 C 195 50, 230 32, 275 28" class="s-curve"/><path d="M170 28 H280" class="s-dash"/><text x="174" y="14" class="s-txt">x</text><text x="268" y="120" class="s-txt">t</text>
+<path d="M320 15 V105 H430" class="s-axis"/><path d="M320 100 H430" class="s-dash"/><path d="M320 100 C 340 100, 345 30, 345 100" class="s-thin" style="display:none"/><path d="M322 102 C 332 40, 345 50, 425 98" class="s-curve" style="display:none"/><path d="M324 30 C 340 60, 380 85, 425 98" class="s-curve"/><text x="326" y="14" class="s-txt">a (−)</text><text x="418" y="120" class="s-txt">t</text></svg>
+<figcaption>v decays exponentially; x rises to a limit; a is negative and decays.</figcaption></figure>
+<div class="ex-s">
+<p><b>Velocity.</b> \(F_m=\dfrac{B^2l^2v}{R+r}\) opposes motion (the minus sign is used because \(v\) decreases):</p>
+\[ m\frac{dv}{dt}=-\frac{B^2l^2v}{R+r}\ \Rightarrow\ \frac{dv}{v}=-\frac{B^2l^2}{(R+r)m}dt\ \Rightarrow\ \ln\frac v{v_0}=-\frac{B^2l^2}{(R+r)m}t \]
+\[ v=v_0\,e^{-\frac{B^2l^2}{(R+r)m}t} \]
+<p><b>Position.</b> Integrate \(v\) from \(0\) to \(t\) with \(k=\dfrac{B^2l^2}{(R+r)m}\):</p>
+\[ x-x_0=\int_0^t v_0e^{-kt}dt=\frac{v_0}{k}\left(1-e^{-kt}\right),\qquad x=x_0+\frac{v_0}{k}\left(1-e^{-kt}\right) \]
+<p><b>Acceleration.</b></p>
+\[ a=\frac{dv}{dt}=-v_0k\,e^{-kt}=-\frac{v_0B^2l^2}{m(R+r)}e^{-kt} \]
+<p class="ex-a">Answer: \(v=v_0e^{-kt}\); \(x=x_0+\dfrac{v_0}{k}(1-e^{-kt})\), reaching a maximum \(x_0+\dfrac{v_0}{k}\); \(a=-v_0ke^{-kt}\).</p></div></div>
+
+<div class="example"><div class="ex-h">Example 3 · Rod moving parallel to a long current-carrying wire</div>
+<p class="ex-q">A rod of length \(l\) moves with velocity \(v\) parallel to a long wire carrying current \(I\), with its near end at distance \(r\) from the wire. Find the EMF.</p>
+<figure class="fig"><svg viewBox="0 0 300 130" role="img" aria-label="Rod at distance r from a long wire, element dx at x">
+<path d="M40 10 V120" class="s-line ar"/><text x="20" y="20" class="s-txt">I</text><rect x="90" y="60" width="140" height="8" class="s-thin" style="fill:var(--c-accent-soft)"/><path d="M50 100 H90" class="s-thin ar" marker-start="url(#arw)"/><text x="62" y="96" class="s-txt">r</text><path d="M90 100 H230" class="s-thin ar" marker-start="url(#arw)"/><text x="150" y="96" class="s-txt">l</text><path d="M240 64 H285" class="s-line ar"/><text x="256" y="56" class="s-txt">v</text><text x="145" y="52" class="s-txt">dx</text></svg>
+<figcaption>Field varies with distance \(x\), so integrate over small elements \(dx\).</figcaption></figure>
+<div class="ex-s">
+<p>At distance \(x\) the field is \(B=\dfrac{\mu_0I}{2\pi x}\), so for an element \(dx\): \(de=Bv\,dx\).</p>
+\[ e=\int_r^{r+l}\frac{\mu_0I}{2\pi x}\,v\,dx=\frac{\mu_0Iv}{2\pi}\ln\!\left(\frac{r+l}{r}\right) \]
+<p class="ex-a">Answer: \(e=\dfrac{\mu_0Iv}{2\pi}\ln\dfrac{r+l}{r}\).</p></div></div>
+
+<div class="example"><div class="ex-h">Example 4 · Square loop moving away from a long wire</div>
+<p class="ex-q">A square loop of side \(l\), nearest side at distance \(r\) from a wire carrying \(I\), moves with velocity \(v\) directly away from the wire. Find the net EMF.</p>
+<figure class="fig"><svg viewBox="0 0 300 140" role="img" aria-label="Square loop with sides 1 and 2 at distances r and r plus l">
+<path d="M40 10 V130" class="s-line ar"/><text x="20" y="20" class="s-txt">I</text><rect x="90" y="30" width="80" height="80" class="s-thin"/><text x="94" y="74" class="s-txt">2</text><text x="156" y="74" class="s-txt">1</text><path d="M200 70 H250" class="s-line ar"/><text x="220" y="62" class="s-txt">v</text><text x="62" y="128" class="s-txt">r</text><text x="115" y="128" class="s-txt">l</text></svg>
+<figcaption>Only sides 1 and 2 (parallel to the wire) have EMF; the other two are along \(\vec v\).</figcaption></figure>
+<div class="ex-s">
+<p>Sides parallel to \(\vec v\) have \(\vec v\times\vec B\perp\) their length, so no EMF. Side 2 (near, at \(r\)) and side 1 (far, at \(r+l\)):</p>
+\[ e_2=Bvl=\frac{\mu_0Ivl}{2\pi r},\qquad e_1=\frac{\mu_0Ivl}{2\pi(r+l)} \]
+<p>They are equal in direction round the loop in opposition, so the net EMF is the difference:</p>
+\[ e_2-e_1=\frac{\mu_0Ivl}{2\pi}\left(\frac1r-\frac1{r+l}\right)=\frac{\mu_0Ivl^2}{2\pi r(r+l)} \]
+<p class="ex-a">Answer: \(e=\dfrac{\mu_0Ivl^2}{2\pi r(l+r)}\).</p></div></div>
+
+<div class="example"><div class="ex-h">Example 5 · Rod in closed frame: force and velocity versus position</div>
+<p class="ex-q">A rod (resistance \(r\) total, mass \(m\), length \(l\)) slides at initial speed \(v_0\) into a field region of width \(L\). Find \(v\) as a function of time and of position \(x\) while inside.</p>
+<figure class="fig"><svg viewBox="0 0 360 120" role="img" aria-label="Loop entering field region at x=L">
+<rect x="130" y="15" width="130" height="85" class="s-thin" style="fill:var(--c-accent-soft)"/><text x="150" y="40" class="s-txt">× × ×</text><text x="150" y="80" class="s-txt">× × ×</text><rect x="50" y="35" width="60" height="45" class="s-thin"/><path d="M110 58 H125" class="s-line ar"/><text x="125" y="115" class="s-txt">L</text></svg>
+<figcaption>Loop of resistance \(r\) enters the field region.</figcaption></figure>
+<div class="ex-s">
+<p><b>With time:</b> \(e=Blv\), \(I=\dfrac{Blv}{r}\), \(F=\dfrac{B^2l^2v}{r}\).</p>
+\[ m\frac{dv}{dt}=-\frac{B^2l^2v}{r}\ \Rightarrow\ v=v_0e^{-\frac{B^2l^2}{mr}t} \]
+<p><b>With position:</b> use \(\dfrac{dv}{dt}=v\dfrac{dv}{dx}\):</p>
+\[ mv\frac{dv}{dx}=-\frac{B^2l^2v}{r}\ \Rightarrow\ m\,dv=-\frac{B^2l^2}{r}dx\ \Rightarrow\ v=v_0-\frac{B^2l^2}{mr}x \]
+<p>So \(v\) decreases <b>linearly with \(x\)</b> while the loop is entering (and, correspondingly, while it is leaving). When the loop is fully inside the field, flux is constant, \(e=0\), \(I=0\), \(F=0\) and \(v\) stays constant.</p>
+<p class="ex-a">Answer: \(v=v_0e^{-B^2l^2t/(mr)}\); \(v=v_0-\dfrac{B^2l^2}{mr}x\) while entering.</p></div></div>
+
+<div class="example"><div class="ex-h">Example 6 · Loop rotating: EMF as a function of time</div>
+<p class="ex-q">A loop of area \(A\) rotates with angular speed \(\omega\) in a uniform field \(B\). Find the EMF, and compare it with a figure-eight loop of areas \(2A\) and \(A\) wound in opposite sense.</p>
+<figure class="fig"><svg viewBox="0 0 220 150" role="img" aria-label="Figure-eight loop with areas 2A and A">
+<circle cx="110" cy="45" r="30" class="s-thin"/><circle cx="110" cy="105" r="22" class="s-thin"/><text x="96" y="50" class="s-txt">2A</text><text x="102" y="110" class="s-txt">A</text></svg>
+<figcaption>Currents flow in opposite senses in the two loops, so \(\vec A\) is taken along the induced \(\vec B\).</figcaption></figure>
+<div class="ex-s">
+<p><b>Single loop:</b> \(\Phi=BA\cos\omega t\), so \(e=-\dfrac{d\Phi}{dt}=BA\omega\sin\omega t\). So \(e\propto A\) and \(e_{max}=BA\omega\) at \(\omega t=90^\circ\).</p>
+<p><b>Figure-eight:</b> the sense of current in the two loops is opposite, so the area vector of the whole is taken along the induced field direction:</p>
+\[ \Phi_B=B\cdot2A\cos(\ldots)+B\cdot A\cos(180^\circ-\omega t)\ \Rightarrow\ \Phi_B=BA\cos\omega t \]
+<p>So its amplitude equals that of a single loop of area \(A\) (\(2A-A=A\)).</p>
+<p class="ex-a">Answer: \(e=BA\omega\sin\omega t\); the figure-eight has amplitude \(BA\omega\).</p></div></div>
+</section>
+
+<!-- ===================== ROTATIONAL EMF ===================== -->
+<section class="topic">
+<h2 id="rotational-emf">Rotational EMF</h2>
+<p>A rod of length \(l\) rotates with angular speed \(\omega\) about one end, in a field \(B\) perpendicular to its plane. Points at distance \(x\) from the pivot have speed \(\omega x\).</p>
+<figure class="fig"><svg viewBox="0 0 280 160" role="img" aria-label="Rod rotating about one end with element dx at distance x">
+<path d="M60 20 H110" class="s-thin"/><rect x="82" y="22" width="8" height="120" class="s-thin" style="fill:var(--c-accent-soft)"/><text x="96" y="42" class="s-txt">pivot</text><path d="M110 80 H150" class="s-thin" style="display:none"/><text x="96" y="86" class="s-txt" style="display:none"></text><text x="98" y="104" class="s-txt">dx</text><text x="95" y="134" class="s-txt">l</text><text x="190" y="60" class="s-txt">⊗ B</text><path d="M130 34 a50 50 0 0 1 30 40" class="s-line arr" style="fill:none"/><text x="160" y="40" class="s-txt">ω</text></svg>
+<figcaption>Element \(dx\) at distance \(x\) moves with speed \(\omega x\).</figcaption></figure>
+<div class="proof-box"><span class="box-label">Derivation</span>
+\[ de=Bv\,dx=B\omega x\,dx\ \Rightarrow\ e=B\omega\int_0^lx\,dx \]</div>
+<div class="formula-box"><span class="box-label">Formula</span>
+\[ e=\frac{B\omega l^2}{2} \]</div>
+<p>For a portion of the rod from \(l_1\) to \(l_2\): \(e=\dfrac{B\omega}{2}\left(l_2^2-l_1^2\right)\).</p>
+
+<h3 id="ex-rotational">Solved examples</h3>
+<div class="example"><div class="ex-h">Example 1 · Wooden and metal parts</div>
+<p class="ex-q">A rod rotates at \(\omega\) about one end; the part from \(0\) to \(l_1\) is wood (insulator, no free charges) and the part from \(l_1\) to \(l_2\) is metal. Find the EMF across the rod.</p>
+<figure class="fig"><svg viewBox="0 0 320 90" role="img" aria-label="Rod with a wooden part and a metal part">
+<rect x="30" y="30" width="90" height="16" class="s-thin" style="fill:var(--c-surface)"/><rect x="120" y="30" width="160" height="16" class="s-thin" style="fill:var(--c-accent-soft)"/><text x="52" y="26" class="s-txt">wood</text><text x="180" y="26" class="s-txt">metal</text><path d="M30 70 H120" class="s-thin" marker-end="url(#arw)"/><text x="68" y="64" class="s-txt">l₁</text><path d="M30 80 H280" class="s-thin" marker-end="url(#arw)" style="display:none"/><text x="140" y="84" class="s-txt">l₂</text></svg>
+<figcaption>Only the metal part develops EMF.</figcaption></figure>
+<div class="ex-s">
+\[ e=B\omega\int_{l_1}^{l_2}x\,dx=\frac{B\omega}{2}\left(l_2^2-l_1^2\right) \]
+<p class="ex-a">Answer: \(e=\dfrac{B\omega}{2}(l_2^2-l_1^2)\).</p></div></div>
+
+<div class="example"><div class="ex-h">Example 2 · Rod pivoted at one-quarter of its length</div>
+<p class="ex-q">A rod of length \(l\) rotates about a point at \(l/4\) from end 1, so end 1 is \(l/4\) from the pivot and end 2 is \(3l/4\) from it. Find \(V_A-V_B\) across the two segments.</p>
+<figure class="fig"><svg viewBox="0 0 340 90" role="img" aria-label="Rod pivoted at l/4 from end 1">
+<rect x="30" y="28" width="280" height="14" class="s-thin" style="fill:var(--c-accent-soft)"/><circle cx="100" cy="35" r="4" class="s-fill"/><text x="30" y="22" class="s-txt">1</text><text x="300" y="22" class="s-txt">2</text><text x="52" y="66" class="s-txt">l/4</text><text x="180" y="66" class="s-txt">3l/4</text></svg>
+<figcaption>The two segments act like two sources in series-opposition (equivalent to cells \(e_1\), \(e_2\)).</figcaption></figure>
+<div class="ex-s">
+\[ e_1=\frac{B\omega}{2}\left(\frac l4\right)^2,\qquad e_2=\frac{B\omega}{2}\left(\frac{3l}4\right)^2 \]
+\[ V_A-V_B=e_2-e_1=\frac{B\omega}{2}\left(\frac{9l^2}{16}-\frac{l^2}{16}\right)=\frac{B\omega l^2}{4} \]
+<p class="ex-a">Answer: \(\dfrac{B\omega l^2}{4}\).</p></div></div>
+</section>
+
+<!-- ===================== INDUCED ELECTRIC FIELD ===================== -->
+<section class="topic">
+<h2 id="induced-electric-field">Induced Electric Field</h2>
+<p>Let a uniform but time-varying field \(\vec B\) pass through a circular loop of area \(A\). The flux is \(\Phi_B=BA\cos0^\circ=BA\).</p>
+\[ e=-\frac{d\Phi_B}{dt}=-A\frac{dB}{dt},\qquad I=\frac eR=\frac AR\left|\frac{dB}{dt}\right| \]
+<p><b>Why there must be an electric field.</b> Current means the free electrons, initially at rest, started to move. A magnetic field cannot exert a force on a charge at rest, so in a region of time-varying field some <b>electric field</b> must act on them. This is the <b>induced electric field</b>.</p>
+<figure class="fig"><svg viewBox="0 0 460 170" role="img" aria-label="Induced electric field lines for decreasing and increasing B">
+<circle cx="110" cy="85" r="40" class="s-thin" style="fill:var(--c-accent-soft)"/><circle cx="110" cy="85" r="62" class="s-dash"/><path d="M110 23 a62 62 0 0 0 -62 62" class="s-line arb" style="fill:none"/><path d="M110 147 a62 62 0 0 0 62 -62" class="s-line arb" style="fill:none"/><text x="92" y="90" class="s-txt">× × ×</text><text x="60" y="165" class="s-txt">dB/dt &lt; 0: E anticlockwise</text>
+<circle cx="340" cy="85" r="40" class="s-thin" style="fill:var(--c-accent-soft)"/><circle cx="340" cy="85" r="62" class="s-dash"/><path d="M340 23 a62 62 0 0 1 62 62" class="s-line arb" style="fill:none"/><path d="M340 147 a62 62 0 0 1 -62 -62" class="s-line arb" style="fill:none"/><text x="322" y="90" class="s-txt">× × ×</text><text x="290" y="165" class="s-txt">dB/dt &gt; 0: E clockwise</text></svg>
+<figcaption>Field lines are closed circles; their sense follows Lenz's law.</figcaption></figure>
+
+<h3 id="induced-field-expression">Expression for E</h3>
+<p>EMF is the work done in moving a unit positive charge once round a closed loop: \(dW=q_0\vec E\cdot d\vec l\).</p>
+<div class="proof-box"><span class="box-label">EMF and E</span>
+\[ W=q_0E\cdot2\pi r\ \Rightarrow\ e=\frac W{q_0}=E\cdot2\pi r \]</div>
+<p>Take a uniform field \(B\) in a circular region of radius \(R\), with \(dB/dt\) given.</p>
+<figure class="fig"><svg viewBox="0 0 220 180" role="img" aria-label="Circular region of field of radius R with loops of radius r less than R and r greater than R">
+<circle cx="110" cy="90" r="48" class="s-thin" style="fill:var(--c-accent-soft)"/><circle cx="110" cy="90" r="26" class="s-dash"/><circle cx="110" cy="90" r="78" class="s-dash"/><text x="86" y="94" class="s-txt">× × ×</text><path d="M110 90 L158 90" class="s-thin"/><text x="132" y="84" class="s-txt">R</text><text x="104" y="76" class="s-txt" style="display:none"></text><text x="112" y="124" class="s-txt">1: r &lt; R</text><text x="148" y="170" class="s-txt">2: r &gt; R</text></svg>
+<figcaption>Loop 1 (\(r&lt;R\)) lies inside the field; loop 2 (\(r&gt;R\)) encloses all of it.</figcaption></figure>
+<h4>Loop 1 (inside, \(r<R\))</h4>
+\[ \Phi_B=B\pi r^2\ \Rightarrow\ E\cdot2\pi r=-\pi r^2\frac{dB}{dt} \]
+<div class="formula-box"><span class="box-label">Inside the field region</span>
+\[ E=-\frac r2\frac{dB}{dt} \]</div>
+<h4>Loop 2 (outside, \(r>R\))</h4>
+\[ \Phi_B=B\pi R^2\ \Rightarrow\ E\cdot2\pi r=-\pi R^2\frac{dB}{dt} \]
+<div class="formula-box"><span class="box-label">Outside the field region</span>
+\[ E=-\frac{R^2}{2r}\frac{dB}{dt} \]</div>
+<figure class="fig"><svg viewBox="0 0 300 150" role="img" aria-label="E against r rising linearly to R then falling as 1/r">
+<path d="M30 15 V120 H280" class="s-axis"/><path d="M30 120 L120 40 C 160 78, 200 95, 270 105" class="s-curve"/><path d="M120 40 V120" class="s-dash"/><text x="40" y="12" class="s-txt">E</text><text x="270" y="136" class="s-txt">r</text><text x="112" y="136" class="s-txt">r = R</text><text x="52" y="96" class="s-txt">E ∝ r</text><text x="190" y="78" class="s-txt">E ∝ 1/r</text></svg>
+<figcaption>\(|E|\) grows linearly up to \(R\), then falls as \(1/r\).</figcaption></figure>
+
+<h3 id="induced-field-properties">Properties</h3>
+<ul>
+<li>The induced electric field is <b>non-conservative</b>: the work done by it round a closed loop is non-zero.</li>
+</ul>
+<div class="formula-box"><span class="box-label">Non-conservative field</span>\[ \oint\vec E\cdot d\vec l\neq0 \]</div>
+<ul>
+<li>Its field lines are <b>closed loops</b>.</li>
+<li>The force on a charge is still \(\vec F=q\vec E\).</li>
+</ul>
+
+<h3 id="ex-induced-field">Solved examples</h3>
+
+<div class="example"><div class="ex-h">Example 1 · EMF across a rod in the induced field</div>
+<p class="ex-q">A rod \(PQ\) of length \(l\) lies at distance \(b\) from the centre of the field region (a chord, with \(\perp\) distance \(b\)) while \(dB/dt>0\) (field into the page). Find the potential difference \(V_Q-V_P\) when the rod is at its distance \(b\).</p>
+<figure class="fig"><svg viewBox="0 0 260 170" role="img" aria-label="Chord PQ at perpendicular distance b from the centre">
+<circle cx="130" cy="85" r="70" class="s-dash"/><path d="M60 120 H200" class="s-line"/><text x="46" y="124" class="s-txt">P</text><text x="204" y="124" class="s-txt">Q</text><path d="M130 85 V120" class="s-thin"/><text x="135" y="106" class="s-txt">b</text><path d="M130 85 L180 120" class="s-thin"/><text x="160" y="95" class="s-txt">r</text><text x="100" y="146" class="s-txt">l</text><text x="108" y="70" class="s-txt">⊗ B</text></svg>
+<figcaption>\(E_{in}\) is tangential at each point; only its component along the rod matters.</figcaption></figure>
+<div class="ex-s">
+<p>At distance \(r\) from the centre, \(E_{in}=\dfrac r2\dfrac{dB}{dt}\). Its component along the rod is \(E_{in}\cos\theta\) where \(\cos\theta=\dfrac br\):</p>
+\[ E_{\parallel}=\frac r2\frac{dB}{dt}\cdot\frac br=\frac b2\frac{dB}{dt} \]
+<p>This is uniform along the rod. Then \(V_Q-V_P=-E_{\parallel}\,l\cos180^\circ\) for the given sense:</p>
+\[ V_Q-V_P=\frac{bl}{2}\frac{dB}{dt} \]
+<p class="ex-a">Answer: \(V_Q-V_P=\dfrac{bl}{2}\dfrac{dB}{dt}\).</p></div></div>
+
+<div class="example"><div class="ex-h">Example 2 · Charged ring around a decaying field</div>
+<p class="ex-q">A non-conducting ring of radius \(R\), mass \(m\) and linear charge density \(\lambda\) lies concentric with a circular field region of radius \(a\) (\(a<R\)). The field falls from \(B_0\) to zero. Find the angular speed \(\omega\) the ring acquires.</p>
+<figure class="fig"><svg viewBox="0 0 220 170" role="img" aria-label="Ring of radius R around field region of radius a">
+<circle cx="110" cy="85" r="30" class="s-thin" style="fill:var(--c-accent-soft)"/><circle cx="110" cy="85" r="70" class="s-line"/><path d="M110 85 L140 85" class="s-thin"/><text x="120" y="80" class="s-txt">a</text><path d="M110 85 L168 125" class="s-thin"/><text x="136" y="112" class="s-txt">R</text></svg>
+<figcaption>The field region is a circle of radius \(a\) inside the ring.</figcaption></figure>
+<div class="ex-s">
+<p>On the ring (\(R>a\)): \(E=\dfrac{a^2}{2R}\dfrac{dB}{dt}\). Force on an element \(dl\): \(dF=E\lambda\,dl\). Torque about the centre: \(d\tau=E\lambda\,dl\,R\).</p>
+\[ d\tau\,dt=\frac{a^2}{2R}dB\cdot\lambda R\,dl=\frac{a^2\lambda}{2}\,dB\,dl \]
+<p>Integrating the impulse of torque over the ring (\(\oint dl=2\pi R\)) as \(B\) goes from \(B_0\) to \(0\):</p>
+\[ \int dJ=\frac{a^2\lambda}{2}\cdot2\pi R\int_{B_0}^0dB\ \Rightarrow\ |J|=a^2\lambda\pi RB_0 \]
+<p>The angular impulse equals the change in angular momentum: \(I\omega-0=|J|\) with \(I=mR^2\).</p>
+\[ \omega=\frac{a^2\lambda\pi RB_0}{mR^2}=\frac{a^2\lambda\pi B_0}{mR} \]
+<p class="ex-a">Answer: \(\omega=\dfrac{\pi a^2\lambda B_0}{mR}\).</p></div></div>
+
+<div class="example"><div class="ex-h">Example 3 · Charged disc on a rough surface</div>
+<p class="ex-q">A disc of radius \(R\), mass \(m\), surface charge density \(\sigma\) lies on a rough surface (friction coefficient \(\mu\), pressure uniform) with its axis along a field region of \(dB/dt=\alpha t\). Find (a) the time \(t_0\) after which it starts moving and (b) the angular acceleration afterwards.</p>
+<figure class="fig"><svg viewBox="0 0 240 160" role="img" aria-label="Disc with a ring element of radius x and width dx">
+<circle cx="120" cy="80" r="62" class="s-thin" style="fill:var(--c-accent-soft)"/><circle cx="120" cy="80" r="34" class="s-dash"/><circle cx="120" cy="80" r="40" class="s-dash"/><path d="M120 80 L160 80" class="s-thin"/><text x="130" y="74" class="s-txt">x</text><text x="86" y="84" class="s-txt" style="display:none"></text><text x="166" y="24" class="s-txt">dB/dt = αt</text></svg>
+<figcaption>A ring element of radius \(x\) and width \(dx\).</figcaption></figure>
+<div class="ex-s">
+<p><b>Electric torque.</b> \(E=\dfrac x2\alpha t\). For a ring \(dq=\sigma\,2\pi x\,dx\): \(dF=E\,dq\), \(d\tau=x\,dF\):</p>
+\[ \tau_E=\int_0^R\frac{\alpha t}{2}x\cdot\sigma2\pi x\,dx\cdot x=\alpha t\pi\sigma\int_0^Rx^3dx=\frac{\alpha t\pi\sigma R^4}{4} \]
+<p><b>Friction torque.</b> The normal force per area is \(\dfrac{mg}{\pi R^2}\), so \(dF=\mu\dfrac{mg}{\pi R^2}2\pi x\,dx\) and:</p>
+\[ \tau_f=\frac{2\mu mg}{R^2}\int_0^Rx^2dx=\frac23\mu mgR \]
+<p><b>(a)</b> It starts moving when \(\tau_E=\tau_f\):</p>
+\[ \frac{\alpha t_0\pi\sigma R^4}{4}=\frac23\mu mgR\ \Rightarrow\ t_0=\frac{8\mu mg}{3\alpha\pi\sigma R^3} \]
+<p><b>(b)</b> For \(t>t_0\), \(I\alpha_{ang}=\tau_E-\tau_f\) with \(I=\tfrac12mR^2\):</p>
+\[ I\frac{d\omega}{dt}=\frac{\alpha t\pi\sigma R^4}{4}-\frac23\mu mgR\ \Rightarrow\ d\omega=\frac1I\left(\frac{\alpha t\pi\sigma R^4}{4}-\frac23\mu mgR\right)dt \]
+<p class="ex-a">Answer: \(t_0=\dfrac{8\mu mg}{3\alpha\pi\sigma R^3}\); after \(t_0\), \(\dfrac{d\omega}{dt}=\dfrac{1}{I}\left(\dfrac{\alpha t\pi\sigma R^4}{4}-\dfrac23\mu mgR\right)\).</p></div></div>
+
+<div class="example"><div class="ex-h">Example 4 · Charged rotating cylinder driven by a falling block</div>
+<p class="ex-q">A solid non-conducting cylinder (mass \(m\), radius \(R\), length \(l\)) carries surface charge \(q\) and is mounted on an axis. A block of mass \(M\) hangs from a string wound on it. As the cylinder spins up, its changing current produces a changing \(B\) inside, which produces an induced field on the charge. Find the acceleration of the block.</p>
+<figure class="fig"><svg viewBox="0 0 300 160" role="img" aria-label="Cylinder with string and hanging block">
+<rect x="80" y="30" width="110" height="50" class="s-thin" style="fill:var(--c-accent-soft)"/><path d="M92 30 V80 M110 30 V80 M128 30 V80 M146 30 V80 M164 30 V80 M182 30 V80" class="s-thin"/><path d="M190 55 H230" class="s-thin"/><path d="M70 55 H88" class="s-thin" style="display:none"/><path d="M85 80 V108" class="s-line"/><rect x="72" y="108" width="26" height="22" class="s-thin"/><text x="80" y="124" class="s-txt">M</text><path d="M85 136 V152" class="s-line arr"/><text x="94" y="150" class="s-txt">Mg</text><text x="200" y="48" class="s-txt">m, q, R</text></svg>
+<figcaption>Cylinder (mass \(m\)) turned by the string; the induced field acts against the angular acceleration.</figcaption></figure>
+<div class="ex-s">
+<p>Rotation with \(\omega\) gives equivalent current \(i=\dfrac{q\omega}{2\pi}\); the cylinder acts like a solenoid with \(n=\dfrac1l\):</p>
+\[ B=\mu_0n\,i=\frac{\mu_0}{l}\frac{q\omega}{2\pi},\qquad \frac{dB}{dt}=\frac{\mu_0q}{2\pi l}\frac{d\omega}{dt}=\frac{\mu_0q\alpha}{2\pi l} \]
+<p>At the surface, \(E_{in}=\dfrac R2\dfrac{dB}{dt}=\dfrac{\mu_0qR\alpha}{4\pi l}\). The induced torque on the charge:</p>
+\[ \tau_E=E_{in}\,q\,R=\frac{\mu_0q^2R\alpha}{4\pi l}\cdot R\quad(\text{opposing the rotation}) \]
+<p>Equation of the cylinder (\(I=\tfrac12mR^2\), \(\alpha=a/R\)): \(TR-\dfrac{\mu_0q^2R^2}{4\pi l}\alpha=\dfrac{mR^2}2\alpha\), so:</p>
+\[ T=\frac{mR}{2}\alpha+\frac{\mu_0q^2R}{4\pi l}\alpha \]
+<p>Equation of the block: \(Mg-T=Ma\), with \(a=\alpha R\):</p>
+\[ Mg=Ma+\left(\frac m2+\frac{\mu_0q^2}{4\pi l}\right)a\ \Rightarrow\ a=\frac{Mg}{M+\dfrac m2+\dfrac{\mu_0q^2}{4\pi l}} \]
+<p class="ex-a">Answer: \(a=\dfrac{Mg}{M+\frac m2+\frac{\mu_0q^2}{4\pi l}}\).</p></div></div>
+</section>
+
+<!-- ===================== SELF INDUCTION ===================== -->
+<section class="topic">
+<h2 id="self-induction">Self Induction</h2>
+<p>When a <b>variable current</b> flows through a coil, the magnetic field around it, and hence the flux linked with the coil itself, changes with time. An EMF is therefore induced in the same coil. This is <b>self induction</b>. It acts like the <b>inertia of electricity</b>: the coil resists any change in its current.</p>
+<figure class="fig"><svg viewBox="0 0 320 130" role="img" aria-label="Coil with variable current from a battery and rheostat">
+<ellipse cx="160" cy="55" rx="28" ry="42" class="s-thin"/><path d="M135 35 q-25 -2 -45 4 M135 55 q-25 0 -45 0 M135 75 q-25 2 -45 -4" class="s-thin ar"/><path d="M182 60 H230 V100 H100 V92" class="s-line"/><text x="200" y="50" class="s-txt">I (variable)</text><path d="M120 100 h-10 v8 h18 v-8 h-8" class="s-thin" style="display:none"/><text x="118" y="118" class="s-txt">battery</text></svg>
+<figcaption>Changing \(I\) changes the coil's own flux.</figcaption></figure>
+<p>Flux linked is proportional to current: \(\Phi_B\propto I\).</p>
+<div class="formula-box"><span class="box-label">Self inductance</span>
+\[ \Phi_B=LI,\qquad e=-\frac{d\Phi_B}{dt}=-L\frac{dI}{dt} \]</div>
+<ul>
+<li>\(L\) is the <b>coefficient of self induction</b>. SI unit: <b>henry (H)</b>.</li>
+<li>\(L\) depends on the shape and size of the coil and on the surrounding medium.</li>
+</ul>
+
+<h3 id="inductor-sign">Inductor and sign convention</h3>
+<p>An <b>inductor</b> is any coil in which self induction can take place (symbol: a coil labelled \(L\)). Moving from \(A\) to \(B\) across an inductor carrying current \(I\):</p>
+<ul>
+<li>moving <b>along</b> the current: \(V_A-L\dfrac{dI}{dt}=V_B\);</li>
+<li>moving <b>opposite</b> to the current: \(V_B+L\dfrac{dI}{dt}=V_A\).</li>
+</ul>
+<p>Take \(dI/dt>0\) when \(I\) is increasing and \(dI/dt<0\) when \(I\) is decreasing.</p>
+
+<h3 id="energy-inductor">Energy stored in an inductor</h3>
+<p>An inductor stores magnetic energy. Power delivered against the self-induced EMF \(e=L\,dI/dt\) is:</p>
+<div class="proof-box"><span class="box-label">Derivation</span>
+\[ P=eI=LI\frac{dI}{dt}\ \Rightarrow\ P\,dt=LI\,dI\ (\text{energy stored in }dt)\ \Rightarrow\ U=\int_0^ILI\,dI \]</div>
+<div class="formula-box"><span class="box-label">Formula</span>
+\[ U=\frac12LI^2,\qquad u_B=\frac{B^2}{2\mu_0}\ (\text{magnetic energy density}) \]</div>
+<p>(Compare with the capacitor, \(U=\tfrac12CV^2\): \(L\) plays the role of \(C\).)</p>
+
+<h3 id="solenoid-inductance">Self induction of a solenoid</h3>
+<figure class="fig"><svg viewBox="0 0 300 80" role="img" aria-label="Solenoid of length l">
+<rect x="40" y="12" width="220" height="40" class="s-thin" style="fill:var(--c-accent-soft)"/><path d="M60 12 V52 M80 12 V52 M100 12 V52 M120 12 V52 M140 12 V52 M160 12 V52 M180 12 V52 M200 12 V52 M220 12 V52 M240 12 V52" class="s-thin"/><path d="M40 70 H260" class="s-thin" marker-end="url(#arw)" marker-start="url(#arw)"/><text x="145" y="68" class="s-txt" style="display:none"></text><text x="145" y="80" class="s-txt">l</text></svg>
+<figcaption>A long solenoid of \(n\) turns per unit length.</figcaption></figure>
+<div class="proof-box"><span class="box-label">Derivation</span>
+<p>\(B=\mu_0nI\). Flux through one turn: \(\mu_0nI\cdot\pi r^2\). Total flux through \(nl\) turns:</p>
+\[ \Phi_{B,total}=\mu_0nI\pi r^2\cdot nl=\mu_0n^2(\pi r^2l)I=\mu_0n^2VI \]</div>
+<div class="formula-box"><span class="box-label">Formula</span>
+\[ L=\mu_0n^2V\qquad(\Phi=LI) \]
+\[ \text{with a soft-iron core: }L=\mu_r\mu_0n^2V \]</div>
+<p><b>Energy density.</b> \(U=\tfrac12LI^2=\tfrac12\mu_0n^2V I^2\), so \(\dfrac UV=\dfrac12\mu_0(nI)^2=\dfrac{B^2}{2\mu_0}\). Thus \(u_B=\dfrac{B^2}{2\mu_0}\).</p>
+<div class="note-box"><span class="box-label">Remember</span><p>An inductor does not allow the magnetic flux to change suddenly. If a soft-iron core is pulled out suddenly, the flux stays the same: \(\Phi=LI\) becomes \(\Phi=\dfrac{L}{\mu_r}I'\), so \(I'=\mu_rI\).</p></div>
+
+<h3 id="inductors-series-parallel">Inductors in series and parallel</h3>
+<figure class="fig"><svg viewBox="0 0 400 130" role="img" aria-label="Two inductors in series and two in parallel">
+<path d="M20 30 H40 q8 -14 16 0 q8 -14 16 0 q8 -14 16 0 H100 q8 -14 16 0 q8 -14 16 0 q8 -14 16 0 H190" class="s-line"/><text x="14" y="50" class="s-txt">a</text><text x="190" y="50" class="s-txt">b</text><text x="58" y="50" class="s-txt">L₁</text><text x="120" y="50" class="s-txt">L₂</text>
+<path d="M230 70 H250 V45 H290 M250 70 V95 H290 M340 45 H360 V70 M340 95 H360 V70 M360 70 H385" class="s-line"/><rect x="290" y="38" width="50" height="14" class="s-thin" style="fill:var(--c-accent-soft)"/><rect x="290" y="88" width="50" height="14" class="s-thin" style="fill:var(--c-accent-soft)"/><text x="308" y="35" class="s-txt">L₁</text><text x="308" y="118" class="s-txt">L₂</text><text x="224" y="86" class="s-txt">a</text><text x="386" y="86" class="s-txt">b</text></svg>
+<figcaption>Series (left) and parallel (right) inductors.</figcaption></figure>
+<div class="proof-box"><span class="box-label">Series (same current)</span>
+\[ V_a-L_1\frac{dI}{dt}-L_2\frac{dI}{dt}=V_b\ \Rightarrow\ V_a-V_b=(L_1+L_2)\frac{dI}{dt}\equiv L_{eq}\frac{dI}{dt} \]</div>
+<div class="proof-box"><span class="box-label">Parallel (same voltage, currents add)</span>
+\[ V_a-V_b=L_1\frac{dI_1}{dt}=L_2\frac{dI_2}{dt}=L_{eq}\frac{dI}{dt},\qquad \frac{dI}{dt}=\frac{dI_1}{dt}+\frac{dI_2}{dt} \]
+\[ \frac{V_a-V_b}{L_{eq}}=\frac{V_a-V_b}{L_1}+\frac{V_a-V_b}{L_2} \]</div>
+<div class="formula-box"><span class="box-label">Results</span>
+\[ L_{eq}=L_1+L_2\ (\text{series}),\qquad \frac1{L_{eq}}=\frac1{L_1}+\frac1{L_2}\ (\text{parallel}),\qquad \frac{L_1}{L_2}=\frac{I_2}{I_1} \]</div>
+<p>(Valid when the inductors are far enough apart that there is no mutual induction.)</p>
+
+<h3 id="ex-self">Solved examples</h3>
+
+<div class="example"><div class="ex-h">Example 1 · Two long parallel wires (coils) as a transmission line</div>
+<p class="ex-q">Two long parallel wires, each of radius \(a\), carry current \(I\) in opposite directions and are separated by \(b\) between centres (ends joined). Find the self inductance per unit length.</p>
+<figure class="fig"><svg viewBox="0 0 360 150" role="img" aria-label="Two parallel wires carrying opposite currents with element dx">
+<rect x="30" y="20" width="300" height="12" class="s-thin" style="fill:var(--c-accent-soft)"/><rect x="30" y="116" width="300" height="12" class="s-thin" style="fill:var(--c-accent-soft)"/><path d="M200 26 H150" class="s-line arr"/><path d="M150 122 H200" class="s-line arr"/><text x="120" y="30" class="s-txt">I</text><text x="206" y="126" class="s-txt">I</text><rect x="100" y="64" width="40" height="10" class="s-thin" style="fill:var(--c-surface)"/><text x="104" y="60" class="s-txt">dx</text><path d="M340 26 V122" class="s-thin" marker-end="url(#arw)" marker-start="url(#arw)"/><text x="346" y="78" class="s-txt">b</text><text x="100" y="98" class="s-txt">x</text></svg>
+<figcaption>At height \(x\) above the lower wire the two fields add (both into the page).</figcaption></figure>
+<div class="ex-s">
+<p>At distance \(x\) from one wire (and \(b-x\) from the other):</p>
+\[ B=\frac{\mu_0I}{2\pi x}+\frac{\mu_0I}{2\pi(b-x)}=\frac{\mu_0Ib}{2\pi x(b-x)} \]
+<p>Flux through a strip of length \(l\) and width \(dx\): \(d\Phi=B\,l\,dx\). Integrating between the wire surfaces \(x=a\) and \(x=b-a\):</p>
+\[ \frac\Phi l=\frac{\mu_0Ib}{2\pi}\int_a^{b-a}\frac{dx}{x(b-x)}=\frac{\mu_0I}{2\pi}\int_a^{b-a}\left(\frac1x+\frac1{b-x}\right)dx \]
+\[ =\frac{\mu_0I}{2\pi}\Big[\ln x-\ln(b-x)\Big]_a^{b-a}=\frac{\mu_0I}{2\pi}\cdot2\ln\frac{b-a}{a} \]
+<p class="ex-a">Answer: \(\dfrac Ll=\dfrac{\mu_0}{\pi}\ln\dfrac{b-a}{a}\).</p></div></div>
+
+<div class="example"><div class="ex-h">Example 2 · Coaxial cable</div>
+<p class="ex-q">A long coaxial cable has inner radius \(a\) and outer radius \(b\), carrying current \(I\) in opposite senses in the two conductors. Find \(L\) per unit length by (a) flux and (b) energy.</p>
+<figure class="fig"><svg viewBox="0 0 260 160" role="img" aria-label="Coaxial cable cross-section with element dx">
+<circle cx="110" cy="80" r="64" class="s-thin" style="fill:var(--c-accent-soft)"/><circle cx="110" cy="80" r="22" class="s-thin" style="fill:var(--c-surface)"/><path d="M110 80 L132 80" class="s-thin"/><text x="116" y="76" class="s-txt">a</text><path d="M110 80 L170 54" class="s-thin"/><text x="146" y="62" class="s-txt">b</text><circle cx="110" cy="80" r="40" class="s-dash"/><text x="86" y="40" class="s-txt" style="display:none"></text></svg>
+<figcaption>Between the conductors \(B=\dfrac{\mu_0I}{2\pi x}\); outside the cable and inside the inner wire the field is neglected.</figcaption></figure>
+<div class="ex-s">
+<p><b>(a) Flux method.</b> Flux through a strip \(l\,dx\) between the conductors:</p>
+\[ \Phi_B=\int_a^b\frac{\mu_0I}{2\pi x}l\,dx\ \Rightarrow\ \frac{\Phi_B}{l}=\frac{\mu_0I}{2\pi}\ln\frac ba,\qquad \frac Ll=\frac{\mu_0}{2\pi}\ln\frac ba \]
+<p><b>(b) Energy method.</b> Shell volume \(dV=2\pi x\,dx\,l\), energy density \(u=\dfrac{B^2}{2\mu_0}\):</p>
+\[ U=\int_a^b\frac1{2\mu_0}\left(\frac{\mu_0I}{2\pi x}\right)^2 2\pi xl\,dx=\frac{\mu_0I^2l}{4\pi}\ln\frac ba \]
+<p>Setting \(\tfrac12LI^2=U\) gives the same result.</p>
+<p class="ex-a">Answer: \(\dfrac Ll=\dfrac{\mu_0}{2\pi}\ln\dfrac ba\).</p></div></div>
+
+<div class="example"><div class="ex-h">Example 3 · Rod on rails connected through an inductor</div>
+<p class="ex-q">A rod of mass \(m\) and length \(l\) slides on frictionless horizontal rails joined by an inductor \(L\) (no resistance), in a perpendicular field \(B\). At \(t=0\) it is at \(x=0\) with speed \(v_0\). Find \(x(t)\).</p>
+<figure class="fig"><svg viewBox="0 0 320 130" role="img" aria-label="Rod on rails connected to an inductor">
+<path d="M30 25 H290 M30 105 H290" class="s-line"/><path d="M30 25 q-10 10 0 16 q-10 8 0 14 q-10 8 0 14 q-10 8 0 16" class="s-line"/><text x="14" y="70" class="s-txt">L</text><rect x="140" y="20" width="9" height="90" class="s-thin" style="fill:var(--c-accent-soft)"/><path d="M155 65 H210" class="s-line ar"/><text x="180" y="58" class="s-txt">v₀</text><path d="M136 65 H100" class="s-line arb"/><text x="104" y="58" class="s-txt">F_m</text></svg>
+<figcaption>The inductor makes the rod oscillate; \(F_m\) is a restoring force.</figcaption></figure>
+<div class="ex-s">
+<p>The EMF is balanced entirely by the inductor: \(Blv=L\dfrac{dI}{dt}\). With \(v=\dfrac{dx}{dt}\) and \(I=0\) at \(x=0\):</p>
+\[ Bl\,dx=L\,dI\ \Rightarrow\ Blx=LI\ \Rightarrow\ I=\frac{Blx}{L} \]
+\[ m\frac{d^2x}{dt^2}=-IBl=-\frac{B^2l^2}{L}x\ \Rightarrow\ \frac{d^2x}{dt^2}=-\omega^2x,\quad\omega=\frac{Bl}{\sqrt{mL}} \]
+<p>This is SHM: \(x=A\sin(\omega t+\phi)\). At \(t=0\), \(x=0\) gives \(\phi=0\); \(v=A\omega\cos\omega t\) gives \(v_0=A\omega\), so \(A=\dfrac{v_0}\omega\).</p>
+<p class="ex-a">Answer: \(x=\dfrac{v_0}{\omega}\sin\omega t\), with \(\omega=\dfrac{Bl}{\sqrt{mL}}\).</p></div></div>
+
+<div class="example"><div class="ex-h">Example 4 · Falling rod connected to an inductor</div>
+<p class="ex-q">A rod of mass \(m\) falls from rest under gravity on vertical rails joined by an inductor \(L\), in a horizontal field \(B\). Find \(v(t)\).</p>
+<figure class="fig"><svg viewBox="0 0 220 160" role="img" aria-label="Rod falling on vertical rails with an inductor at the top">
+<path d="M60 20 V140 M160 20 V140" class="s-line"/><path d="M60 20 H80 q6 -12 12 0 q6 -12 12 0 q6 -12 12 0 H160" class="s-line"/><rect x="58" y="80" width="104" height="9" class="s-thin" style="fill:var(--c-accent-soft)"/><path d="M110 96 V125" class="s-line arr"/><text x="118" y="118" class="s-txt">mg</text><path d="M100 76 V50" class="s-line arb"/><text x="104" y="60" class="s-txt">F_m</text><text x="124" y="42" class="s-txt">L</text></svg>
+<figcaption>Gravity down, magnetic force up.</figcaption></figure>
+<div class="ex-s">
+<p>As before, \(Blx=LI\), so \(I=\dfrac{Blx}{L}\). Equation of motion:</p>
+\[ m\frac{d^2x}{dt^2}=mg-IBl=mg-\frac{B^2l^2}{L}x\ \Rightarrow\ \frac{d^2v}{dt^2}=-\omega^2v,\quad\omega=\frac{Bl}{\sqrt{mL}} \]
+<p>So \(v=A\sin(\omega t+\phi)\), \(a=A\omega\cos(\omega t+\phi)\). At \(t=0\): \(v=0\Rightarrow\phi=0\); \(a=g\Rightarrow A\omega=g\), so \(A=\dfrac g\omega\).</p>
+<p class="ex-a">Answer: \(v=\dfrac g\omega\sin\omega t\), \(\omega=\dfrac{Bl}{\sqrt{mL}}\).</p></div></div>
+
+<div class="example"><div class="ex-h">Example 5 · Toroid of rectangular cross-section</div>
+<p class="ex-q">A toroid has \(N\) turns, inner radius \(a\), cross-section width \(b\) (radial) and height \(h\). Find its self inductance.</p>
+<figure class="fig"><svg viewBox="0 0 220 160" role="img" aria-label="Toroid with strip element dr">
+<circle cx="110" cy="80" r="64" class="s-thin" style="fill:var(--c-accent-soft)"/><circle cx="110" cy="80" r="26" class="s-thin" style="fill:var(--c-bg)"/><path d="M110 80 L136 80" class="s-thin"/><text x="116" y="76" class="s-txt">a</text><path d="M110 80 L174 80" class="s-thin" style="display:none"/><text x="150" y="76" class="s-txt">b</text><rect x="146" y="76" width="8" height="8" class="s-thin" style="fill:var(--c-surface)"/></svg>
+<figcaption>Inside the toroid at radius \(r\): \(B=\dfrac{\mu_0NI}{2\pi r}\).</figcaption></figure>
+<div class="ex-s">
+\[ d\Phi=\frac{\mu_0NI}{2\pi r}\,h\,dr\ \Rightarrow\ \Phi_1=\frac{\mu_0NIh}{2\pi}\ln\frac{a+b}{a}\quad(\text{one turn}) \]
+\[ \Phi_{total}=N\Phi_1=\frac{\mu_0N^2Ih}{2\pi}\ln\frac{a+b}{a}=LI \]
+<p class="ex-a">Answer: \(L=\dfrac{\mu_0N^2h}{2\pi}\ln\dfrac{a+b}{a}\).</p></div></div>
+
+<div class="example"><div class="ex-h">Example 6 · Two wide parallel strips</div>
+<p class="ex-q">Two long thin parallel metal strips of width \(b\) and length \(l\), separated by \(h\) (\(h\ll b\)), carry equal and opposite currents \(I\). Find \(L\).</p>
+<figure class="fig"><svg viewBox="0 0 300 140" role="img" aria-label="Two parallel strips carrying opposite currents">
+<path d="M40 40 L130 20 H270 L180 40 z" class="s-thin" style="fill:var(--c-accent-soft)"/><path d="M40 100 L130 80 H270 L180 100 z" class="s-thin" style="fill:var(--c-accent-soft)"/><path d="M200 32 H235" class="s-line arr"/><path d="M235 92 H200" class="s-line arr"/><text x="240" y="30" class="s-txt">I</text><text x="240" y="98" class="s-txt">I</text><path d="M20 40 V100" class="s-thin" marker-end="url(#arw)" marker-start="url(#arw)"/><text x="6" y="74" class="s-txt">h</text><text x="104" y="124" class="s-txt">width b</text></svg>
+<figcaption>Between the strips the field is uniform, \(B=\dfrac{\mu_0I}{b}\).</figcaption></figure>
+<div class="ex-s">
+\[ B=\frac{\mu_0I}{b},\qquad \Phi=B\,(hl)=\frac{\mu_0Ihl}b\ \Rightarrow\ L=\frac{\Phi}{I}=\frac{\mu_0hl}{b} \]
+<p class="ex-a">Answer: \(L=\dfrac{\mu_0hl}{b}\).</p></div></div>
+</section>
+
+<!-- ===================== MUTUAL INDUCTANCE ===================== -->
+<section class="topic">
+<h2 id="mutual-inductance">Mutual Inductance</h2>
+<p>When the current in one coil (primary) changes, it changes the flux through a neighbouring coil (secondary) and induces an EMF there.</p>
+<figure class="fig"><svg viewBox="0 0 320 130" role="img" aria-label="Primary and secondary coils with a battery and rheostat">
+<ellipse cx="100" cy="60" rx="24" ry="46" class="s-thin"/><ellipse cx="230" cy="60" rx="24" ry="46" class="s-thin"/><text x="94" y="64" class="s-txt">1</text><text x="224" y="64" class="s-txt">2</text><path d="M100 106 V120 H60" class="s-line"/><text x="18" y="124" class="s-txt">battery, R</text><text x="92" y="18" class="s-txt">I₁</text><text x="190" y="18" class="s-txt">secondary</text></svg>
+<figcaption>Primary coil 1 (variable current), secondary coil 2.</figcaption></figure>
+<div class="formula-box"><span class="box-label">Coil 2 due to coil 1</span>
+\[ \Phi_2\propto I_1\ \Rightarrow\ \Phi_2=M_{21}I_1,\qquad e_2=-\frac{d\Phi_2}{dt}=-M_{21}\frac{dI_1}{dt} \]</div>
+<p>\(M_{21}\) is the <b>coefficient of mutual induction</b> (mutual inductance of coil 2 w.r.t. coil 1). Similarly, with coil 2 carrying the variable current:</p>
+<div class="formula-box"><span class="box-label">Coil 1 due to coil 2</span>
+\[ \Phi_1=M_{12}I_2,\qquad e_1=-M_{12}\frac{dI_2}{dt} \]</div>
+
+<h3 id="reciprocity-coupling">Reciprocity and coupling</h3>
+<div class="def-box"><span class="box-label">Theorem of reciprocity</span>
+<p>\(M_{12}=M_{21}=M\). So the two relations can be written \(e_2=-M\dfrac{dI_1}{dt}\) and \(e_1=-M\dfrac{dI_2}{dt}\).</p></div>
+<div class="formula-box"><span class="box-label">Coupling</span>
+\[ M\propto\sqrt{L_1L_2}\ \Rightarrow\ M=k\sqrt{L_1L_2},\qquad 0\le k\le1 \]</div>
+<p>\(k\) is the <b>coefficient of coupling</b>. \(M\) depends on the shape and size of the coils, their relative orientation, and the surrounding medium. The variation of \(M\) with orientation comes from \(k\), because \(L_1\) and \(L_2\) individually stay the same.</p>
+<div class="example"><div class="ex-h">Example · Coaxial solenoids (\(k\le1\) check)</div>
+<p class="ex-q">A long solenoid \(N_1\), \(n_1\), length \(l\), radius \(R\) contains a smaller coaxial solenoid (\(N_2\), \(n_2\), radius \(r\)). Find \(M\) and show \(M=k\sqrt{L_1L_2}\) with \(k\le1\).</p>
+<figure class="fig"><svg viewBox="0 0 320 100" role="img" aria-label="Small solenoid inside a large solenoid">
+<rect x="30" y="10" width="260" height="70" class="s-thin"/><rect x="100" y="30" width="120" height="30" class="s-thin" style="fill:var(--c-accent-soft)"/><path d="M50 10 V80 M70 10 V80 M90 10 V80 M230 10 V80 M250 10 V80 M270 10 V80 M120 30 V60 M140 30 V60 M160 30 V60 M180 30 V60 M200 30 V60" class="s-thin"/><text x="150" y="96" class="s-txt">l</text></svg>
+<figcaption>Inner solenoid of radius \(r\) sits in the uniform field of the outer one.</figcaption></figure>
+<div class="ex-s">
+\[ B=\frac{\mu_0N_1}{l}I_1,\qquad \Phi_{inner}=\frac{\mu_0N_1}{l}I_1\cdot\pi r^2N_2=\frac{\mu_0N_1N_2}{l^2}(\pi r^2l)I_1 \]
+\[ M=\frac{\mu_0N_1N_2}{l^2}V_{inner}=\mu_0n_1n_2V_{inner} \]
+<p>With \(L_1=\mu_0n_1^2V_{outer}\), \(L_2=\mu_0n_2^2V_{inner}\) and \(\alpha=\dfrac{V_{outer}}{V_{inner}}>1\):</p>
+\[ M=\sqrt{\mu_0n_1^2V_{inner}\cdot\mu_0n_2^2V_{inner}}=\sqrt{\frac{\mu_0n_1^2\,\alpha V_{inner}}{\alpha}\cdot L_2}=\frac1{\sqrt\alpha}\sqrt{L_1L_2} \]
+<p class="ex-a">Answer: \(M=\mu_0n_1n_2V_{inner}\); \(k=\dfrac1{\sqrt\alpha}\le1\).</p></div></div>
+
+<h3 id="coils-series-parallel">Coils in series and parallel</h3>
+<h4>Series, case (i): fluxes add (windings aiding)</h4>
+<figure class="fig"><svg viewBox="0 0 320 70" role="img" aria-label="Two coupled coils in series">
+<path d="M20 35 H40 q8 -14 16 0 q8 -14 16 0 q8 -14 16 0 H120 q8 -14 16 0 q8 -14 16 0 q8 -14 16 0 H210" class="s-line"/><text x="14" y="56" class="s-txt">a</text><text x="206" y="56" class="s-txt">b</text><text x="60" y="58" class="s-txt">L₁</text><text x="130" y="58" class="s-txt">L₂</text><text x="98" y="22" class="s-txt">M</text></svg>
+<figcaption>Coupled coils in series, joined so that currents flow the same way round both.</figcaption></figure>
+<div class="proof-box"><span class="box-label">Derivation</span>
+\[ V_a-L_1\frac{dI}{dt}-M\frac{dI}{dt}-L_2\frac{dI}{dt}-M\frac{dI}{dt}=V_b\ \Rightarrow\ V_a-V_b=(L_1+L_2+2M)\frac{dI}{dt} \]</div>
+<h4>Series, case (ii): fluxes oppose (opposing windings)</h4>
+\[ V_a-V_b=\left(L_1+L_2-2M\right)\frac{dI}{dt} \]
+<div class="formula-box"><span class="box-label">Results</span>
+\[ L_{eq}=L_1+L_2+2M\ (\text{aiding}),\qquad L_{eq}=L_1+L_2-2M\ (\text{opposing}) \]</div>
+<h4>Parallel</h4>
+<figure class="fig"><svg viewBox="0 0 300 110" role="img" aria-label="Two coupled coils in parallel">
+<path d="M20 55 H50 V25 H100 M50 55 V85 H100 M170 25 H200 V55 M170 85 H200 V55 M200 55 H230" class="s-line"/><rect x="100" y="18" width="70" height="14" class="s-thin" style="fill:var(--c-accent-soft)"/><rect x="100" y="78" width="70" height="14" class="s-thin" style="fill:var(--c-accent-soft)"/><text x="126" y="14" class="s-txt">L₁, I₁</text><text x="126" y="106" class="s-txt">L₂, I₂</text><text x="10" y="70" class="s-txt">a</text><text x="232" y="70" class="s-txt">b</text></svg>
+<figcaption>Two coupled coils in parallel with mutual inductance \(M\).</figcaption></figure>
+<div class="proof-box"><span class="box-label">Derivation</span>
+\[ V_a-V_b=L_1\frac{dI_1}{dt}+M\frac{dI_2}{dt}\quad\text{(i)},\qquad V_a-V_b=L_2\frac{dI_2}{dt}+M\frac{dI_1}{dt}\quad\text{(ii)} \]
+<p>Eliminate: (ii)\(\times M\) \(-\) (i)\(\times L_2\), and likewise for the other current:</p>
+\[ \frac{dI_1}{dt}=\frac{M-L_2}{M^2-L_1L_2}(V_a-V_b),\qquad \frac{dI_2}{dt}=\frac{M-L_1}{M^2-L_1L_2}(V_a-V_b) \]
+\[ V_a-V_b=L_{eq}\left(\frac{dI_1}{dt}+\frac{dI_2}{dt}\right)=L_{eq}\frac{2M-L_1-L_2}{M^2-L_1L_2}(V_a-V_b) \]</div>
+<div class="formula-box"><span class="box-label">Formula</span>
+\[ L_{eq}=\frac{M^2-L_1L_2}{2M-L_1-L_2}=\frac{L_1L_2-M^2}{L_1+L_2-2M} \]</div>
+
+<h3 id="ex-mutual">Solved examples</h3>
+
+<div class="example"><div class="ex-h">Example 1 · Small square loop inside a large square loop</div>
+<p class="ex-q">A small square loop of side \(l\) lies at the centre of a large square loop of side \(L\) (\(L\gg l\)) carrying current \(I\), in the same plane. Find \(M\).</p>
+<figure class="fig"><svg viewBox="0 0 220 180" role="img" aria-label="Small square inside a large square">
+<rect x="20" y="10" width="180" height="160" class="s-line"/><rect x="90" y="70" width="40" height="40" class="s-thin" style="fill:var(--c-accent-soft)"/><text x="104" y="94" class="s-txt">l</text><text x="104" y="190" class="s-txt" style="display:none"></text><path d="M20 160 H200" class="s-thin" style="display:none"/></svg>
+<figcaption>The field at the centre of a square loop is used (since \(L\gg l\) it is nearly uniform).</figcaption></figure>
+<div class="ex-s">
+<p>At the centre of a square of side \(L\), each side contributes \(\dfrac{\mu_0I}{4\pi(L/2)}\left(\sin45^\circ\times2\right)\); the four sides give \(B=\dfrac{2\sqrt2\,\mu_0I}{\pi L}\).</p>
+\[ \Phi_2=B\,l^2=\frac{2\sqrt2\,\mu_0I}{\pi L}\,l^2\ \Rightarrow\ M=\frac{\Phi_2}{I} \]
+<p class="ex-a">Answer: \(M=\dfrac{2\sqrt2\,\mu_0l^2}{\pi L}\).</p></div></div>
+
+<div class="example"><div class="ex-h">Example 2 · Small loop on the axis of a large circular loop</div>
+<p class="ex-q">A large circular loop of radius \(R\) carries current \(I\). A small loop of radius \(r\) is on its axis at distance \(x\) (\(r\ll R\)). Find \(M\), and its value as \(x\to0\).</p>
+<figure class="fig"><svg viewBox="0 0 280 150" role="img" aria-label="Small loop on the axis of a large loop">
+<ellipse cx="90" cy="105" rx="70" ry="22" class="s-thin"/><path d="M90 105 V30" class="s-dash"/><ellipse cx="90" cy="30" rx="14" ry="5" class="s-thin" style="fill:var(--c-accent-soft)"/><text x="100" y="70" class="s-txt">x</text><text x="168" y="108" class="s-txt">R</text><text x="112" y="24" class="s-txt">r</text></svg>
+<figcaption>The big loop's axial field is nearly uniform over the small loop.</figcaption></figure>
+<div class="ex-s">
+\[ B=\frac{\mu_0IR^2}{2(R^2+x^2)^{3/2}},\qquad \Phi=B\pi r^2\ \Rightarrow\ M=\frac{\pi\mu_0R^2r^2}{2(R^2+x^2)^{3/2}} \]
+<p>As \(x\to0\): \((R^2)^{3/2}=R^3\), so:</p>
+\[ M=\frac{\pi\mu_0R^2r^2}{2R^3}=\frac{\pi\mu_0r^2}{2R} \]
+<p class="ex-a">Answer: \(M=\dfrac{\pi\mu_0R^2r^2}{2(R^2+x^2)^{3/2}}\to\dfrac{\pi\mu_0r^2}{2R}\).</p></div></div>
+
+<div class="example"><div class="ex-h">Example 3 · Rectangular loop near a long straight wire</div>
+<p class="ex-q">A rectangular loop of side \(l\) (parallel to the wire) and width \(d\) has its near side at distance \(r\) from a long wire carrying \(I\). Find \(M\).</p>
+<figure class="fig"><svg viewBox="0 0 280 130" role="img" aria-label="Rectangular loop beside a long wire, strip dx">
+<path d="M40 10 V120" class="s-line ar"/><text x="20" y="20" class="s-txt">I</text><rect x="100" y="30" width="100" height="70" class="s-thin"/><rect x="140" y="30" width="8" height="70" class="s-thin" style="fill:var(--c-accent-soft)"/><text x="138" y="24" class="s-txt">dx</text><text x="62" y="118" class="s-txt">r</text><text x="145" y="118" class="s-txt">d</text></svg>
+<figcaption>Strip of width \(dx\) at distance \(x\) from the wire.</figcaption></figure>
+<div class="ex-s">
+\[ d\Phi=\frac{\mu_0I}{2\pi x}\,l\,dx\ \Rightarrow\ \Phi=\frac{\mu_0Il}{2\pi}\int_r^{r+d}\frac{dx}x=\frac{\mu_0Il}{2\pi}\ln\frac{r+d}{r} \]
+<p class="ex-a">Answer: \(M=\dfrac{\mu_0l}{2\pi}\ln\!\left(1+\dfrac dr\right)\).</p></div></div>
+
+<div class="example"><div class="ex-h">Example 4 · EMF induced in a secondary when the primary decays</div>
+<p class="ex-q">The primary current is \(I=I_0e^{-\alpha t}\). Find the EMF induced in the secondary.</p>
+<div class="ex-s">
+\[ e=-M\frac{dI}{dt}=-M\left(-\alpha I_0e^{-\alpha t}\right)=M\alpha I_0e^{-\alpha t} \]
+<p class="ex-a">Answer: \(e=M\alpha I_0e^{-\alpha t}\).</p></div></div>
+</section>
+
+<!-- ===================== LR CIRCUIT ===================== -->
+<section class="topic">
+<h2 id="lr-circuit">L–R Circuit</h2>
+<h3 id="lr-growth">Growth of current</h3>
+<figure class="fig"><svg viewBox="0 0 440 150" role="img" aria-label="LR circuit and growth curve of current">
+<path d="M30 30 H60 q8 -14 16 0 q8 -14 16 0 q8 -14 16 0 H140 l6 -10 l8 20 l8 -20 l8 20 l6 -10 H210 V110 H30 V30" class="s-line"/><text x="70" y="50" class="s-txt">L</text><text x="170" y="52" class="s-txt">R</text><path d="M110 104 V116 M118 98 V122" class="s-thin" style="display:none"/><text x="100" y="132" class="s-txt">ε, K</text>
+<path d="M270 20 V115 H430" class="s-axis"/><path d="M270 115 C 300 50, 340 34, 420 28" class="s-curve"/><path d="M270 28 H420" class="s-dash"/><text x="276" y="16" class="s-txt">I</text><text x="258" y="32" class="s-txt">I₀</text><text x="420" y="130" class="s-txt">t</text><text x="300" y="104" class="s-txt" style="display:none"></text></svg>
+<figcaption>Switch closed at \(t=0\) (\(I=0\)); \(I\) rises to \(I_0=\varepsilon/R\).</figcaption></figure>
+<p>At \(t=0\), \(I=0\); at time \(t\), \(I\). Use <b>conservation of energy</b>: battery work = energy stored + heat.</p>
+<div class="proof-box"><span class="box-label">Derivation</span>
+\[ \varepsilon I\,dt=d\!\left(\tfrac12LI^2\right)+I^2R\,dt\ \Rightarrow\ \varepsilon=L\frac{dI}{dt}+IR \]
+\[ \frac{dI}{\varepsilon-IR}=\frac{dt}{L}\ \Rightarrow\ -\frac1R\ln\!\left(\frac{\varepsilon-IR}{\varepsilon}\right)=\frac tL\ \Rightarrow\ 1-\frac{IR}{\varepsilon}=e^{-Rt/L} \]</div>
+<div class="formula-box"><span class="box-label">Growth of current</span>
+\[ I=\frac\varepsilon R\left(1-e^{-Rt/L}\right)=I_0\left(1-e^{-t/\tau}\right),\qquad I_{max}=\frac\varepsilon R\ (t\to\infty) \]</div>
+<ul>
+<li>\(\dfrac LR\) has the dimensions of time and is the <b>time constant</b> \(\tau\).</li>
+<li>One time constant is the time in which the current grows to <b>63%</b> of its maximum value.</li>
+<li>Writing \(I=\dfrac\varepsilon{R+R_L}\): at \(t=0\), \(R_L\to\infty\); at \(t\to\infty\), \(R_L=0\). An inductor offers <b>infinite resistance at the start</b> and <b>no resistance at \(t\to\infty\)</b>.</li>
+</ul>
+
+<h3 id="lr-decay">Decay of current</h3>
+<p>After a long time with \(K_1\) closed, \(K_1\) is opened and \(K_2\) is closed at \(t=0\); \(I_0=\varepsilon/R\). The inductor's energy is dissipated in \(R\):</p>
+<figure class="fig"><svg viewBox="0 0 440 150" role="img" aria-label="Decay of current in an LR circuit">
+<path d="M30 30 H60 q8 -14 16 0 q8 -14 16 0 q8 -14 16 0 H140 l6 -10 l8 20 l8 -20 l8 20 l6 -10 H210 V110 H30 V30" class="s-line"/><text x="70" y="50" class="s-txt">L</text><text x="170" y="52" class="s-txt">R</text><text x="60" y="132" class="s-txt">K₁ (open)  ε   K₂ (closed)</text>
+<path d="M270 20 V115 H430" class="s-axis"/><path d="M270 30 C 300 90, 340 108, 420 112" class="s-curve"/><text x="276" y="16" class="s-txt">I</text><text x="256" y="34" class="s-txt">I₀</text><text x="420" y="130" class="s-txt">t</text></svg>
+<figcaption>The current decays exponentially with the same time constant \(L/R\).</figcaption></figure>
+<div class="proof-box"><span class="box-label">Derivation</span>
+\[ -\frac{d}{dt}\!\left(\tfrac12LI^2\right)=I^2R\ \Rightarrow\ L\frac{dI}{dt}=-IR\ \Rightarrow\ \ln\frac I{I_0}=-\frac RL t \]</div>
+<div class="formula-box"><span class="box-label">Decay of current</span>
+\[ I=I_0\,e^{-Rt/L}=I_0\,e^{-t/\tau} \]</div>
+<p>One time constant is the time in which the current drops to <b>37%</b> of its initial value.</p>
+</section>
+
+<!-- ===================== LC OSCILLATIONS ===================== -->
+<section class="topic">
+<h2 id="lc-oscillations">LC Oscillations</h2>
+<p>A charged capacitor discharging through an inductor has no resistance, so no energy is dissipated:</p>
+<figure class="fig"><svg viewBox="0 0 280 120" role="img" aria-label="LC circuit with a charged capacitor and an inductor">
+<path d="M60 20 H100 M108 8 V32 M116 8 V32 M124 20 H200 V100 H60 V20" class="s-line"/><path d="M100 100 q8 -14 16 0 q8 -14 16 0 q8 -14 16 0" class="s-line" style="display:none"/><text x="92" y="46" class="s-txt">C</text><text x="118" y="92" class="s-txt">L</text><text x="26" y="64" class="s-txt">S (t=0)</text></svg>
+<figcaption>Capacitor initially holds charge \(q_0\); switch \(S\) is closed at \(t=0\).</figcaption></figure>
+<div class="proof-box"><span class="box-label">Derivation</span>
+\[ \frac{q^2}{2C}+\frac12LI^2=\text{constant}\ \Rightarrow\ \frac qC\frac{dq}{dt}+LI\frac{dI}{dt}=0 \]
+<p>With \(I=-\dfrac{dq}{dt}\) (or \(\dfrac{dq}{dt}\), sign per direction), this gives:</p>
+\[ \frac{d^2q}{dt^2}=-\frac1{LC}q,\qquad \frac{d^2I}{dt^2}=-\frac1{LC}I \]
+<p>This is SHM: \(q=\alpha\sin(\omega t+\phi_0)\), \(I=\alpha\omega\cos(\omega t+\phi_0)\), \(\omega=\dfrac1{\sqrt{LC}}\). At \(t=0\): \(I=0\Rightarrow\phi_0=\dfrac\pi2\); \(q=q_0\Rightarrow\alpha=q_0\).</p></div>
+<div class="formula-box"><span class="box-label">Charge and current</span>
+\[ q=q_0\cos\omega t,\quad I=-q_0\omega\sin\omega t,\quad \omega=\frac1{\sqrt{LC}} \]</div>
+<p>\(q\) and \(I\) differ in phase by \(\pi/2\): when \(q\) is maximum, \(I=0\) and the energy is all in the capacitor; when \(q=0\), \(I\) is maximum and all the energy is in the inductor.</p>
+<h4>Instantaneous energies</h4>
+\[ U_C=\frac{q^2}{2C}=\frac{q_0^2\cos^2\omega t}{2C}=\frac{q_0^2}{4C}(1+\cos2\omega t) \]
+\[ U_L=\tfrac12LI^2=\tfrac12Lq_0^2\omega^2\sin^2\omega t=\frac{q_0^2}{4C}(1-\cos2\omega t) \]
+<div class="formula-box"><span class="box-label">Total energy</span>
+\[ U_{total}=U_C+U_L=\frac{q_0^2}{2C}\quad(\text{constant}) \]</div>
+<p>\(U_C\) and \(U_L\) oscillate at <b>double the frequency</b> of \(q\) and \(I\), and are in opposite phase, so their sum stays constant.</p>
+</section>
+
+<!-- ===================== ALTERNATING CURRENT ===================== -->
+<section class="topic">
+<h2 id="alternating-current">Alternating Current</h2>
+<ul>
+<li>A current whose magnitude continuously varies with time and whose direction changes periodically.</li>
+<li>The source giving rise to it is an <b>alternating EMF</b>.</li>
+<li><b>Peak current</b> \(i_0\): the maximum value of AC.</li>
+<li><b>Time period</b> \(T\): time to complete one full cycle.</li>
+<li><b>Frequency</b> \(f\): number of cycles completed per unit time.</li>
+</ul>
+<figure class="fig"><svg viewBox="0 0 400 140" role="img" aria-label="Sinusoidal AC with positive and negative half cycles">
+<path d="M20 70 H390" class="s-axis"/><path d="M20 70 C 40 10, 90 10, 110 70 C 130 130, 180 130, 200 70 C 220 10, 270 10, 290 70 C 310 130, 360 130, 380 70" class="s-curve"/><text x="24" y="26" class="s-txt">+ve half cycle</text><text x="120" y="130" class="s-txt">−ve half cycle</text><text x="104" y="86" class="s-txt">T/2</text><text x="196" y="86" class="s-txt">T</text><text x="384" y="86" class="s-txt">t</text><text x="4" y="40" class="s-txt">i₀</text></svg>
+<figcaption>One cycle of a sinusoidal current: positive then negative half cycle.</figcaption></figure>
+
+<h3 id="origin-of-ac">Origin of AC</h3>
+<figure class="fig"><svg viewBox="0 0 300 140" role="img" aria-label="Coil rotating between poles of a magnet">
+<rect x="20" y="40" width="50" height="40" class="s-thin" style="fill:var(--c-accent-soft)"/><text x="40" y="65" class="s-txt">N</text><rect x="230" y="40" width="50" height="40" class="s-thin" style="fill:var(--c-surface)"/><text x="250" y="65" class="s-txt">S</text><rect x="110" y="30" width="80" height="70" class="s-thin"/><path d="M150 14 V120" class="s-dash"/><path d="M130 22 a22 14 0 0 1 40 0" class="s-line arr" style="fill:none"/><text x="176" y="22" class="s-txt">ω</text></svg>
+<figcaption>A coil of \(N\) turns, each of area \(A\), rotates at angular speed \(\omega\) in a uniform field.</figcaption></figure>
+<div class="proof-box"><span class="box-label">Derivation</span>
+\[ \Phi_B(t)=(BA\cos\omega t)N,\qquad e=-\frac{d\Phi_B}{dt}=BNA\omega\sin\omega t \]</div>
+<div class="formula-box"><span class="box-label">AC EMF and current</span>
+\[ e=e_0\sin\omega t,\quad e_0=BNA\omega,\qquad i=\frac{e_0}{R}\sin\omega t=i_0\sin\omega t \]</div>
+<p>\(A\) is the area of each turn and \(N\) the total number of turns.</p>
+
+<h3 id="mean-value">Mean (average) value</h3>
+\[ i_{mean}=\frac{\int i\,dt}{\int dt}=\frac{\text{area under the curve}}{\text{time}} \]
+<p>The mean over a full cycle is zero, so it is usually calculated over a <b>half cycle</b> (positive or negative).</p>
+<div class="proof-box"><span class="box-label">Positive half cycle</span>
+\[ i_{mean}=\frac{\int_0^{T/2}i_0\sin\omega t\,dt}{T/2}=\frac2T\,\frac{i_0}\omega\Big[-\cos\omega t\Big]_0^{T/2}=\frac{2i_0}{T\omega}\cdot2=\frac{2i_0}{\pi} \]
+<p>using \(\omega T=2\pi\).</p></div>
+<div class="formula-box"><span class="box-label">Results</span>
+\[ i_{mean}=\frac{2i_0}\pi\ (+\text{ve half}),\qquad -\frac{2i_0}\pi\ (-\text{ve half}),\qquad 0\ (\text{full cycle}) \]</div>
+<p>For any half cycle the mean value of current or EMF is less than or equal to \(\dfrac{2i_0}{\pi}\) or \(\dfrac{2e_0}{\pi}\) (the maximum is for a half cycle starting at zero).</p>
+<p><b>Physical significance.</b> The mean value of AC is that <b>constant current which makes the same amount of charge flow in a given time</b> as the AC does. So \(q=i_{mean}\,\dfrac T2\) for a half cycle (from \(i=\dfrac{dq}{dt}\), \(\int i\,dt=q\)).</p>
+
+<h3 id="rms-value">Root mean square (RMS) value</h3>
+<p>The square of the current is \(i_0^2\sin^2\omega t\), so:</p>
+<div class="proof-box"><span class="box-label">Derivation</span>
+\[ i_{rms}=\sqrt{\frac{\int_0^Ti^2dt}{\int_0^Tdt}}=\sqrt{\frac{i_0^2}{T}\int_0^T\sin^2\omega t\,dt}=\left[\frac{i_0^2}{2T}\int_0^T(1-\cos2\omega t)dt\right]^{1/2}=\left[\frac{i_0^2}{2T}T\right]^{1/2} \]</div>
+<div class="formula-box"><span class="box-label">Formula</span>
+\[ i_{rms}=\frac{i_0}{\sqrt2}\approx0.707\,i_0 \]</div>
+<p><b>Physical significance.</b> The RMS value is that <b>constant current which generates the same amount of heat in a given resistance in a given time</b> as the AC: \(H=i_{rms}^2RT\) (from \(dH=i^2R\,dt\)).</p>
+</section>
+
+<!-- ===================== AC CIRCUITS ===================== -->
+<section class="topic">
+<h2 id="ac-circuits">AC Circuits (Series)</h2>
+<p>Take the source EMF \(e=e_0\sin\omega t\). A <b>phasor diagram</b> shows the phase relation between EMF and current: arrows of length equal to the amplitudes, rotating with angular speed \(\omega\).</p>
+
+<h3 id="resistive-circuit">Purely resistive circuit</h3>
+<figure class="fig"><svg viewBox="0 0 440 120" role="img" aria-label="Resistive circuit with phasor and waveforms">
+<path d="M30 30 H60 l6 -10 l8 20 l8 -20 l8 20 l6 -10 H120 V100 H30 V30" class="s-line"/><text x="82" y="50" class="s-txt">R</text><circle cx="75" cy="100" r="8" class="s-thin" style="fill:var(--c-bg)"/><text x="40" y="116" class="s-txt">e = e₀ sin ωt</text>
+<path d="M170 100 H230" class="s-line arb"/><text x="236" y="104" class="s-txt">e, i</text><text x="168" y="86" class="s-txt">in phase</text>
+<path d="M280 60 H430" class="s-axis"/><path d="M280 60 C 300 10, 330 10, 345 60 C 360 110, 390 110, 410 60" class="s-curve"/></svg>
+<figcaption>\(e\) and \(i\) act along the same direction in the phasor diagram and cross zero together.</figcaption></figure>
+\[ e=iR\ \Rightarrow\ i=\frac{e_0}R\sin\omega t=i_0\sin\omega t,\qquad i_0=\frac{e_0}R \]
+<p>EMF and current are <b>in phase</b>.</p>
+
+<h3 id="inductive-circuit">Purely inductive circuit</h3>
+<figure class="fig"><svg viewBox="0 0 440 130" role="img" aria-label="Inductive circuit, phasor diagram and waveforms">
+<path d="M30 30 H60 q8 -14 16 0 q8 -14 16 0 q8 -14 16 0 H130 V100 H30 V30" class="s-line"/><text x="70" y="52" class="s-txt">L</text><text x="30" y="118" class="s-txt">e = e₀ sin ωt</text>
+<path d="M190 100 H250" class="s-line arb"/><path d="M190 100 V45" class="s-line arr"/><text x="256" y="104" class="s-txt">i</text><text x="196" y="42" class="s-txt">e (leads)</text>
+<path d="M290 70 H430" class="s-axis"/><path d="M290 50 C 310 12, 335 12, 350 70 C 365 128, 395 128, 420 70" class="s-curve"/><path d="M290 70 C 310 12, 335 12, 360 70 C 375 128, 405 128, 425 70" class="s-thin" style="display:none"/></svg>
+<figcaption>EMF leads the current by \(\pi/2\).</figcaption></figure>
+<div class="proof-box"><span class="box-label">Derivation</span>
+\[ e=L\frac{di}{dt}\ \Rightarrow\ \int di=\frac{e_0}{L}\int\sin\omega t\,dt\ \Rightarrow\ i=-\frac{e_0}{L\omega}\cos\omega t \]</div>
+<div class="formula-box"><span class="box-label">Current and reactance</span>
+\[ i=i_0\sin\!\left(\omega t-\frac\pi2\right),\quad i_0=\frac{e_0}{L\omega},\qquad X_L=L\omega=2\pi fL \]</div>
+<ul>
+<li>EMF <b>leads</b> the current by \(\pi/2\) (current <b>lags</b> the EMF by \(\pi/2\)).</li>
+<li>\(X_L\) is the <b>inductive reactance</b>, the resistance offered by an inductor to AC (\(X_L\propto f\)); dimensionally \(R=L\omega\).</li>
+<li>For DC (\(f=0\)): \(X_L=0\).</li>
+</ul>
+
+<h3 id="capacitive-circuit">Purely capacitive circuit</h3>
+<figure class="fig"><svg viewBox="0 0 440 130" role="img" aria-label="Capacitive circuit, phasor diagram and X_C against f">
+<path d="M30 30 H70 M78 18 V42 M86 18 V42 M94 30 H130 V100 H30 V30" class="s-line"/><text x="72" y="58" class="s-txt">C</text><text x="30" y="118" class="s-txt">e = e₀ sin ωt</text>
+<path d="M190 100 H250" class="s-line arb"/><path d="M190 100 V45" class="s-line arr" style="display:none"/><path d="M190 100 V45" class="s-line arr"/><text x="256" y="104" class="s-txt">e</text><text x="196" y="42" class="s-txt">i (leads)</text>
+<path d="M290 20 V110 H430" class="s-axis"/><path d="M294 26 C 305 80, 340 100, 425 106" class="s-curve"/><text x="296" y="16" class="s-txt">X_C</text><text x="420" y="126" class="s-txt">f</text></svg>
+<figcaption>Current leads EMF by \(\pi/2\); \(X_C\propto1/f\).</figcaption></figure>
+<div class="proof-box"><span class="box-label">Derivation</span>
+\[ q=Ce=Ce_0\sin\omega t\ \Rightarrow\ i=\frac{dq}{dt}=\omega Ce_0\cos\omega t \]</div>
+<div class="formula-box"><span class="box-label">Current and reactance</span>
+\[ i=\frac{e_0}{1/\omega C}\sin\!\left(\omega t+\frac\pi2\right),\quad i_0=\frac{e_0}{X_C},\qquad X_C=\frac1{\omega C}=\frac1{2\pi fC} \]</div>
+<ul>
+<li>The current <b>leads</b> the EMF by \(\pi/2\) (EMF lags by \(\pi/2\)).</li>
+<li>\(X_C\) is the <b>capacitive reactance</b>; \(X_C\propto1/f\).</li>
+<li>For DC (\(f=0\)): \(X_C\to\infty\), so a capacitor blocks DC.</li>
+</ul>
+
+<h3 id="lr-ac-circuit">LR circuit</h3>
+<figure class="fig"><svg viewBox="0 0 380 150" role="img" aria-label="LR series circuit and phasor diagram">
+<path d="M20 30 H50 l6 -10 l8 20 l8 -20 l8 20 l6 -10 H100 q8 -14 16 0 q8 -14 16 0 q8 -14 16 0 H170 V110 H20 V30" class="s-line"/><text x="56" y="52" class="s-txt">R</text><text x="116" y="52" class="s-txt">L</text><text x="30" y="126" class="s-txt">e = e₀ sin ωt</text>
+<path d="M230 110 H340" class="s-line arb"/><path d="M230 110 L335 40" class="s-line arr"/><path d="M335 110 V45" class="s-dash"/><text x="346" y="114" class="s-txt">i, e_R</text><text x="340" y="36" class="s-txt">e</text><text x="296" y="78" class="s-txt">e_L</text><text x="262" y="100" class="s-txt">φ</text></svg>
+<figcaption>\(e_L\) leads \(e_R\) (and \(i\)) by \(\pi/2\). The phasor sum gives \(e\).</figcaption></figure>
+<p>\(e_R\) is in phase with \(i\), while \(e_L\) leads \(i\) by \(\pi/2\); they must be added as <b>vectors</b>: \(e\ne e_L+e_R\).</p>
+\[ e=\sqrt{e_R^2+e_L^2}=i\sqrt{R^2+X_L^2},\qquad Z=\frac ei=\sqrt{R^2+X_L^2} \]
+<div class="formula-box"><span class="box-label">LR circuit</span>
+\[ \tan\phi=\frac{e_L}{e_R}=\frac{X_L}R,\qquad i=i_0\sin(\omega t-\phi),\quad i_0=\frac{e_0}Z \]</div>
+<p>\(Z\) is the <b>impedance</b> (effective resistance). EMF leads the current by \(\phi\). The reciprocal of impedance is called <b>admittance</b>.</p>
+
+<h3 id="rc-ac-circuit">RC circuit</h3>
+<figure class="fig"><svg viewBox="0 0 380 150" role="img" aria-label="RC series circuit and phasor diagram">
+<path d="M20 30 H50 M58 18 V42 M66 18 V42 M74 30 H100 l6 -10 l8 20 l8 -20 l8 20 l6 -10 H170 V110 H20 V30" class="s-line"/><text x="56" y="56" class="s-txt">C</text><text x="116" y="56" class="s-txt">R</text><text x="30" y="126" class="s-txt">e = e₀ sin ωt</text>
+<path d="M230 50 H340" class="s-line arb"/><path d="M230 50 L335 118" class="s-line arr"/><path d="M230 50 V118" class="s-dash"/><text x="346" y="54" class="s-txt">i, e_R</text><text x="340" y="122" class="s-txt">e</text><text x="236" y="100" class="s-txt">e_C</text><text x="262" y="72" class="s-txt">φ</text></svg>
+<figcaption>\(e_C\) lags \(i\) by \(\pi/2\); the current leads the EMF by \(\phi\).</figcaption></figure>
+\[ e=\sqrt{e_R^2+e_C^2}=i\sqrt{R^2+X_C^2},\qquad Z=\sqrt{R^2+X_C^2} \]
+<div class="formula-box"><span class="box-label">RC circuit</span>
+\[ \tan\phi=\frac{e_C}{e_R}=\frac{X_C}R,\qquad i=i_0\sin(\omega t+\phi),\quad i_0=\frac{e_0}Z \]</div>
+
+<h3 id="lcr-ac-circuit">LCR circuit</h3>
+<figure class="fig"><svg viewBox="0 0 400 160" role="img" aria-label="LCR series circuit and phasor diagram">
+<path d="M20 30 H50 q8 -14 16 0 q8 -14 16 0 q8 -14 16 0 H110 M118 18 V42 M126 18 V42 M134 30 H150 l6 -10 l8 20 l8 -20 l8 20 l6 -10 H210 V120 H20 V30" class="s-line"/><text x="56" y="52" class="s-txt">L</text><text x="112" y="56" class="s-txt">C</text><text x="168" y="52" class="s-txt">R</text><text x="30" y="136" class="s-txt">e = e₀ sin ωt</text>
+<path d="M250 90 H340" class="s-line arb"/><path d="M250 90 V35" class="s-line arr"/><path d="M250 90 V145" class="s-line arr"/><path d="M250 90 L336 50" class="s-line arr" style="stroke:var(--c-text);marker-end:url(#arw)"/><text x="346" y="94" class="s-txt">i, e_R</text><text x="226" y="34" class="s-txt">e_L</text><text x="226" y="148" class="s-txt">e_C</text><text x="340" y="48" class="s-txt">e</text><text x="288" y="82" class="s-txt">φ</text></svg>
+<figcaption>\(e_L\) up, \(e_C\) down, \(e_R\) along \(i\); the resultant has magnitude \(\sqrt{(e_L-e_C)^2+e_R^2}\).</figcaption></figure>
+\[ e=\sqrt{(e_L-e_C)^2+e_R^2},\qquad Z=\sqrt{(X_L-X_C)^2+R^2} \]
+<div class="formula-box"><span class="box-label">LCR circuit</span>
+\[ \tan\phi=\frac{e_L-e_C}{e_R}=\frac{X_L-X_C}R,\qquad i=i_0\sin(\omega t-\phi),\quad i_0=\frac{e_0}Z \]</div>
+<p>If \(X_L>X_C\), \(\phi>0\) (EMF leads); if \(X_C>X_L\), \(\phi<0\) (current leads).</p>
+</section>
+
+<!-- ===================== RESONANCE ===================== -->
+<section class="topic">
+<h2 id="resonance-series">Resonance and Quality Factor</h2>
+<div class="def-box"><span class="box-label">Resonance in series LCR</span>
+<p>Resonance occurs when \(\phi=0\), i.e. \(e\) and \(i\) are in the same phase. This needs \(e_L=e_C\), so \(X_L=X_C\).</p></div>
+\[ \omega L=\frac1{\omega C}\ \Rightarrow\ \omega_0^2=\frac1{LC} \]
+<div class="formula-box"><span class="box-label">Resonant frequency</span>
+\[ \omega_0=\frac1{\sqrt{LC}},\qquad f_0=\frac1{2\pi\sqrt{LC}} \]</div>
+<p>At resonance:</p>
+<ul>
+<li>\(Z_{min}=\sqrt{(X_L-X_C)^2+R^2}=R\);</li>
+<li>\(e=e_R\);</li>
+<li>\(i=\dfrac eZ=\dfrac eR\), the <b>maximum</b> current, with \(i_0=\dfrac{e_0}{R}\).</li>
+</ul>
+<figure class="fig"><svg viewBox="0 0 460 170" role="img" aria-label="Current amplitude and impedance against omega for different R">
+<path d="M30 15 V135 H210" class="s-axis"/><path d="M45 130 C 85 120, 105 60, 120 25 C 135 60, 160 120, 200 130" class="s-curve"/><path d="M45 132 C 85 128, 105 90, 120 70 C 135 90, 160 128, 200 132" class="s-thin"/><path d="M120 15 V135" class="s-dash"/><text x="36" y="12" class="s-txt">i₀</text><text x="196" y="150" class="s-txt">ω</text><text x="86" y="150" class="s-txt">ω₀=1/√LC</text><text x="128" y="30" class="s-txt">smaller R</text><text x="140" y="78" class="s-txt">larger R</text>
+<path d="M260 15 V135 H440" class="s-axis"/><path d="M270 25 C 310 110, 330 125, 350 125 C 380 124, 410 90, 436 40" class="s-curve"/><path d="M270 20 C 310 90, 330 105, 350 106 C 380 104, 410 70, 436 30" class="s-thin"/><path d="M350 15 V135" class="s-dash"/><text x="266" y="12" class="s-txt">Z</text><text x="426" y="150" class="s-txt">ω</text><text x="316" y="150" class="s-txt">ω₀, Z = R</text></svg>
+<figcaption>\(i_0\) peaks and \(Z\) is minimum at \(\omega_0\); a larger \(R\) flattens the peak. For \(R=0\) the peak is infinitely sharp.</figcaption></figure>
+
+<h3 id="quality-factor">Bandwidth and quality factor</h3>
+<p>The quality factor shows the <b>sharpness</b> of the resonance curve. An LCR circuit "catches" all frequencies for which</p>
+\[ i_0\ge\frac{(i_0)_{max}}{\sqrt2} \]
+<figure class="fig"><svg viewBox="0 0 440 150" role="img" aria-label="Wide and narrow resonance curves with bandwidth">
+<path d="M20 15 V120 H200" class="s-axis"/><path d="M30 118 C 70 110, 90 40, 110 40 C 130 40, 150 110, 190 118" class="s-curve"/><path d="M20 62 H200" class="s-dash"/><path d="M70 62 V120 M150 62 V120" class="s-dash"/><text x="30" y="58" class="s-txt">(i₀)max/√2</text><text x="62" y="134" class="s-txt">ω₁</text><text x="104" y="134" class="s-txt">ω₀</text><text x="146" y="134" class="s-txt">ω₂</text><text x="40" y="12" class="s-txt">low sharpness: catches many frequencies</text>
+<path d="M250 15 V120 H430" class="s-axis"/><path d="M260 118 C 310 118, 320 30, 340 30 C 360 30, 370 118, 420 118" class="s-curve"/><path d="M250 62 H430" class="s-dash"/><text x="262" y="12" class="s-txt">high sharpness: only one</text></svg>
+<figcaption>Narrow bandwidth means a sharper (higher-Q) circuit.</figcaption></figure>
+<div class="proof-box"><span class="box-label">Half-power frequencies</span>
+\[ \frac{e_0}{\sqrt{(\omega L-\frac1{\omega C})^2+R^2}}=\frac{e_0}{\sqrt2R}\ \Rightarrow\ \left(\omega L-\frac1{\omega C}\right)^2=R^2 \]
+\[ \omega^2LC\mp\omega RC-1=0\ \Rightarrow\ \omega=\frac{\pm RC\pm\sqrt{R^2C^2+4LC}}{2LC} \]
+<p>Only two positive values are possible:</p>
+\[ \omega_2=\frac{RC+\sqrt{R^2C^2+4LC}}{2LC},\qquad \omega_1=\frac{-RC+\sqrt{R^2C^2+4LC}}{2LC} \]</div>
+<div class="formula-box"><span class="box-label">Bandwidth and Q</span>
+\[ \Delta\omega=\omega_2-\omega_1=\frac RL,\qquad Q=\frac{\omega_0}{\Delta\omega}=\frac1{\sqrt{LC}}\cdot\frac LR=\frac1R\sqrt{\frac LC} \]</div>
+</section>
+
+<!-- ===================== PARALLEL AC ===================== -->
+<section class="topic">
+<h2 id="parallel-ac-circuits">Parallel AC Circuits</h2>
+<p>In a parallel circuit the <b>same EMF</b> \(e=e_0\sin\omega t\) acts across each branch; branch currents are added as phasors (vectors).</p>
+
+<h3 id="parallel-lr">Parallel LR circuit</h3>
+<figure class="fig"><svg viewBox="0 0 380 150" role="img" aria-label="Parallel LR circuit and phasor diagram">
+<path d="M20 30 H60 q8 -14 16 0 q8 -14 16 0 q8 -14 16 0 H140 M20 30 V110 H140 M20 70 H60 l6 -10 l8 20 l8 -20 l8 20 l6 -10 H140 M140 30 V110" class="s-line"/><text x="82" y="22" class="s-txt">L, i_L</text><text x="82" y="94" class="s-txt">R, i_R</text><text x="24" y="130" class="s-txt">e = e₀ sin ωt</text>
+<path d="M220 60 H330" class="s-line arb"/><path d="M220 60 V115" class="s-line arr"/><path d="M220 60 L330 115" class="s-line arr" style="stroke:var(--c-text);marker-end:url(#arw)"/><text x="336" y="64" class="s-txt">e, i_R</text><text x="196" y="118" class="s-txt">i_L</text><text x="336" y="120" class="s-txt">i</text><text x="260" y="82" class="s-txt">φ</text></svg>
+<figcaption>\(i_R\) is in phase with \(e\); \(i_L\) lags \(e\) by \(\pi/2\).</figcaption></figure>
+\[ i_L=\frac e{X_L},\quad i_R=\frac eR,\qquad i=\sqrt{i_L^2+i_R^2}=e\sqrt{\frac1{X_L^2}+\frac1{R^2}} \]
+<div class="formula-box"><span class="box-label">Parallel LR</span>
+\[ \tan\phi=\frac{i_L}{i_R}=\frac R{X_L},\qquad \frac1Z=\sqrt{\frac1{X_L^2}+\frac1{R^2}}\ (\text{admittance }A),\qquad i=i_0\sin(\omega t-\phi),\ i_0=\frac{e_0}Z \]</div>
+
+<h3 id="parallel-rc">Parallel RC circuit</h3>
+<figure class="fig"><svg viewBox="0 0 380 150" role="img" aria-label="Parallel RC circuit and phasor diagram">
+<path d="M20 30 H60 M68 18 V42 M76 18 V42 M84 30 H140 M20 30 V110 H140 M20 70 H60 l6 -10 l8 20 l8 -20 l8 20 l6 -10 H140 M140 30 V110" class="s-line"/><text x="62" y="22" class="s-txt">C, i_C</text><text x="82" y="94" class="s-txt">R, i_R</text><text x="24" y="130" class="s-txt">e = e₀ sin ωt</text>
+<path d="M220 110 H330" class="s-line arb"/><path d="M220 110 V45" class="s-line arr"/><path d="M220 110 L330 45" class="s-line arr" style="stroke:var(--c-text);marker-end:url(#arw)"/><text x="336" y="114" class="s-txt">e, i_R</text><text x="196" y="44" class="s-txt">i_C</text><text x="336" y="48" class="s-txt">i</text><text x="262" y="98" class="s-txt">φ</text></svg>
+<figcaption>\(i_C\) leads \(e\) by \(\pi/2\).</figcaption></figure>
+\[ i=\sqrt{i_R^2+i_C^2},\qquad \frac1Z=\sqrt{\frac1{R^2}+\frac1{X_C^2}} \]
+<div class="formula-box"><span class="box-label">Parallel RC</span>
+\[ \tan\phi=\frac{i_C}{i_R}=\frac R{X_C},\qquad i=i_0\sin(\omega t+\phi),\quad i_0=e_0\sqrt{\frac1{R^2}+\frac1{X_C^2}} \]</div>
+
+<h3 id="parallel-lcr">Parallel LCR and resonance</h3>
+<figure class="fig"><svg viewBox="0 0 400 160" role="img" aria-label="Parallel LCR circuit and phasor diagram">
+<path d="M20 25 H60 q8 -14 16 0 q8 -14 16 0 q8 -14 16 0 H160 M20 25 V135 H160 M20 70 H60 M68 58 V82 M76 58 V82 M84 70 H160 M20 105 H60 l6 -10 l8 20 l8 -20 l8 20 l6 -10 H160 M160 25 V135" class="s-line"/><text x="170" y="30" class="s-txt">L, i_L</text><text x="170" y="74" class="s-txt">C, i_C</text><text x="170" y="110" class="s-txt">R, i_R</text><text x="24" y="152" class="s-txt">e = e₀ sin ωt</text>
+<path d="M270 100 H370" class="s-line arb"/><path d="M270 100 V45" class="s-line arr"/><path d="M270 100 V150" class="s-line arr"/><path d="M270 100 L368 62" class="s-line arr" style="stroke:var(--c-text);marker-end:url(#arw)"/><text x="374" y="104" class="s-txt">e, i_R</text><text x="244" y="44" class="s-txt">i_C</text><text x="244" y="152" class="s-txt">i_L</text><text x="372" y="62" class="s-txt">i</text></svg>
+<figcaption>\(i_C\) leads \(e\), \(i_L\) lags \(e\); they oppose each other.</figcaption></figure>
+\[ i=\sqrt{i_R^2+(i_C-i_L)^2},\qquad \frac1Z=\sqrt{\frac1{R^2}+\left(\frac1{X_C}-\frac1{X_L}\right)^2} \]
+<div class="formula-box"><span class="box-label">Parallel LCR</span>
+\[ \tan\phi=\frac{i_C-i_L}{i_R}=R\left(\frac1{X_C}-\frac1{X_L}\right),\qquad i=i_0\sin(\omega t+\phi),\quad i_0=e_0\sqrt{\frac1{R^2}+\left(\frac1{X_C}-\frac1{X_L}\right)^2} \]</div>
+<div class="def-box"><span class="box-label">Resonance in parallel LCR</span>
+<p>Condition: \(\phi=0\), so \(X_L=X_C\) and \(\omega=\dfrac1{\sqrt{LC}}\).</p></div>
+<ul>
+<li>With no resistance (and at resonance), \(\dfrac1Z=0\), so \(Z\to\infty\) (<b>maximum</b>) and \(i_0=0\) (<b>minimum</b>). In the series circuit the opposite holds: \(Z=R\) is minimum and \(i_0=e_0/R\) is maximum.</li>
+<li>If the inductor branch has its own resistance \(R\) (coil \(L\)–\(R\) in series, in parallel with \(C\)), the condition \(\phi=0\) gives \(\omega=\sqrt{\dfrac1{LC}-\left(\dfrac RL\right)^2}\).</li>
+</ul>
+</section>
+
+<!-- ===================== POWER ===================== -->
+<section class="topic">
+<h2 id="ac-power">Power in AC Circuits</h2>
+<p>Take a series LCR circuit with \(e=e_0\sin\omega t\), \(i=i_0\sin(\omega t-\phi)\), \(\phi=\tan^{-1}\dfrac{X_L-X_C}R\).</p>
+<div class="proof-box"><span class="box-label">Average power</span>
+\[ P_{inst}=ei=e_0i_0\sin\omega t\sin(\omega t-\phi)=\frac{e_0i_0}{2}\Big[\cos\phi-\cos(2\omega t-\phi)\Big] \]
+\[ P_{av}=\frac1T\int_0^TP_{inst}\,dt=\frac{e_0i_0}{2}\cos\phi\quad(\text{the }\cos(2\omega t-\phi)\text{ term averages to zero}) \]</div>
+<div class="formula-box"><span class="box-label">Formula</span>
+\[ P_{av}=\frac{e_0}{\sqrt2}\frac{i_0}{\sqrt2}\cos\phi=e_{rms}\,i_{rms}\cos\phi \]</div>
+<ul>
+<li>\(\cos\phi=\dfrac RZ\) is the <b>power factor</b> (from the impedance triangle with sides \(R\), \(|X_L-X_C|\), \(Z\)).</li>
+<li>For a purely capacitive or purely inductive circuit \(\phi=\dfrac\pi2\), so \(P_{av}=0\). The current in such a circuit is called <b>wattless current</b>.</li>
+</ul>
+<figure class="fig"><svg viewBox="0 0 220 120" role="img" aria-label="Impedance triangle">
+<path d="M30 100 H180 L180 30 z" class="s-line"/><text x="100" y="114" class="s-txt">R</text><text x="186" y="70" class="s-txt">X_L − X_C</text><text x="84" y="56" class="s-txt">Z</text><text x="56" y="96" class="s-txt">φ</text></svg>
+<figcaption>Impedance triangle: \(\cos\phi=R/Z\).</figcaption></figure>
+</section>
+
+<!-- ===================== TRANSFORMER ===================== -->
+<section class="topic">
+<h2 id="transformer">Transformer</h2>
+<p>A transformer changes an alternating voltage, and works on the principle of <b>mutual induction</b>.</p>
+<ul>
+<li>Low voltage \(\to\) high voltage: <b>step-up</b> transformer.</li>
+<li>High voltage \(\to\) low voltage: <b>step-down</b> transformer.</li>
+</ul>
+<figure class="fig"><svg viewBox="0 0 360 160" role="img" aria-label="Transformer with primary and secondary windings on an iron core">
+<rect x="130" y="25" width="130" height="110" class="s-thin" style="fill:var(--c-accent-soft)"/><rect x="160" y="55" width="70" height="50" class="s-thin" style="fill:var(--c-bg)"/><path d="M130 50 H110 M130 60 H110 M130 70 H110 M130 80 H110 M130 90 H110 M130 100 H110" class="s-thin"/><path d="M260 50 H280 M260 60 H280 M260 70 H280 M260 80 H280 M260 90 H280 M260 100 H280" class="s-thin"/><circle cx="50" cy="80" r="16" class="s-thin"/><text x="40" y="84" class="s-txt">e_p</text><path d="M66 80 H110" class="s-thin"/><text x="86" y="36" class="s-txt">N_p</text><text x="276" y="40" class="s-txt">N_s</text><text x="20" y="130" class="s-txt">primary</text><text x="276" y="130" class="s-txt">secondary</text><text x="172" y="84" class="s-txt">iron core</text></svg>
+<figcaption>The core links the flux of the primary with the secondary (no leakage of flux assumed).</figcaption></figure>
+<div class="proof-box"><span class="box-label">Voltage ratio (no flux leakage)</span>
+\[ e_p=-N_p\frac{d\Phi_B}{dt},\quad e_s=-N_s\frac{d\Phi_B}{dt}\ \Rightarrow\ \frac{e_p}{e_s}=\frac{N_p}{N_s} \]</div>
+<ul>
+<li>If \(N_p>N_s\): \(e_p>e_s\) (<b>step-down</b>).</li>
+<li>If \(N_s>N_p\): \(e_s>e_p\) (<b>step-up</b>).</li>
+<li>The phase difference between \(e_s\) and \(e_p\) is \(\pi\).</li>
+</ul>
+<div class="formula-box"><span class="box-label">With no power loss</span>
+\[ e_pi_p=e_si_s\ \Rightarrow\ \frac{i_s}{i_p}=\frac{e_p}{e_s}=\frac{N_p}{N_s} \]</div>
+</section>
+
+<!-- ===================== EDDY CURRENTS ===================== -->
+<section class="topic">
+<h2 id="eddy-currents">Eddy Currents</h2>
+<p>Plates swinging between the poles of a magnet have induced <b>eddy currents</b> set up in them by the changing flux. The plates are compared as (a) a solid plate, (b) a plate with holes, (c) a plate with slots (laminated/comb type).</p>
+<figure class="fig"><svg viewBox="0 0 440 130" role="img" aria-label="Three plates swinging between magnet poles">
+<rect x="20" y="40" width="26" height="40" class="s-thin" style="fill:var(--c-accent-soft)"/><text x="28" y="64" class="s-txt">N</text><rect x="110" y="40" width="26" height="40" class="s-thin" style="fill:var(--c-surface)"/><text x="118" y="64" class="s-txt">S</text><rect x="58" y="36" width="40" height="60" class="s-thin"/><text x="68" y="112" class="s-txt">(a)</text>
+<rect x="168" y="40" width="26" height="40" class="s-thin" style="fill:var(--c-accent-soft)"/><text x="176" y="64" class="s-txt">N</text><rect x="258" y="40" width="26" height="40" class="s-thin" style="fill:var(--c-surface)"/><text x="266" y="64" class="s-txt">S</text><rect x="206" y="36" width="40" height="60" class="s-thin"/><circle cx="220" cy="55" r="5" class="s-thin"/><circle cx="234" cy="75" r="5" class="s-thin"/><text x="216" y="112" class="s-txt">(b)</text>
+<rect x="316" y="40" width="26" height="40" class="s-thin" style="fill:var(--c-accent-soft)"/><text x="324" y="64" class="s-txt">N</text><rect x="406" y="40" width="26" height="40" class="s-thin" style="fill:var(--c-surface)"/><text x="414" y="64" class="s-txt">S</text><rect x="354" y="36" width="40" height="60" class="s-thin"/><path d="M362 36 V80 M370 52 V96 M378 36 V80 M386 52 V96" class="s-thin"/><text x="364" y="112" class="s-txt">(c)</text></svg>
+<figcaption>Plates (a) solid, (b) with holes, (c) with slots.</figcaption></figure>
+<p>The eddy currents oppose the motion (Lenz's law), so they damp the swing. They are strongest in the solid plate (a), weaker in the plate with holes (b), and weakest in the slotted plate (c), because holes and slots break up the paths of the currents. The notes record the order of the oscillation times for a given displacement as (a) &gt; (b) &gt; (c).</p>
+</section>
+
+</main>
+</div>
+
+<script>
+(function () {
+  var toc = document.getElementById('toc');
+  var toggle = document.querySelector('.toc-toggle');
+  var links = [].slice.call(toc.querySelectorAll('a[href^="#"]'));
+  var byId = {};
+  links.forEach(function (a) { byId[a.getAttribute('href').slice(1)] = a; });
+  var heads = [].slice.call(document.querySelectorAll('main [id]')).filter(function (el) { return byId[el.id]; });
+  var current = null;
+
+  function setActive(id) {
+    if (current === id) return;
+    current = id;
+    links.forEach(function (a) { a.classList.remove('active'); });
+    var a = byId[id];
+    if (!a) return;
+    a.classList.add('active');
+    var box = toc.getBoundingClientRect(), r = a.getBoundingClientRect();
+    if (r.top < box.top + 60 || r.bottom > box.bottom - 20) {
+      toc.scrollTop += r.top - box.top - box.height / 2;
+    }
+  }
+
+  function onScroll() {
+    var y = 120, best = heads[0];
+    for (var i = 0; i < heads.length; i++) {
+      if (heads[i].getBoundingClientRect().top - y <= 0) best = heads[i]; else break;
+    }
+    if (best) setActive(best.id);
+  }
+
+  var ticking = false;
+  window.addEventListener('scroll', function () {
+    if (!ticking) {
+      ticking = true;
+      window.requestAnimationFrame(function () { onScroll(); ticking = false; });
+    }
+  }, { passive: true });
+  window.addEventListener('resize', onScroll);
+  window.addEventListener('load', onScroll);
+
+  toggle.addEventListener('click', function () {
+    var open = toc.classList.toggle('is-open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  links.forEach(function (a) {
+    a.addEventListener('click', function () {
+      toc.classList.remove('is-open');
+      toggle.setAttribute('aria-expanded', 'false');
+    });
+  });
+  onScroll();
+})();
+</script>
+</body>
+</html>

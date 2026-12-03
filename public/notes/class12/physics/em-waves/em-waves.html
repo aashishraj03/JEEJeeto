@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Electromagnetic Waves – JEE Physics Notes</title>
+<link rel="stylesheet" href="/css/notes-content.css">
+<link rel="stylesheet" href="em-waves.css">
+<script>
+window.MathJax = { tex: { inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']] }, svg: { fontCache: 'global' } };
+</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<marker id="arw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" style="fill:var(--c-text)"/></marker>
+<marker id="arwr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" style="fill:var(--c-pos)"/></marker>
+<marker id="arwb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" style="fill:var(--c-accent)"/></marker>
+<symbol id="qp" viewBox="-10 -10 20 20"><circle r="9" class="s-pos"/><text y="4.5" class="s-mid">+</text></symbol>
+<symbol id="qn" viewBox="-10 -10 20 20"><circle r="9" class="s-neg"/><text y="4.5" class="s-mid">−</text></symbol>
+</defs>
+</svg>
+
+<header class="notes-header">
+  <button class="toc-toggle" type="button" aria-controls="toc" aria-expanded="false">☰ Contents</button>
+  <div>
+    <h1 class="notes-title">Electromagnetic Waves</h1>
+    <p class="notes-sub">JEE Physics · Class 12 · Chapter Notes</p>
+  </div>
+</header>
+
+<div class="notes-layout">
+
+<nav class="toc" id="toc" aria-label="Table of contents">
+  <p class="toc-title">Contents</p>
+  <ul>
+    <li><a href="#displacement-current">Displacement Current</a>
+      <ul>
+        <li><a href="#ampere-law-problem">The problem with Ampere's law</a></li>
+        <li><a href="#displacement-current-expression">Expression for displacement current</a></li>
+        <li><a href="#maxwell-ampere-law">Maxwell–Ampere law</a></li>
+      </ul>
+    </li>
+    <li><a href="#maxwell-laws">Maxwell's Laws of Electrodynamics</a></li>
+    <li><a href="#equation-of-a-wave">Equation of a Wave</a></li>
+    <li><a href="#em-wave-equation">Equation of an Electromagnetic Wave</a>
+      <ul>
+        <li><a href="#em-wave-faraday">Using Faraday's law</a></li>
+        <li><a href="#em-wave-ampere">Using the Maxwell–Ampere law</a></li>
+        <li><a href="#em-wave-differential">Wave equations for E and B</a></li>
+        <li><a href="#em-wave-speed">Speed of the wave</a></li>
+        <li><a href="#em-wave-solution">Solution and direction of propagation</a></li>
+      </ul>
+    </li>
+    <li><a href="#velocity-of-em-waves">Velocity of EM Waves</a>
+      <ul>
+        <li><a href="#velocity-vacuum-medium">In vacuum and in a medium</a></li>
+        <li><a href="#e-b-ratio">Ratio of E₀ to B₀</a></li>
+      </ul>
+    </li>
+    <li><a href="#energy-of-em-waves">Energy Associated with EM Waves</a>
+      <ul>
+        <li><a href="#energy-density-electric">Electric field energy density</a></li>
+        <li><a href="#energy-density-magnetic">Magnetic field energy density</a></li>
+        <li><a href="#energy-density-total">Total and average energy density</a></li>
+      </ul>
+    </li>
+    <li><a href="#poynting-vector">Poynting Vector</a></li>
+    <li><a href="#momentum-of-em-waves">Momentum Carried by EM Waves</a></li>
+    <li><a href="#em-wave-properties">Important Points about EM Waves</a></li>
+  </ul>
+</nav>
+
+<main class="notes-main">
+
+<!-- ===================== DISPLACEMENT CURRENT ===================== -->
+<section class="topic">
+<h2 id="displacement-current">Displacement Current</h2>
+<p>Maxwell noticed that Ampere's law fails for a capacitor that is being charged. The missing piece is a current that exists only <i>between</i> the plates, where no charge actually flows. This is the displacement current.</p>
+
+<h3 id="ampere-law-problem">The problem with Ampere's law</h3>
+<figure class="fig"><svg viewBox="0 0 420 200" role="img" aria-label="Capacitor being charged by a battery with loop C1 around the wire and loop C2 between the plates">
+<path d="M60 60 H170" class="s-line"/><path d="M250 60 H360 V150 H235" class="s-line"/><path d="M60 60 V150 H185" class="s-line"/>
+<path d="M170 30 V90" class="s-line" style="stroke-width:4"/><path d="M250 30 V90" class="s-line" style="stroke-width:4"/>
+<text x="150" y="26" class="s-txt">+</text><text x="256" y="26" class="s-txt">−</text><text x="186" y="64" class="s-txt" style="font-size:11px">E</text><path d="M180 75 H240" class="s-thin arr" style="display:none"/>
+<path d="M185 142 V158" class="s-line"/><path d="M197 148 V152" class="s-line" style="stroke-width:4"/><path d="M197 150 H235" class="s-line"/><text x="170" y="180" class="s-txt">battery ε</text>
+<ellipse cx="110" cy="60" rx="14" ry="22" class="s-thin" style="fill:none;stroke:var(--c-accent);stroke-width:2"/><text x="84" y="40" class="s-txt">C₁</text>
+<ellipse cx="210" cy="60" rx="30" ry="32" class="s-dash" style="stroke:var(--c-pos)"/><text x="196" y="108" class="s-txt" style="fill:var(--c-pos)">C₂</text>
+<path d="M66 110 V92" class="s-line arr" style="display:none"/><path d="M340 90 V120" class="s-line ar"/><text x="346" y="108" class="s-txt">I</text></svg>
+<figcaption>A battery charges a capacitor. C₁ is a loop around the connecting wire; C₂ is a loop in the gap between the plates.</figcaption></figure>
+<p>Apply Ampere's law to the two loops, both bounding surfaces that look equally good:</p>
+<ul>
+<li>Loop \(C_1\) (around the wire, surface cut by the wire): \(\displaystyle\oint_{C_1}\vec B\cdot d\vec l=\mu_0I\).</li>
+<li>Loop \(C_2\) (between the plates, surface cut by <b>no</b> wire, so \(I=0\)): \(\displaystyle\oint_{C_2}\vec B\cdot d\vec l=\mu_0(0)=0\).</li>
+</ul>
+<p>But experiments show a magnetic field also exists between the plates:</p>
+\[ \oint_{C_2}\vec B\cdot d\vec l\neq0 \]
+<p>So Ampere's law as it stands is incomplete.</p>
+
+<h3 id="displacement-current-expression">Expression for displacement current</h3>
+<div class="def-box"><span class="box-label">Definition</span>
+<p>The hidden current in the region between the plates of a capacitor, arising from the <b>change of electric flux with time</b>, is called the <b>displacement current</b>.</p>
+\[ I_D=\varepsilon_0\frac{d\Phi_E}{dt} \]</div>
+<p>To see how this relates to the ordinary (conduction) current \(I_C\), let the plates have area \(A\) and charge \(q\), and consider a surface of area \(A'\) between the plates.</p>
+<div class="proof-box"><span class="box-label">Derivation</span>
+<p>The field between the plates is \(E=\dfrac{q}{A\varepsilon_0}\), so the flux through area \(A'\) is \(\Phi_E=\dfrac{q}{A\varepsilon_0}A'\). Then:</p>
+\[ I_D=\varepsilon_0\frac{d}{dt}\!\left(\frac{q}{A\varepsilon_0}A'\right)=\frac{A'}{A}\frac{dq}{dt}=\frac{A'}{A}I_C \]</div>
+<div class="formula-box"><span class="box-label">Formula</span>
+\[ I_D=\frac{A'}{A}\,I_C\qquad\text{and, when }A'=A:\quad I_D=I_C \]</div>
+<p>In words: the displacement current across the full plate area equals the conduction current in the wire. The current is "continuous" through the capacitor, even though charge does not cross the gap.</p>
+
+<h3 id="maxwell-ampere-law">Maxwell–Ampere law</h3>
+<p>Maxwell modified Ampere's law by adding the displacement current:</p>
+<div class="formula-box"><span class="box-label">Maxwell–Ampere law</span>
+\[ \oint\vec B\cdot d\vec l=\mu_0\,(I_C+I_D) \]</div>
+<p>Now both loops are consistent:</p>
+<ul>
+<li>Loop \(C_1\): \(I_D=0\) (no electric flux change through the wire), so \(\displaystyle\oint_{C_1}\vec B\cdot d\vec l=\mu_0I_C\).</li>
+<li>Loop \(C_2\): \(I_C=0\) (no wire crosses it), so \(\displaystyle\oint_{C_2}\vec B\cdot d\vec l=\mu_0I_D\), which is non-zero. This matches the experiment.</li>
+</ul>
+</section>
+
+<!-- ===================== MAXWELL'S LAWS ===================== -->
+<section class="topic">
+<h2 id="maxwell-laws">Maxwell's Laws of Electrodynamics</h2>
+<p>The whole of electricity and magnetism, including time-varying fields, is summarised in four laws. The fourth uses the <a class="xref" href="#displacement-current">displacement current</a> introduced above.</p>
+<div class="result-box"><span class="box-label">Maxwell's four laws</span>
+<ol class="std-list">
+<li><b>First law: Gauss's law in electrodynamics</b>
+\[ \oint\vec E\cdot d\vec S=\frac{q}{\varepsilon_0} \]
+<i>The electric flux through a closed surface equals the enclosed charge divided by \(\varepsilon_0\).</i></li>
+<li><b>Second law: Gauss's law in magnetism</b>
+\[ \oint\vec B\cdot d\vec S=0 \]
+<i>The net magnetic flux through any closed surface is zero (there are no magnetic monopoles).</i></li>
+<li><b>Third law: Faraday's law of electromagnetic induction</b>
+\[ e=-\frac{d\Phi_B}{dt}\ \Rightarrow\ \oint\vec E\cdot d\vec l=-\frac{d\Phi_B}{dt} \]
+<i>A changing magnetic flux produces an electric field.</i></li>
+<li><b>Fourth law: Maxwell–Ampere law</b>
+\[ \oint\vec B\cdot d\vec l=\mu_0\,(I_C+I_D) \]
+<i>A conduction current, or a changing electric flux, produces a magnetic field.</i></li>
+</ol></div>
+<p>The third and fourth laws together show that a changing \(\vec B\) produces \(\vec E\) and a changing \(\vec E\) produces \(\vec B\). This mutual regeneration is what lets an electromagnetic wave travel through empty space.</p>
+</section>
+
+<!-- ===================== EQUATION OF A WAVE ===================== -->
+<section class="topic">
+<h2 id="equation-of-a-wave">Equation of a Wave</h2>
+<p>A wave travelling along the \(+x\) direction is described by</p>
+\[ y=A\sin(\omega t-kx) \]
+<p>The negative sign between \(\omega t\) and \(kx\) means the wave is <b>propagating along the positive \(x\)-direction</b>.</p>
+<div class="formula-box"><span class="box-label">Wave quantities</span>
+\[ v=\left|\frac{\omega}{k}\right|,\qquad k=\frac{2\pi}{\lambda},\qquad \omega=\frac{2\pi}{T} \]</div>
+<ul>
+<li>\(v\) is the velocity of the wave, \(k\) the wave number, \(\lambda\) the wavelength, \(\omega\) the angular frequency and \(T\) the time period.</li>
+</ul>
+<p>Any such wave satisfies the same <b>differential equation of a wave</b>:</p>
+<div class="formula-box"><span class="box-label">Wave equation</span>
+\[ \frac{\partial^2y}{\partial t^2}=v^2\frac{\partial^2y}{\partial x^2} \]</div>
+<p>This is the key idea for the next topic: if we can show that \(E\) and \(B\) obey an equation of this form, they travel as waves with speed \(v\), where \(v^2\) is the coefficient of \(\partial^2/\partial x^2\).</p>
+</section>
+
+<!-- ===================== EM WAVE EQUATION ===================== -->
+<section class="topic">
+<h2 id="em-wave-equation">Equation of an Electromagnetic Wave</h2>
+<p>Our aim is to show that \(E\) and \(B\) satisfy the <a class="xref" href="#equation-of-a-wave">differential equation of a wave</a>. Take the electric field \(\vec E\) along the \(y\)-axis and the magnetic field \(\vec B\) along the \(z\)-axis, both depending only on \(x\) and \(t\). We apply Maxwell's third and fourth laws to two small rectangular loops of length \(l\) and width \(dx\).</p>
+
+<h3 id="em-wave-faraday">Using Faraday's law (third law)</h3>
+<figure class="fig"><svg viewBox="0 0 360 190" role="img" aria-label="Rectangular loop PQRS in the plane of E with B perpendicular">
+<path d="M40 150 H300" class="s-axis"/><path d="M40 150 V20" class="s-axis ar"/><path d="M40 150 L10 175" class="s-axis ar"/>
+<text x="26" y="18" class="s-txt">E</text><text x="2" y="186" class="s-txt">B</text><text x="304" y="154" class="s-txt">x</text>
+<rect x="130" y="60" width="70" height="90" class="s-thin" style="fill:var(--c-accent-soft)"/><circle cx="130" cy="150" r="3" class="s-fill"/><circle cx="200" cy="150" r="3" class="s-fill"/><circle cx="200" cy="60" r="3" class="s-fill"/><circle cx="130" cy="60" r="3" class="s-fill"/>
+<text x="112" y="166" class="s-txt">A</text><text x="204" y="166" class="s-txt">B</text><text x="204" y="56" class="s-txt">C</text><text x="112" y="56" class="s-txt">D</text>
+<text x="104" y="108" class="s-txt">E</text><text x="204" y="108" class="s-txt" style="font-size:11px">E + (∂E/∂x)dx</text><text x="148" y="176" class="s-txt" style="display:none"></text><text x="155" y="178" class="s-txt">dx</text><text x="84" y="108" class="s-txt" style="display:none"></text><text x="140" y="40" class="s-txt">length l</text></svg>
+<figcaption>Loop of length \(l\) (along \(y\)) and width \(dx\) (along \(x\)). The electric field on the two long sides is \(E\) and \(E+\dfrac{\partial E}{\partial x}dx\).</figcaption></figure>
+<div class="proof-box"><span class="box-label">Derivation</span>
+<p>Circulation of \(\vec E\) round the loop (only the two sides of length \(l\) contribute):</p>
+\[ \oint\vec E\cdot d\vec l=\left[E+\frac{\partial E}{\partial x}dx\right]l-El=\frac{\partial E}{\partial x}\,l\,dx \]
+<p>Magnetic flux through the loop, and its rate of change:</p>
+\[ \Phi_B=B\,(l\,dx)\ \Rightarrow\ \frac{\partial\Phi_B}{\partial t}=(l\,dx)\frac{\partial B}{\partial t} \]
+<p>Faraday's law \(\oint\vec E\cdot d\vec l=-\dfrac{d\Phi_B}{dt}\) gives</p>
+\[ \frac{\partial E}{\partial x}(l\,dx)=-\frac{\partial B}{\partial t}(l\,dx) \]</div>
+<div class="formula-box"><span class="box-label">Equation (i)</span>
+\[ \frac{\partial E}{\partial x}=-\frac{\partial B}{\partial t} \]</div>
+
+<h3 id="em-wave-ampere">Using the Maxwell–Ampere law (fourth law)</h3>
+<figure class="fig"><svg viewBox="0 0 360 190" role="img" aria-label="Rectangular loop PQRS in the plane of B with E perpendicular">
+<path d="M40 150 H300" class="s-axis"/><path d="M40 150 V20" class="s-axis ar"/><path d="M40 150 L10 175" class="s-axis ar"/>
+<text x="26" y="18" class="s-txt">E</text><text x="2" y="186" class="s-txt">B</text><text x="304" y="154" class="s-txt">x</text>
+<path d="M95 148 L175 148 L205 112 L125 112 z" class="s-thin" style="fill:var(--c-accent-soft)"/><text x="88" y="144" class="s-txt">S</text><text x="172" y="164" class="s-txt">R</text><text x="208" y="112" class="s-txt">Q</text><text x="110" y="108" class="s-txt">P</text>
+<text x="118" y="132" class="s-txt" style="font-size:11px">B</text><text x="196" y="132" class="s-txt" style="font-size:11px">B+(∂B/∂x)dx</text><text x="150" y="176" class="s-txt">dx</text><text x="60" y="96" class="s-txt" style="display:none"></text></svg>
+<figcaption>Loop \(PQRS\) of length \(l\) (along \(z\)) and width \(dx\), lying in the \(xz\) plane. The magnetic field changes from \(B\) to \(B+\dfrac{\partial B}{\partial x}dx\) across it.</figcaption></figure>
+<div class="proof-box"><span class="box-label">Derivation</span>
+<p>Circulation of \(\vec B\):</p>
+\[ \oint\vec B\cdot d\vec l=\left[B+\frac{\partial B}{\partial x}dx\right]l-Bl=\frac{\partial B}{\partial x}\,l\,dx \]
+<p>This loop lies in the \(xz\) plane, so the electric flux through it is (area vector opposite to the chosen direction of \(\vec E\) for this sense of traversal):</p>
+\[ \Phi_E=-E\,l\,dx\ \Rightarrow\ \frac{\partial\Phi_E}{\partial t}=-\frac{\partial E}{\partial t}(l\,dx) \]
+<p>There is no conduction current in empty space (\(I_C=0\)), so the Maxwell–Ampere law reduces to \(\oint\vec B\cdot d\vec l=\mu_0\varepsilon_0\dfrac{d\Phi_E}{dt}\):</p>
+\[ \frac{\partial B}{\partial x}(l\,dx)=-\mu_0\varepsilon_0(l\,dx)\frac{\partial E}{\partial t} \]</div>
+<div class="formula-box"><span class="box-label">Equation (ii)</span>
+\[ \frac{\partial B}{\partial x}=-\mu_0\varepsilon_0\frac{\partial E}{\partial t} \]</div>
+
+<h3 id="em-wave-differential">Wave equations for E and B</h3>
+<p>Equations (i) and (ii) tie \(E\) and \(B\) together. Differentiating them once more eliminates one field.</p>
+<div class="proof-box"><span class="box-label">Equation for E: differentiate (i) with respect to \(x\)</span>
+\[ \frac{\partial^2E}{\partial x^2}=-\frac{\partial}{\partial x}\!\left(\frac{\partial B}{\partial t}\right)=-\frac{\partial}{\partial t}\!\left(\frac{\partial B}{\partial x}\right) \]
+<p>Substitute (ii) for \(\dfrac{\partial B}{\partial x}\):</p>
+\[ \frac{\partial^2E}{\partial x^2}=+\mu_0\varepsilon_0\frac{\partial}{\partial t}\!\left(\frac{\partial E}{\partial t}\right)=\mu_0\varepsilon_0\frac{\partial^2E}{\partial t^2} \]</div>
+<div class="formula-box"><span class="box-label">Equation (iii)</span>
+\[ \frac{\partial^2E}{\partial t^2}=\frac1{\mu_0\varepsilon_0}\,\frac{\partial^2E}{\partial x^2} \]</div>
+<div class="proof-box"><span class="box-label">Equation for B: differentiate (ii) with respect to \(x\)</span>
+\[ \frac{\partial^2B}{\partial x^2}=-\mu_0\varepsilon_0\frac{\partial}{\partial x}\!\left(\frac{\partial E}{\partial t}\right)=-\mu_0\varepsilon_0\frac{\partial}{\partial t}\!\left(\frac{\partial E}{\partial x}\right) \]
+<p>Substitute (i) for \(\dfrac{\partial E}{\partial x}\):</p>
+\[ \frac{\partial^2B}{\partial x^2}=+\mu_0\varepsilon_0\frac{\partial^2B}{\partial t^2} \]</div>
+<div class="formula-box"><span class="box-label">Equation (iv)</span>
+\[ \frac{\partial^2B}{\partial t^2}=\frac1{\mu_0\varepsilon_0}\,\frac{\partial^2B}{\partial x^2} \]</div>
+
+<h3 id="em-wave-speed">Speed of the wave</h3>
+<p>Comparing (iii) and (iv) with the general wave equation \(\dfrac{\partial^2y}{\partial t^2}=v^2\dfrac{\partial^2y}{\partial x^2}\), both \(E\) and \(B\) travel as waves with the speed</p>
+<div class="formula-box"><span class="box-label">Speed</span>
+\[ v=\frac1{\sqrt{\mu_0\varepsilon_0}}=c\qquad(\text{speed of light in vacuum}) \]</div>
+<div class="proof-box"><span class="box-label">Numerical check</span>
+<p>Using \(\mu_0=4\pi\times10^{-7}\) and \(\dfrac1{4\pi\varepsilon_0}=9\times10^9\):</p>
+\[ \mu_0\varepsilon_0=4\pi\times10^{-7}\times\frac1{4\pi\times9\times10^9}=\frac1{9\times10^{16}}=\frac1{c^2} \]
+\[ \Rightarrow\ c=\frac1{\sqrt{\mu_0\varepsilon_0}}=3\times10^8\ \text{m/s} \]</div>
+<p>This was a key result: the speed of electromagnetic waves, calculated from purely electric and magnetic constants, equals the measured speed of light, so light is an electromagnetic wave.</p>
+
+<h3 id="em-wave-solution">Solution and direction of propagation</h3>
+<p>Equations (iii) and (iv) both describe a wave travelling along the <b>positive \(x\)-axis</b>. Their solutions are</p>
+<div class="formula-box"><span class="box-label">EM wave in vacuum</span>
+\[ \vec E=E_0\sin(\omega t-kx)\,\hat j,\qquad \vec B=B_0\sin(\omega t-kx)\,\hat k \]</div>
+<figure class="fig"><svg viewBox="0 0 460 230" role="img" aria-label="EM wave: E oscillating along y, B along z, propagation along x">
+<path d="M30 130 H430" class="s-axis ar"/><text x="436" y="134" class="s-txt">x</text><path d="M30 130 V20" class="s-axis ar"/><text x="18" y="18" class="s-txt">E</text><path d="M30 130 L4 160" class="s-axis ar"/><text x="2" y="176" class="s-txt">B</text>
+<path d="M30 130 C 50 60, 90 60, 120 130 C 150 200, 190 200, 220 130 C 250 60, 290 60, 320 130 C 350 200, 390 200, 420 130" class="s-curve"/>
+<path d="M30 130 C 50 100, 90 100, 120 130 C 150 160, 190 160, 220 130 C 250 100, 290 100, 320 130 C 350 160, 390 160, 420 130" class="s-wire" style="stroke-width:2.4;fill:none"/>
+<path d="M75 130 V78 M165 130 V182 M265 130 V78 M375 130 V182" class="s-thin arb"/>
+<text x="150" y="214" class="s-txt">direction of propagation of EM wave (along E × B)</text><text x="82" y="70" class="s-txt" style="fill:var(--c-accent)">E</text><text x="250" y="108" class="s-txt" style="fill:var(--c-pos)">B</text></svg>
+<figcaption>\(\vec E\) (blue, vertical) and \(\vec B\) (red, perpendicular to \(\vec E\)) are in phase, and both are perpendicular to the direction of travel.</figcaption></figure>
+<div class="note-box"><span class="box-label">Direction of propagation</span>
+<p>The direction of propagation of an EM wave is along \(\vec E\times\vec B\). Here \(\hat j\times\hat k=\hat i\), the \(+x\) direction.</p></div>
+</section>
+
+<!-- ===================== VELOCITY ===================== -->
+<section class="topic">
+<h2 id="velocity-of-em-waves">Velocity of EM Waves</h2>
+<h3 id="velocity-vacuum-medium">In vacuum and in a medium</h3>
+<div class="formula-box"><span class="box-label">In vacuum</span>
+\[ v=\frac1{\sqrt{\mu_0\varepsilon_0}}=c \]</div>
+<p>In a particular medium of permeability \(\mu\) and permittivity \(\varepsilon\):</p>
+<div class="proof-box"><span class="box-label">In a medium</span>
+\[ v=\frac1{\sqrt{\mu\varepsilon}}=\frac1{\sqrt{(\mu_r\mu_0)(\varepsilon_r\varepsilon_0)}} \]</div>
+<div class="formula-box"><span class="box-label">Formula</span>
+\[ v=\frac{c}{\sqrt{\mu_r\varepsilon_r}} \]</div>
+<p>Here \(\mu\) is the permeability and \(\varepsilon\) the permittivity of the medium, and \(\mu_r\), \(\varepsilon_r\) are the corresponding relative values. Using Snell's law, the speed of light in a medium is \(v=\dfrac c\eta\), where \(\eta\) is the <b>refractive index</b> of the medium. Comparing the two expressions:</p>
+<div class="formula-box"><span class="box-label">Refractive index</span>
+\[ \eta=\sqrt{\mu_r\varepsilon_r} \]</div>
+
+<h3 id="e-b-ratio">Ratio of \(E_0\) to \(B_0\)</h3>
+<p>Use equation (i), \(\dfrac{\partial E}{\partial x}=-\dfrac{\partial B}{\partial t}\), with the solution \(E=E_0\sin(\omega t-kx)\) and \(B=B_0\sin(\omega t-kx)\):</p>
+<div class="proof-box"><span class="box-label">Derivation</span>
+\[ \frac{\partial}{\partial x}\Big(E_0\sin(\omega t-kx)\Big)=-\frac{\partial}{\partial t}\Big(B_0\sin(\omega t-kx)\Big) \]
+\[ E_0(-k)\cos(\omega t-kx)=-B_0\,\omega\cos(\omega t-kx)\ \Rightarrow\ E_0k=B_0\omega \]</div>
+<div class="formula-box"><span class="box-label">Result</span>
+\[ \frac{E_0}{B_0}=\frac{\omega}{k}=v\qquad(=c\text{ in vacuum}) \]</div>
+<p>So the amplitudes of the electric and magnetic fields are in the fixed ratio equal to the wave speed, and \(E\) and \(B\) reach their maxima together.</p>
+</section>
+
+<!-- ===================== ENERGY ===================== -->
+<section class="topic">
+<h2 id="energy-of-em-waves">Energy Associated with EM Waves</h2>
+<p>An EM wave carries energy stored in both its electric and magnetic fields. In vacuum we use \(E_0=cB_0\) from the <a class="xref" href="#e-b-ratio">ratio of \(E_0\) to \(B_0\)</a>.</p>
+
+<h3 id="energy-density-electric">Energy density in the electric field</h3>
+<div class="formula-box"><span class="box-label">Formula</span>
+\[ u_E=\tfrac12\varepsilon_0E^2=\tfrac12\varepsilon_0E_0^2\sin^2(\omega t-kx) \]</div>
+
+<h3 id="energy-density-magnetic">Energy density in the magnetic field</h3>
+<div class="formula-box"><span class="box-label">Formula</span>
+\[ u_B=\frac{B^2}{2\mu_0}=\frac{B_0^2}{2\mu_0}\sin^2(\omega t-kx) \]</div>
+<p>The two are equal at every point and every instant. Using \(E_0=cB_0\) and \(c^2=\dfrac1{\mu_0\varepsilon_0}\):</p>
+<div class="proof-box"><span class="box-label">Check that \(u_E=u_B\)</span>
+\[ u_E=\tfrac12\varepsilon_0(cB_0)^2\sin^2(\omega t-kx)=\tfrac12\varepsilon_0\frac{B_0^2}{\mu_0\varepsilon_0}\sin^2(\omega t-kx)=\frac{B_0^2}{2\mu_0}\sin^2(\omega t-kx)=u_B \]</div>
+
+<h3 id="energy-density-total">Total and average energy density</h3>
+\[ u_{total}=u_E+u_B=\varepsilon_0E_0^2\sin^2(\omega t-kx)\quad\text{or}\quad\frac{B_0^2}{\mu_0}\sin^2(\omega t-kx) \]
+<p>The average of \(\sin^2\) over a cycle is \(\tfrac12\), so:</p>
+<div class="formula-box"><span class="box-label">Average values</span>
+\[ (u_{av})_B=\frac14\frac{B_0^2}{\mu_0},\qquad (u_{av})_E=\frac14\varepsilon_0E_0^2 \]
+\[ u_{total,av}=\frac12\varepsilon_0E_0^2=\frac12\frac{B_0^2}{\mu_0} \]</div>
+<p>Half of the average energy is electric and half is magnetic.</p>
+</section>
+
+<!-- ===================== POYNTING ===================== -->
+<section class="topic">
+<h2 id="poynting-vector">Poynting Vector</h2>
+<div class="def-box"><span class="box-label">Intensity</span>
+<p>The energy flowing normally per unit area per unit time is called the <b>intensity</b> of the wave. Its vector form is the <b>Poynting vector</b> \(\vec S\), which points in the direction of energy flow (the direction of propagation).</p></div>
+<div class="formula-box"><span class="box-label">Poynting vector</span>
+\[ \vec S=\frac1{\mu_0}\left(\vec E\times\vec B\right),\qquad S=\frac{EB}{\mu_0} \]</div>
+<p>Since \(E=cB\) in vacuum, the magnitude can be written in several equivalent ways.</p>
+<div class="proof-box"><span class="box-label">Equivalent forms</span>
+\[ S=\frac1{\mu_0}\frac{E\,E}{c}=\frac{E^2}{\mu_0c},\qquad S=\frac1{\mu_0}(cB)B=\frac{B^2c}{\mu_0} \]
+\[ S=\frac{E_0^2\sin^2(\omega t-kx)}{\mu_0c}=\frac{cB_0^2\sin^2(\omega t-kx)}{\mu_0} \]</div>
+<p>Averaging \(\sin^2\) over a cycle (\(\tfrac12\)) gives the average intensity:</p>
+<div class="formula-box"><span class="box-label">Average intensity</span>
+\[ S_{av}=\frac{E_0^2}{2\mu_0c}=\frac{cB_0^2}{2\mu_0} \]</div>
+<p>(This equals \(c\) times the average energy density, as expected: energy density \(\times\) speed = energy per unit area per unit time.)</p>
+</section>
+
+<!-- ===================== MOMENTUM ===================== -->
+<section class="topic">
+<h2 id="momentum-of-em-waves">Momentum Carried by EM Waves</h2>
+<p>An EM wave carries not only <a class="xref" href="#energy-of-em-waves">energy</a> but also momentum. If an amount of energy \(U\) is carried by the wave, its momentum is</p>
+<div class="formula-box"><span class="box-label">Formula</span>
+\[ p=\frac Uc=\frac{h\nu}{c}=\frac h\lambda\qquad(c=\lambda\nu) \]</div>
+<p>The last two forms are for a photon of frequency \(\nu\) and wavelength \(\lambda\), where \(U=h\nu\).</p>
+</section>
+
+<!-- ===================== PROPERTIES ===================== -->
+<section class="topic">
+<h2 id="em-wave-properties">Important Points about EM Waves</h2>
+<div class="result-box"><span class="box-label">Key points</span>
+<ol class="std-list">
+<li><b>Source.</b> Accelerating or oscillating charged particles produce EM waves.</li>
+<li><b>No medium needed.</b> EM waves do not require any medium for their propagation. They travel with a speed of \(3\times10^8\) m/s in free space, i.e. the speed of light.</li>
+<li><b>Transverse nature.</b> The directions of variation of the electric and magnetic fields are perpendicular to each other, and the wave propagates in a direction perpendicular to both of them. So EM waves are <b>transverse</b>. During oscillation, the electric and magnetic fields attain their maximum values simultaneously.</li>
+<li><b>Speed.</b> The velocity of EM waves is independent of the values of \(E\) and \(B\). It depends only on the nature of the medium in which the waves travel.</li>
+<li><b>Energy and momentum.</b> EM waves carry energy and momentum.</li>
+<li><b>Light vector.</b> The electric vector is responsible for the optical effects of EM waves and is called the <b>light vector</b>.</li>
+<li><b>No deflection.</b> EM waves cannot be deflected by an electric or a magnetic field.</li>
+</ol></div>
+</section>
+
+</main>
+</div>
+
+<script>
+(function () {
+  var toc = document.getElementById('toc');
+  var toggle = document.querySelector('.toc-toggle');
+  var links = [].slice.call(toc.querySelectorAll('a[href^="#"]'));
+  var byId = {};
+  links.forEach(function (a) { byId[a.getAttribute('href').slice(1)] = a; });
+  var heads = [].slice.call(document.querySelectorAll('main [id]')).filter(function (el) { return byId[el.id]; });
+  var current = null;
+
+  function setActive(id) {
+    if (current === id) return;
+    current = id;
+    links.forEach(function (a) { a.classList.remove('active'); });
+    var a = byId[id];
+    if (!a) return;
+    a.classList.add('active');
+    var box = toc.getBoundingClientRect(), r = a.getBoundingClientRect();
+    if (r.top < box.top + 60 || r.bottom > box.bottom - 20) {
+      toc.scrollTop += r.top - box.top - box.height / 2;
+    }
+  }
+
+  function onScroll() {
+    var y = 120, best = heads[0];
+    for (var i = 0; i < heads.length; i++) {
+      if (heads[i].getBoundingClientRect().top - y <= 0) best = heads[i]; else break;
+    }
+    if (best) setActive(best.id);
+  }
+
+  var ticking = false;
+  window.addEventListener('scroll', function () {
+    if (!ticking) {
+      ticking = true;
+      window.requestAnimationFrame(function () { onScroll(); ticking = false; });
+    }
+  }, { passive: true });
+  window.addEventListener('resize', onScroll);
+  window.addEventListener('load', onScroll);
+
+  toggle.addEventListener('click', function () {
+    var open = toc.classList.toggle('is-open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  links.forEach(function (a) {
+    a.addEventListener('click', function () {
+      toc.classList.remove('is-open');
+      toggle.setAttribute('aria-expanded', 'false');
+    });
+  });
+  onScroll();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Electronic Devices – JEE Physics Notes</title>
+<link rel="stylesheet" href="/css/notes-content.css">
+<link rel="stylesheet" href="electronic-devices.css">
+<script>
+window.MathJax = { tex: { inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']] }, svg: { fontCache: 'global' } };
+</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<marker id="arw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" style="fill:var(--c-text)"/></marker>
+<marker id="arwr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" style="fill:var(--c-pos)"/></marker>
+<marker id="arwb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" style="fill:var(--c-accent)"/></marker>
+<symbol id="qp" viewBox="-10 -10 20 20"><circle r="9" class="s-pos"/><text y="4.5" class="s-mid">+</text></symbol>
+<symbol id="qn" viewBox="-10 -10 20 20"><circle r="9" class="s-neg"/><text y="4.5" class="s-mid">−</text></symbol>
+</defs>
+</svg>
+
+<header class="notes-header">
+  <button class="toc-toggle" type="button" aria-controls="toc" aria-expanded="false">☰ Contents</button>
+  <div>
+    <h1 class="notes-title">Electronic Devices</h1>
+    <p class="notes-sub">JEE Physics · Logic Gates &amp; Semiconductors · Chapter Notes</p>
+  </div>
+</header>
+
+<div class="notes-layout">
+
+<nav class="toc" id="toc" aria-label="Table of contents">
+  <p class="toc-title">Contents</p>
+  <ul>
+    <li><a href="#logic-gates-boolean">Logic Gates &amp; Boolean Algebra</a>
+      <ul>
+        <li><a href="#number-systems-boolean">Number Systems &amp; Boolean Algebra Laws</a></li>
+        <li><a href="#signals-basic-gates">Voltage Signals &amp; Basic Gates (OR, AND, NOT)</a></li>
+        <li><a href="#universal-and-xor-gates">Universal Gates (NOR, NAND) &amp; XOR / XNOR</a></li>
+      </ul>
+    </li>
+    <li><a href="#semiconductor-theory">Semiconductor Energy Bands &amp; Doping</a>
+      <ul>
+        <li><a href="#energy-bands-solids">Energy Bands, Fermi Level &amp; Solids Classification</a></li>
+        <li><a href="#holes-intrinsic-extrinsic">Holes, Intrinsic &amp; Extrinsic Semiconductors</a></li>
+        <li><a href="#conductivity-formula">Electrical Conductivity in Semiconductors</a></li>
+      </ul>
+    </li>
+    <li><a href="#pn-junction-rectifiers-zener">p–n Junction Diode, Rectifiers &amp; Zener Diode</a>
+      <ul>
+        <li><a href="#pn-junction-biasing">p–n Junction, Depletion Layer, Barrier &amp; Biasing</a></li>
+        <li><a href="#breakdown-and-rectifiers">Reverse Breakdown &amp; Half/Full-Wave Rectifiers</a></li>
+        <li><a href="#zener-diode-regulator">Zener Diode Voltage Regulator</a></li>
+      </ul>
+    </li>
+  </ul>
+</nav>
+
+<main class="notes-main">
+
+<!-- ===================== LOGIC GATES & BOOLEAN ALGEBRA ===================== -->
+<section class="topic">
+<h2 id="logic-gates-boolean">Logic Gates &amp; Boolean Algebra</h2>
+
+<h3 id="number-systems-boolean">1. Number Systems &amp; Boolean Algebra Laws</h3>
+<ul>
+<li><b>Decimal System (Base 10):</b> Digits \(0, 1, 2, 3, 4, 5, 6, 7, 8, 9\); e.g., \(65369 = 6\times 10^4 + 5\times 10^3 + 3\times 10^2 + 6\times 10^1 + 9\times 10^0\).</li>
+<li><b>Binary System (Base 2):</b> Digits \(0, 1\); e.g., \((1011)_2 = 1\times 2^3 + 0\times 2^2 + 1\times 2^1 + 1\times 2^0 = 8 + 0 + 2 + 1 = (11)_{10}\), and \((27)_{10} = (11011)_2\).</li>
+<li><b>Three Basic Boolean Operations:</b>
+  <ul>
+    <li><b>OR operation (\(A + B\), like addition):</b> \(0+0=0\), \(0+1=1\), \(1+0=1\), \(1+1=1\).</li>
+    <li><b>AND operation (\(A \cdot B\) or \(AB\), like multiplication):</b> \(0\cdot 0=0\), \(0\cdot 1=0\), \(1\cdot 0=0\), \(1\cdot 1=1\).</li>
+    <li><b>NOT operation (\(\overline{A}\)):</b> \(\overline{0} = 1\), \(\overline{1} = 0\).</li>
+  </ul>
+</li>
+</ul>
+
+<table class="compare">
+<tr><th>Theorem / Law</th><th>AND Form</th><th>OR Form</th></tr>
+<tr><td><b>Identity law</b></td><td>\(1 \cdot A = A\)</td><td>\(0 + A = A\)</td></tr>
+<tr><td><b>Null law</b></td><td>\(0 \cdot A = 0\)</td><td>\(1 + A = 1\)</td></tr>
+<tr><td><b>Idempotent law</b></td><td>\(A \cdot A = A\)</td><td>\(A + A = A\)</td></tr>
+<tr><td><b>Inverse law</b></td><td>\(A \cdot \overline{A} = 0\)</td><td>\(A + \overline{A} = 1\)</td></tr>
+<tr><td><b>Commutative law</b></td><td>\(AB = BA\)</td><td>\(A + B = B + A\)</td></tr>
+<tr><td><b>Associative law</b></td><td>\(A(BC) = (AB)C\)</td><td>\((A + B) + C = A + (B + C)\)</td></tr>
+<tr><td><b>Distributive law</b></td><td>\(A + BC = (A + B)(A + C)\)</td><td>\(A(B + C) = AB + AC\)</td></tr>
+<tr><td><b>Absorptive law</b></td><td>\(A(A + B) = A\)</td><td>\(A + AB = A\)</td></tr>
+<tr><td><b>De Morgan's law</b></td><td>\(\overline{AB} = \overline{A} + \overline{B}\)</td><td>\(\overline{A + B} = \overline{A}\cdot\overline{B}\)</td></tr>
+</table>
+
+<h3 id="signals-basic-gates">2. Voltage Signals &amp; Basic Gates (OR, AND, NOT)</h3>
+<ul>
+<li><b>Analogue voltage signal:</b> Represents continuous variation of voltage with time.</li>
+<li><b>Digital voltage signal:</b> Has only two discrete levels—constant high voltage (e.g., \(+5\text{ V}\), logic \(1\)) or zero voltage (\(0\text{ V}\), logic \(0\)).</li>
+<li><b>Logic gate:</b> Digital device that processes digital signals logically according to a truth table (listing all outputs for all possible input combinations).</li>
+</ul>
+
+<table class="compare">
+<tr><th>Gate</th><th>Boolean Expression</th><th>Truth Table</th></tr>
+<tr><td><b>OR Gate</b></td><td>\(Y = A + B\)</td><td>\((0,0)\rightarrow 0\); \((1,0)\rightarrow 1\); \((0,1)\rightarrow 1\); \((1,1)\rightarrow 1\)</td></tr>
+<tr><td><b>AND Gate</b></td><td>\(Y = A \cdot B\)</td><td>\((0,0)\rightarrow 0\); \((0,1)\rightarrow 0\); \((1,0)\rightarrow 0\); \((1,1)\rightarrow 1\)</td></tr>
+<tr><td><b>NOT Gate</b></td><td>\(Y = \overline{A}\) (1 input, 1 output)</td><td>\(0 \rightarrow 1\); \(1 \rightarrow 0\)</td></tr>
+</table>
+
+<h3 id="universal-and-xor-gates">3. Universal Gates (NOR, NAND) &amp; XOR / XNOR</h3>
+<p><b>NOR</b> (\(\overline{A + B}\)) and <b>NAND</b> (\(\overline{A \cdot B}\)) are called <b>universal gates</b> because NOT, AND, and OR gates can all be constructed using either NOR gates alone or NAND gates alone:</p>
+<ul>
+<li><b>From NOR gate:</b> NOT: \(\overline{A+A} = \overline{A}\); OR: \(\overline{\overline{A+B}} = A+B\); AND: \(\overline{\overline{A} + \overline{B}} = AB\).</li>
+<li><b>From NAND gate:</b> NOT: \(\overline{A\cdot A} = \overline{A}\); AND: \(\overline{\overline{A\cdot B}} = AB\); OR: \(\overline{\overline{A}\cdot\overline{B}} = A+B\).</li>
+</ul>
+
+<div class="formula-box"><span class="box-label">XOR &amp; XNOR Gates</span>
+<ul>
+<li><b>XOR Gate:</b> \(Y = A \oplus B = \overline{A}B + A\overline{B}\); output is \(1\) when inputs differ: \((0,0)\rightarrow 0\), \((0,1)\rightarrow 1\), \((1,0)\rightarrow 1\), \((1,1)\rightarrow 0\).</li>
+<li><b>XNOR Gate (NOT + XOR):</b> \(Y = \overline{A \oplus B} = AB + \overline{A}\overline{B}\); output is \(1\) when inputs are equal: \((0,0)\rightarrow 1\), \((0,1)\rightarrow 0\), \((1,0)\rightarrow 0\), \((1,1)\rightarrow 1\).</li>
+</ul></div>
+</section>
+
+<!-- ===================== SEMICONDUCTOR ENERGY BANDS & DOPING ===================== -->
+<section class="topic">
+<h2 id="semiconductor-theory">Semiconductor Energy Bands &amp; Doping</h2>
+
+<h3 id="energy-bands-solids">1. Energy Bands, Fermi Level &amp; Classification of Solids</h3>
+<p>In an isolated atom, electrons occupy discrete allowed energy levels. When atoms are brought closer in a solid, energy levels split and spread into <b>energy bands</b> (e.g., for \(\text{Si}\) with \(Z=14\), \(1s^2 2s^2 2p^6 3s^2 3p^2\), \(3s\) and \(3p\) form the valence and conduction bands).</p>
+
+<ul>
+<li><b>Valence Band (VB):</b> Series of energy levels containing valence electrons; at \(0\text{ K}\) electrons fill from lowest level up to the <b>Fermi level</b> (highest energy level occupied by an electron in VB at \(0\text{ K}\)). Electrons in VB do not gain energy from an applied electric field directly and do not conduct current.</li>
+<li><b>Conduction Band (CB):</b> Higher energy band (empty or partially filled) where electrons gain energy from an electric field, become free electrons, and conduct current.</li>
+<li><b>Forbidden Energy Gap (\(\Delta E_g = (E_{\text{CB}})_{\min} - (E_{\text{VB}})_{\max}\)):</b> Contains no free electrons; width depends on material nature and decreases slightly as temperature increases.</li>
+</ul>
+
+<figure class="fig">
+<svg viewBox="0 0 600 175" role="img" aria-label="Energy band diagrams for conductors, semiconductors, and insulators">
+  <!-- Conductor -->
+  <text x="55" y="22" class="s-txt" font-weight="bold">Conductor</text>
+  <rect x="45" y="45" width="110" height="45" class="s-box-hi"/><text x="78" y="72" class="s-sm">CB + VB</text>
+  <rect x="45" y="90" width="110" height="45" class="s-box"/><text x="65" y="117" class="s-sm">Overlapping</text>
+  <text x="48" y="158" class="s-sm">ΔE_g ≈ 0; α &gt; 0</text>
+
+  <!-- Semiconductor -->
+  <text x="235" y="22" class="s-txt" font-weight="bold">Semiconductor</text>
+  <rect x="235" y="45" width="110" height="35" class="s-box-hi"/><text x="282" y="67" class="s-sm">CB</text>
+  <text x="255" y="94" class="s-sm" fill="var(--c-pos)">Small gap (~1 eV)</text>
+  <rect x="235" y="102" width="110" height="35" class="s-box"/><text x="282" y="124" class="s-sm">VB</text>
+  <text x="225" y="158" class="s-sm">Ge ~ 0.7 eV, Si ~ 1.1 eV; α &lt; 0</text>
+
+  <!-- Insulator -->
+  <text x="445" y="22" class="s-txt" font-weight="bold">Insulator</text>
+  <rect x="425" y="42" width="110" height="30" class="s-box-hi"/><text x="472" y="61" class="s-sm">CB</text>
+  <text x="435" y="90" class="s-sm" fill="var(--c-pos)">Large gap (&gt; 3 eV)</text>
+  <rect x="425" y="108" width="110" height="30" class="s-box"/><text x="472" y="127" class="s-sm">VB</text>
+  <text x="422" y="158" class="s-sm">Diamond ΔE_g ≈ 6 eV</text>
+</svg>
+<figcaption>Energy band classification of conductors, semiconductors, and insulators.</figcaption>
+</figure>
+
+<h3 id="holes-intrinsic-extrinsic">2. Holes, Intrinsic &amp; Extrinsic Semiconductors</h3>
+<ul>
+<li><b>Hole:</b> Vacancy created in a covalent bond when an electron moves out; neighbouring electrons shift into the vacancy so the hole moves as an additional charge carrier. It acts as a seat of positive charge (magnitude \(e\), virtual charge), has higher effective mass and lower mobility than an electron, and drift velocity of electrons \(v_e &gt; v_h\).</li>
+<li><b>Intrinsic Semiconductor:</b> Pure semiconductor (impurity \(&lt; 1\) in \(10^8\) parts) with thermally generated electrons and holes: \(n_e = n_h = n_i\); Fermi level lies near the middle of the band gap; low room-temperature conductivity.</li>
+<li><b>Extrinsic Semiconductor (Doping):</b> Adding small amounts of impurity (\(\sim 1\) in \(10^8\) atoms); satisfies the <b>mass action law</b>:
+  \[ n_e n_h = n_i^2 \]
+  <ul>
+    <li><b>n-type (pentavalent / donor impurity like \(\text{P, As, Sb}\)):</b> \(n_e \gg n_h\) (electrons = majority carriers, holes = minority carriers); donor level lies just below CB.</li>
+    <li><b>p-type (trivalent / acceptor impurity like \(\text{B, Al, Ga, In}\)):</b> \(n_h \gg n_e\) (holes = majority carriers, electrons = minority carriers); acceptor level lies just above VB.</li>
+  </ul>
+</li>
+</ul>
+
+<h3 id="conductivity-formula">3. Electrical Conductivity in Semiconductors</h3>
+<div class="formula-box"><span class="box-label">Current Density &amp; Conductivity</span>
+\[ J = e\left(n_e V_{de} + n_h V_{dh}\right), \qquad \sigma = e\left(n_e \mu_e + n_h \mu_h\right) \]
+<p>where mobility \(\mu = \dfrac{V_d}{E}\). For n-type: \(\sigma \approx n_e \mu_e e\); for p-type: \(\sigma \approx n_h \mu_h e\).</p></div>
+</section>
+
+<!-- ===================== p-n JUNCTION, RECTIFIERS & ZENER ===================== -->
+<section class="topic">
+<h2 id="pn-junction-rectifiers-zener">p–n Junction Diode, Rectifiers &amp; Zener Diode</h2>
+
+<h3 id="pn-junction-biasing">1. p–n Junction, Depletion Layer, Barrier &amp; Biasing</h3>
+<ul>
+<li><b>Diffusion &amp; Depletion Layer:</b> Joining p-type and n-type semiconductors causes diffusion of holes (\(p \rightarrow n\)) and electrons (\(n \rightarrow p\)), forming a <b>diffusion current</b> from p to n. A <b>depletion layer</b> (region devoid of mobile charge carriers, thickness \(\sim \mu\text{m}\), width \(\propto \dfrac{1}{\text{doping}}\) and increases with temperature) forms around the junction.</li>
+<li><b>Barrier Potential &amp; Drift Current:</b> Immobile ions create a barrier electric field (\(n \rightarrow p\)) and potential barrier (\(\approx 0.3\text{ V}\) for \(\text{Ge}\), \(\approx 0.7\text{ V}\) for \(\text{Si}\)), driving thermally generated minority carriers across the junction as <b>drift current</b> (\(n \rightarrow p\)). At equilibrium, diffusion current = drift current (net current = 0).</li>
+<li><b>Forward Biasing:</b> p-side connected to higher \((+)\) potential, n-side to lower \((-)\) potential; depletion layer narrows, resistance is low (\(\sim 10\text{–}25\,\Omega\)), and after cut-in/knee voltage (\(\approx 0.3\text{ V}\) for \(\text{Ge}\), \(0.7\text{ V}\) for \(\text{Si}\)) current rises rapidly: \(I = I_s\left(e^{V/(\eta k_B T)} - 1\right)\).</li>
+<li><b>Reverse Biasing:</b> p-side connected to lower \((-)\) potential, n-side to higher \((+)\) potential; depletion layer widens, resistance is very high (\(\sim 10^5\text{–}10^6\,\Omega\)), and only a small reverse saturation current flows until breakdown voltage.</li>
+</ul>
+
+<h3 id="breakdown-and-rectifiers">2. Reverse Breakdown &amp; Half/Full-Wave Rectifiers</h3>
+<ul>
+<li><b>Zener Breakdown vs Avalanche Breakdown:</b> Zener breakdown occurs in heavily doped junctions under high reverse electric field breaking covalent bonds directly; avalanche breakdown occurs in lightly doped junctions when accelerated minority carriers collide and knock out more carriers.</li>
+<li><b>Peak Inverse Voltage (PIV):</b> Maximum reverse bias voltage a diode can withstand before entering the breakdown/Zener region.</li>
+<li><b>Rectifiers:</b>
+  <ul>
+    <li><b>Half-wave rectifier:</b> Conducts during one half-cycle of AC and blocks the opposite half-cycle, giving a pulsating unidirectional output.</li>
+    <li><b>Full-wave rectifier (centre-tap or bridge with 4 diodes):</b> Rectifies both positive and negative half-cycles of AC input into unidirectional output across load \(R_L\).</li>
+  </ul>
+</li>
+</ul>
+
+<figure class="fig">
+<svg viewBox="0 0 600 185" role="img" aria-label="Half-wave and Full-wave rectifier input and output waveforms">
+  <!-- Half-wave -->
+  <text x="65" y="20" class="s-txt" font-weight="bold">Half-Wave Rectifier</text>
+  <line x1="25" y1="68" x2="275" y2="68" class="s-axis"/>
+  <path d="M25 68 Q 52 32 78 68 Q 105 104 132 68 Q 158 32 185 68 Q 212 104 238 68" class="s-curve"/>
+  <text x="15" y="42" class="s-sm">AC</text>
+  <line x1="25" y1="142" x2="275" y2="142" class="s-axis"/>
+  <path d="M25 142 Q 52 106 78 142 H 132 Q 158 106 185 142 H 238" class="s-wire"/>
+  <text x="12" y="122" class="s-sm">Out</text>
+
+  <line x1="300" y1="15" x2="300" y2="175" class="s-dash"/>
+
+  <!-- Full-wave -->
+  <text x="385" y="20" class="s-txt" font-weight="bold">Full-Wave Rectifier</text>
+  <line x1="325" y1="68" x2="575" y2="68" class="s-axis"/>
+  <path d="M325 68 Q 352 32 378 68 Q 405 104 432 68 Q 458 32 485 68 Q 512 104 538 68" class="s-curve"/>
+  <text x="312" y="42" class="s-sm">AC</text>
+  <line x1="325" y1="142" x2="575" y2="142" class="s-axis"/>
+  <path d="M325 142 Q 352 106 378 142 Q 405 106 432 142 Q 458 106 485 142 Q 512 106 538 142" class="s-wire"/>
+  <text x="310" y="122" class="s-sm">Out</text>
+</svg>
+<figcaption>Input AC waveform and rectified output waveforms for half-wave and full-wave rectifiers.</figcaption>
+</figure>
+
+<h3 id="zener-diode-regulator">3. Zener Diode Voltage Regulator</h3>
+<p>A <b>Zener diode</b> is a heavily doped p–n junction diode operated in the <b>reverse breakdown region</b> to act as a voltage regulator. When reverse voltage reaches the Zener breakdown voltage \(V_Z\), the Zener diode maintains a nearly constant output voltage \(V_{\text{out}} = V_Z\) across the load while absorbing changes in current (whereas before breakdown, \(V_{\text{out}} = \dfrac{R_2 V}{R_1 + R_2} &lt; V_Z\)).</p>
+</section>
+
+</main>
+</div>
+
+<script>
+(function () {
+  var toc = document.getElementById('toc');
+  var toggle = document.querySelector('.toc-toggle');
+  var links = [].slice.call(toc.querySelectorAll('a[href^="#"]'));
+  var byId = {};
+  links.forEach(function (a) { byId[a.getAttribute('href').slice(1)] = a; });
+  var heads = [].slice.call(document.querySelectorAll('main [id]')).filter(function (el) { return byId[el.id]; });
+  var current = null;
+
+  function setActive(id) {
+    if (current === id) return;
+    current = id;
+    links.forEach(function (a) { a.classList.remove('active'); });
+    var a = byId[id];
+    if (!a) return;
+    a.classList.add('active');
+    var box = toc.getBoundingClientRect(), r = a.getBoundingClientRect();
+    if (r.top < box.top + 60 || r.bottom > box.bottom - 20) {
+      toc.scrollTop += r.top - box.top - box.height / 2;
+    }
+  }
+
+  function onScroll() {
+    var y = 120, best = heads[0];
+    for (var i = 0; i < heads.length; i++) {
+      if (heads[i].getBoundingClientRect().top - y <= 0) best = heads[i]; else break;
+    }
+    if (best) setActive(best.id);
+  }
+
+  var ticking = false;
+  window.addEventListener('scroll', function () {
+    if (!ticking) {
+      ticking = true;
+      window.requestAnimationFrame(function () { onScroll(); ticking = false; });
+    }
+  }, { passive: true });
+  window.addEventListener('resize', onScroll);
+  window.addEventListener('load', onScroll);
+
+  toggle.addEventListener('click', function () {
+    var open = toc.classList.toggle('is-open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  links.forEach(function (a) {
+    a.addEventListener('click', function () {
+      toc.classList.remove('is-open');
+      toggle.setAttribute('aria-expanded', 'false');
+    });
+  });
+  onScroll();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Capacitors &amp; Dielectrics – JEE Physics Notes</title>
+<link rel="stylesheet" href="/css/notes-content.css">
+<link rel="stylesheet" href="capacitors.css">
+<script>
+window.MathJax = { tex: { inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']] }, svg: { fontCache: 'global' } };
+</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<marker id="arw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" style="fill:var(--c-text)"/></marker>
+<marker id="arwr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" style="fill:var(--c-pos)"/></marker>
+<marker id="arwb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" style="fill:var(--c-accent)"/></marker>
+<symbol id="qp" viewBox="-10 -10 20 20"><circle r="9" class="s-pos"/><text y="4.5" class="s-mid">+</text></symbol>
+<symbol id="qn" viewBox="-10 -10 20 20"><circle r="9" class="s-neg"/><text y="4.5" class="s-mid">−</text></symbol>
+</defs>
+</svg>
+
+<header class="notes-header">
+  <button class="toc-toggle" type="button" aria-controls="toc" aria-expanded="false">☰ Contents</button>
+  <div>
+    <h1 class="notes-title">Capacitors &amp; Dielectrics</h1>
+    <p class="notes-sub">JEE Physics · Class 12 · Chapter Notes</p>
+  </div>
+</header>
+
+<div class="notes-layout">
+
+<nav class="toc" id="toc" aria-label="Table of contents">
+  <p class="toc-title">Contents</p>
+  <ul>
+    <li><a href="#capacitor-basics">Capacitor &amp; Capacitance</a>
+      <ul>
+        <li><a href="#charge-of-capacitor">Charge &amp; Potential Difference of a Capacitor</a></li>
+        <li><a href="#parallel-plate-capacitor">Parallel Plate Capacitor</a></li>
+        <li><a href="#spherical-capacitor">Spherical Capacitor &amp; Earth Comparison</a></li>
+        <li><a href="#cylindrical-and-wire-plate">Cylindrical Capacitor &amp; Wire Near Plate</a></li>
+      </ul>
+    </li>
+    <li><a href="#circuit-combinations">Circuit Combinations &amp; Kirchhoff's Laws</a>
+      <ul>
+        <li><a href="#series-parallel-combinations">Series &amp; Parallel Combinations</a></li>
+        <li><a href="#ladder-symmetry-circuits">Ladder, Symmetry &amp; Wheatstone Circuits</a></li>
+        <li><a href="#kirchhoff-laws">Kirchhoff's Laws (KCL &amp; KVL)</a></li>
+      </ul>
+    </li>
+    <li><a href="#force-analysis-methods">Force Analysis: Flux &amp; Hole Method</a>
+      <ul>
+        <li><a href="#flux-force-method">Force via Flux (\(dF_n = \sigma\,d\phi\))</a></li>
+        <li><a href="#hole-method">Hole Method &amp; Hemisphere Force</a></li>
+      </ul>
+    </li>
+    <li><a href="#dielectrics-in-capacitors">Dielectrics in Capacitors</a>
+      <ul>
+        <li><a href="#partially-filled-parallel">Partially Filled Parallel Plate Capacitor</a></li>
+        <li><a href="#dielectrics-series-parallel">Dielectrics in Series &amp; Parallel</a></li>
+        <li><a href="#partially-filled-spherical">Partially Filled Spherical Capacitor</a></li>
+        <li><a href="#concentric-shells-cases">Concentric Shells &amp; Polarisation Cases</a></li>
+      </ul>
+    </li>
+    <li><a href="#energy-and-heat">Energy of a Capacitor &amp; Heat Produced</a>
+      <ul>
+        <li><a href="#energy-and-energy-density">Energy Stored &amp; Energy Density</a></li>
+        <li><a href="#heat-and-charge-flown">Heat Produced &amp; Charge Flown in Circuits</a></li>
+      </ul>
+    </li>
+    <li><a href="#force-on-plates-and-dielectric">Force Between Plates &amp; Force on Dielectric Slab</a>
+      <ul>
+        <li><a href="#force-between-plates">Force Between Plates (Isolated vs Battery)</a></li>
+        <li><a href="#force-on-dielectric-slab">Force on a Dielectric Slab &amp; Fringing Effect</a></li>
+      </ul>
+    </li>
+    <li><a href="#dielectrics-polarisation">Dielectrics, Polarisation &amp; Gauss's Law</a>
+      <ul>
+        <li><a href="#polar-nonpolar-dielectrics">Polar &amp; Non-Polar Dielectrics in Field</a></li>
+        <li><a href="#dielectric-constant-susceptibility">Dielectric Constant (\(K\)) &amp; Susceptibility (\(\chi\))</a></li>
+        <li><a href="#alternate-gauss-law">Alternate Form of Gauss's Law in Dielectrics</a></li>
+      </ul>
+    </li>
+  </ul>
+</nav>
+
+<main class="notes-main">
+
+<!-- ===================== CAPACITOR BASICS ===================== -->
+<section class="topic">
+<h2 id="capacitor-basics">Capacitor &amp; Capacitance</h2>
+<div class="def-box"><span class="box-label">Definition</span>
+<p>A capacitor is a device used to store electrostatic potential energy (E.P.E.) in a small finite space. It stores more charge on a conductor compared to an isolated conductor at the same potential difference. It consists of two conductors placed nearby each other.</p></div>
+
+<h3 id="charge-of-capacitor">Charge &amp; Potential Difference of a Capacitor</h3>
+<p>Consider two conductors carrying charges \(q_1\) and \(q_2\) (with inner facing charges \(+Q\) and \(-Q\), where \(Q = \left|\dfrac{q_1 - q_2}{2}\right|\)). The potential difference between the two conductors is proportional to \(Q\):</p>
+<div class="formula-box"><span class="box-label">Charge of Capacitor &amp; Capacitance</span>
+\[ Q = C(V_A - V_B), \qquad C = \frac{Q}{|V_A - V_B|} \]
+<p>Here <b>\(Q\)</b> (magnitude on facing inner surfaces) is known as the <b>charge of the capacitor</b>, and <b>\(C\)</b> is the <b>capacitance of the capacitor</b>. Potential difference is due to inner facing charges of the plates, not outer surface charges.</p></div>
+
+<h3 id="parallel-plate-capacitor">Parallel Plate Capacitor</h3>
+<p>Two large parallel conducting plates of area \(A\) separated by distance \(d\) with charges \(+q\) and \(-q\):</p>
+<figure class="fig">
+<svg viewBox="0 0 380 155" role="img" aria-label="Parallel plate capacitor with electric field between plates and zero outside">
+  <line x1="115" y1="22" x2="115" y2="128" class="s-wire"/>
+  <line x1="255" y1="22" x2="255" y2="128" class="s-line" style="stroke:var(--c-neg);stroke-width:4"/>
+  <text x="90" y="34" class="s-sm" fill="var(--c-pos)">+q</text>
+  <text x="262" y="34" class="s-sm" fill="var(--c-neg)">−q</text>
+  <line x1="122" y1="50" x2="248" y2="50" class="s-line ar"/>
+  <line x1="122" y1="75" x2="248" y2="75" class="s-line ar"/>
+  <line x1="122" y1="100" x2="248" y2="100" class="s-line ar"/>
+  <text x="165" y="42" class="s-sm" font-weight="bold">E = q/(Aε₀)</text>
+  <text x="25" y="78" class="s-sm">E⃗ = 0 (outside)</text>
+  <text x="285" y="78" class="s-sm">E⃗ = 0 (outside)</text>
+  <line x1="115" y1="140" x2="255" y2="140" class="s-thin" marker-start="url(#arw)" marker-end="url(#arw)"/>
+  <text x="180" y="152" class="s-sm">d</text>
+</svg>
+<figcaption>Electric field E = q/(Aε₀) between the plates and zero outside.</figcaption>
+</figure>
+<ul>
+<li>Outside field is not observed due to charges on inner surfaces of the capacitor; inside field is not observed due to charges on outer surfaces.</li>
+<li>Using \(V_X - V_Y = -Ed\cos\theta = -\dfrac{q}{A\varepsilon_0}d(-1) = \dfrac{qd}{A\varepsilon_0}\):</li>
+</ul>
+<div class="formula-box"><span class="box-label">Parallel Plate Capacitor Capacitance</span>
+\[ C = \frac{q}{V_X - V_Y} = \frac{A\varepsilon_0}{d} \]</div>
+
+<h3 id="spherical-capacitor">Spherical Capacitor &amp; Earth Comparison</h3>
+<p>Two concentric spherical shells of inner radius \(a\) and outer radius \(b\) (outer shell earthed, \(V_B = 0\), induced inner charge on outer shell \(q' = -q\)):</p>
+<div class="formula-box"><span class="box-label">Spherical Capacitor Formula</span>
+\[ C = \frac{+q}{\dfrac{Kq}{a} - \dfrac{Kq}{b}} = \frac{1}{K\left(\dfrac{1}{a} - \dfrac{1}{b}\right)} = \frac{4\pi\varepsilon_0 ab}{b - a} \]
+<p>An isolated spherical conductor of radius \(r\) can be treated as a spherical capacitor by taking the outer shell at \(b \to \infty\): \(C = \dfrac{4\pi\varepsilon_0}{\dfrac{1}{r} - \dfrac{1}{\infty}} = 4\pi\varepsilon_0 r\).</p></div>
+
+<p><b>Why we cannot earth the inner shell of a spherical capacitor:</b> If the inner shell (radius \(a\)) is earthed while charge \(+q\) is on the outer shell (radius \(b\)), field lines extend to infinity from the outer shell; it acts as a combination of a spherical capacitor and a spherical conductor:</p>
+<div class="formula-box"><span class="box-label">Inner Shell Earthed Case</span>
+\[ C = C_{\text{spherical}} + C_{\text{outer}} = \frac{4\pi\varepsilon_0 ab}{b - a} + 4\pi\varepsilon_0 b = \frac{4\pi\varepsilon_0 b^2}{b - a} \]
+<p>Alternate check: \(V_B - V_A = \dfrac{Kq}{b} - \dfrac{Kq}{b} + \dfrac{Kq}{b} - \dfrac{Kq}{a}\) or with \(q\) on inner shell: \(C = \dfrac{4\pi\varepsilon_0 ab}{b-a}\) when outer is earthed.</p></div>
+
+<div class="example"><div class="ex-h">Question · Concentric Shells with Charges \(+q\) and \(-2q\)</div>
+<p class="ex-q">Find the capacitance of the system for concentric shells of radii \(a\) and \(b\) with charges \(+q\) and \(-2q\).</p>
+<div class="ex-s">
+\[ V_A - V_B = \frac{Kq}{a} - \frac{Kq}{b} - \left(\frac{Kq}{a} - \frac{Kq}{b}\right) \text{ (superposition of charges)} \implies C = \frac{4\pi\varepsilon_0}{\dfrac{1}{a} - \dfrac{1}{b} - \dfrac{2}{b}} \]
+<p class="ex-a">Answer: \(C = \dfrac{4\pi\varepsilon_0}{\dfrac{1}{a} - \dfrac{1}{b} - \dfrac{2}{b}}\) (as given in the notes).</p></div></div>
+
+<h3 id="cylindrical-and-wire-plate">Cylindrical Capacitor &amp; Long Wire Parallel to Conducting Plate</h3>
+<figure class="fig">
+<svg viewBox="0 0 580 185" role="img" aria-label="Cylindrical capacitor and wire parallel to conducting plate with image method">
+  <!-- Cylindrical capacitor -->
+  <ellipse cx="115" cy="36" rx="52" ry="14" class="s-thin"/>
+  <ellipse cx="115" cy="36" rx="24" ry="7" class="s-line"/>
+  <ellipse cx="115" cy="154" rx="52" ry="14" class="s-thin"/>
+  <ellipse cx="115" cy="154" rx="24" ry="7" class="s-line"/>
+  <line x1="63" y1="36" x2="63" y2="154" class="s-thin"/>
+  <line x1="167" y1="36" x2="167" y2="154" class="s-thin"/>
+  <line x1="91" y1="36" x2="91" y2="154" class="s-line"/>
+  <line x1="139" y1="36" x2="139" y2="154" class="s-line"/>
+  <line x1="115" y1="36" x2="139" y2="36" class="s-thin"/><text x="122" y="32" class="s-sm">a</text>
+  <line x1="115" y1="36" x2="167" y2="36" class="s-dash"/><text x="148" y="24" class="s-sm">b</text>
+  <line x1="182" y1="36" x2="182" y2="154" class="s-thin" marker-start="url(#arw)" marker-end="url(#arw)"/>
+  <text x="188" y="98" class="s-sm">l</text>
+  <!-- Earth symbol -->
+  <line x1="63" y1="125" x2="32" y2="125" class="s-thin"/><line x1="32" y1="125" x2="32" y2="145" class="s-thin"/>
+  <line x1="20" y1="145" x2="44" y2="145" class="s-thin"/><line x1="24" y1="150" x2="40" y2="150" class="s-thin"/><line x1="28" y1="155" x2="36" y2="155" class="s-thin"/>
+
+  <!-- Wire + Electrical Image Plate -->
+  <ellipse cx="330" cy="95" rx="16" ry="52" class="s-wire"/>
+  <text x="325" y="36" class="s-sm" fill="var(--c-pos)">+q</text>
+  <text x="322" y="98" class="s-sm">a</text>
+  <line x1="415" y1="22" x2="415" y2="165" class="s-line" style="stroke:var(--c-accent);stroke-width:2.5"/>
+  <text x="372" y="178" class="s-sm" font-weight="bold" fill="var(--c-accent)">Electrical image sheet</text>
+  <line x1="330" y1="95" x2="415" y2="95" class="s-dash" marker-start="url(#arw)" marker-end="url(#arw)"/>
+  <text x="368" y="88" class="s-sm">b</text>
+  <line x1="415" y1="95" x2="500" y2="95" class="s-dash" marker-start="url(#arw)" marker-end="url(#arw)"/>
+  <text x="455" y="88" class="s-sm">b</text>
+  <ellipse cx="500" cy="95" rx="16" ry="52" class="s-dash"/>
+  <text x="492" y="36" class="s-sm" fill="var(--c-neg)">−q</text>
+</svg>
+<figcaption>Cylindrical capacitor of length l (left) and wire at distance b from a conducting plate using method of images (right).</figcaption>
+</figure>
+
+<div class="formula-box"><span class="box-label">Cylindrical Capacitor &amp; Wire–Plate System</span>
+<p><b>Cylindrical capacitor (inner radius \(a\), outer radius \(b\), length \(l\)):</b> Using Gauss's law \(E = \dfrac{q}{2\pi r l\varepsilon_0}\) and integrating \(dV = -E\,dr\):</p>
+\[ V_A - V_B = \frac{q}{2\pi l\varepsilon_0}\ln\!\left(\frac{b}{a}\right), \qquad C = \frac{2\pi l\varepsilon_0}{\ln(b/a)} \]
+<p><b>Long straight wire (radius \(a\)) parallel to infinite conducting plate at distance \(b\) (\(a \ll b\), method of images with image charge \(-q\) at distance \(2b\)):</b></p>
+\[ E = \frac{q}{2\pi\varepsilon_0 l}\left(\frac{1}{r} + \frac{1}{2b - r}\right), \qquad \Delta V_{\text{wire–plate}} = \frac{q}{2\pi\varepsilon_0 l}\ln\!\left(\frac{2b - a}{a}\right) \approx \frac{q\ln(2b/a)}{2\pi\varepsilon_0 l} \]
+\[ \frac{C}{l} = \frac{2\pi\varepsilon_0}{\ln(2b/a)} \quad (\text{capacitance per unit length}) \]</div>
+</section>
+
+<!-- ===================== CIRCUIT COMBINATIONS ===================== -->
+<section class="topic">
+<h2 id="circuit-combinations">Circuit Combinations &amp; Kirchhoff's Laws</h2>
+
+<h3 id="series-parallel-combinations">1. Series &amp; Parallel Combinations</h3>
+<ul>
+<li><b>Series Combination:</b> Charge on every capacitor in series is the <b>same</b> (\(q\)); potential difference divides across capacitors:
+  \[ V_A - V_B = \frac{q}{C_1} + \frac{q}{C_2} + \frac{q}{C_3} + \cdots, \qquad \frac{1}{C_{\text{eq}}} = \frac{1}{C_1} + \frac{1}{C_2} + \frac{1}{C_3} + \cdots \]</li>
+<li><b>Parallel Combination:</b> Potential difference across every capacitor in parallel is the <b>same</b> (\(V_A - V_B\)); total charge supplied by battery is \(q_1 + q_2 + q_3 + \cdots\):
+  \[ C_{\text{eq}} = C_1 + C_2 + C_3 + \cdots \]</li>
+</ul>
+
+<h3 id="ladder-symmetry-circuits">2. Infinite Ladder, Symmetry &amp; Wheatstone Circuits</h3>
+<div class="example"><div class="ex-h">Question 1 · Infinite Capacitor Ladder Between P and Q</div>
+<p class="ex-q">Find the equivalent capacitance between points \(P\) and \(Q\) for the infinite capacitor network shown in the notes.</p>
+<div class="ex-s">
+\[ C_{\text{eq}}(PQ) = C_1 + C_2 + C_3 + \cdots = \frac{A\varepsilon_0}{d} + \frac{A\varepsilon_0}{2d} + \frac{A\varepsilon_0}{4d} + \cdots = \frac{A\varepsilon_0}{d}\left(1 + \frac{1}{2} + \frac{1}{4} + \cdots\right) = \frac{2A\varepsilon_0}{d} \]
+<p class="ex-a">Answer: \(C_{\text{eq}} = \dfrac{2A\varepsilon_0}{d}\).</p></div></div>
+
+<div class="example"><div class="ex-h">Question 2 · Repeated Series-Parallel Ladder Across AB</div>
+<p class="ex-q">Find the equivalent capacitance across \(AB\) for the repeated ladder network of capacitances \(C\) and \(2C\) where \(C_{\text{eq}}\) across \(A_2 B_2\) is \(x\).</p>
+<div class="ex-s">
+\[ C_{\text{eq}} = C + \frac{2Cx}{2C + x} = x \implies C(2C + x) + 2Cx = x(2C + x) \implies x^2 - Cx - 2C^2 = 0 \implies (x - 2C)(x + C) = 0 \]
+<p class="ex-a">Answer: \(x = 2C\).</p></div></div>
+
+<ul>
+<li><b>Symmetry &amp; Wheatstone Bridge Rule:</b>
+  <ul>
+    <li>In a balanced Wheatstone bridge or symmetric network, when no charge flows through a connecting branch/wire or capacitor, that branch can be removed/ignored.</li>
+    <li>In a symmetric network (such as the symmetric bridge in the notes), charges \(q_1, q_2, q_3\) distribute symmetrically along identical branches.</li>
+  </ul>
+</li>
+</ul>
+
+<h3 id="kirchhoff-laws">3. Kirchhoff's Laws (KCL &amp; KVL)</h3>
+<div class="def-box"><span class="box-label">Kirchhoff's Current Law (Junction Law — Charge Conservation)</span>
+<p>At any junction, the algebraic sum of all currents (or net charge flow) is zero: \(\sum i_{\text{incoming}} = 0\) (incoming current = \(+\text{ve}\), outgoing current = \(-\text{ve}\)). For isolated capacitor plates connected only to each other at a junction, total charge is conserved (\(\sum q = \text{const}\)).</p></div>
+
+<div class="def-box"><span class="box-label">Kirchhoff's Voltage Law (Loop Law — Energy Conservation)</span>
+<p>In any closed loop/mesh, the algebraic sum of all potential differences is zero: \(\sum \Delta V = 0\).</p>
+<ul>
+<li>Crossing a cell from \(-\) to \(+\) terminal: potential gain \(+V\); from \(+\) to \(-\) terminal: potential drop \(-V\).</li>
+<li>Crossing a capacitor: \(\Delta V = \pm \dfrac{q}{C}\).</li>
+<li>Crossing a resistor in the direction of current: potential drop \(-iR\).</li>
+</ul></div>
+
+<div class="example"><div class="ex-h">Question 3 · Multi-Loop Capacitor Network with Cells</div>
+<p class="ex-q">Solve for the charges \(q_1\) and \(q_2\) in the multi-loop circuit with cells of potential \(V\) and \(2V\) and capacitors of capacitance \(C\) and \(2C\) as shown in the notes.</p>
+<div class="ex-s">
+<p>Applying KVL around the loops with capacitor charges and cell potentials \(V, 2V\):</p>
+\[ \frac{q_2}{2C} - 2V + V + \frac{q_1 + q_2}{2C} = 0, \qquad 6q_1 - 8CV + 2q_1 = 0 \implies q_1 = \frac{4CV}{7} \]
+<p class="ex-a">Answer: \(q_1 = \dfrac{4CV}{7}\).</p></div></div>
+</section>
+
+<!-- ===================== FORCE ANALYSIS METHODS ===================== -->
+<section class="topic">
+<h2 id="force-analysis-methods">Force Analysis: Flux &amp; Hole Method</h2>
+
+<h3 id="flux-force-method">1. Force on a Surface Using Electric Flux (\(dF_n = \sigma\,d\phi\))</h3>
+<p>For a small surface element of area \(dS\) with surface charge density \(\sigma\) in an external/existing electric field \(\vec E\):</p>
+<div class="formula-box"><span class="box-label">Flux–Force Relation</span>
+\[ d\vec F_n = dq\,\vec E_n = \sigma\,dS\,E_{\cos\theta} = \sigma\,\vec E\cdot d\vec S = \sigma\,d\phi \]
+<p>Here \(d\phi\) is the flux associated with the surface due to the <b>existing electric field</b> (not due to the surface itself). For a finite surface: \(F_n = \sigma\,\phi\).</p></div>
+
+<div class="example"><div class="ex-h">Question · Force on One Face of a Cube Due to All Other Five Faces</div>
+<p class="ex-q">Find the force on one face of a cube of side \(a\) due to uniformly distributed charge (surface charge density \(\sigma\)) on all other five faces.</p>
+<div class="ex-s">
+<p>Using a cubical Gaussian surface of side \(a\) and field due to the charge layer (\(\phi = \dfrac{\sigma a^2}{2\varepsilon_0}\) on each side):</p>
+\[ F_n = \sigma\,\phi = \sigma\cdot\frac{\sigma a^2}{2\varepsilon_0} = \frac{\sigma^2 a^2}{2\varepsilon_0} \]
+<p class="ex-a">Answer: \(F_n = \dfrac{\sigma^2 a^2}{2\varepsilon_0}\).</p></div></div>
+
+<h3 id="hole-method">2. Hole Method &amp; Force Between Two Hollow Hemispheres</h3>
+<p>Because the electric field just outside a charged conductor is \(\dfrac{\sigma}{\varepsilon_0}\) and the field due to a small surface patch itself is \(\dfrac{\sigma}{2\varepsilon_0}\) (acting outward on the patch), the field due to all remaining charges at the surface is \(\dfrac{\sigma}{2\varepsilon_0}\hat r\) (the <b>Hole Method</b>).</p>
+<ul>
+<li>For two hollow hemispheres of radius \(R\) and surface charge density \(\sigma\) joined to form a sphere, the force between the two hemispheres is:
+  \[ d\vec F = dq\,\frac{\sigma}{2\varepsilon_0}\frac{\vec r}{R}, \qquad F = \frac{\sigma^2 \pi R^2}{2\varepsilon_0} \]</li>
+<li>For a uniformly charged solid sphere of volume charge density \(\rho\) and radius \(R\), integrating \(d\vec F = \dfrac{\rho\vec r}{3\varepsilon_0}\,dq\) over a hemisphere gives \(\dfrac{\pi \rho^2 R^4}{12\varepsilon_0}\) (using \(\vec r_{\text{cm}} = \dfrac{3R}{8}\) for a solid hemisphere).</li>
+</ul>
+</section>
+<!-- ===================== DIELECTRICS IN CAPACITORS ===================== -->
+<section class="topic">
+<h2 id="dielectrics-in-capacitors">Dielectrics in Capacitors</h2>
+
+<h3 id="partially-filled-parallel">1. Parallel Plate Capacitor Partially Filled with a Dielectric / Metal Slab</h3>
+<p>Consider a parallel plate capacitor (plate separation \(d\), plate area \(A\)) with a dielectric slab of thickness \(t\) and dielectric constant \(K\) placed between the plates:</p>
+<ul>
+<li>Induced surface charge on the dielectric faces: \(q' = -q\left(1 - \dfrac{1}{K}\right)\) and \(+q\left(1 - \dfrac{1}{K}\right)\).</li>
+<li>Electric field in air/vacuum region: \(E_0 = \dfrac{q}{A\varepsilon_0}\); electric field inside the dielectric: \(E' = E_0 - E_{\text{in}} = \dfrac{E_0}{K}\).</li>
+<li>Potential difference between plates:
+  \[ V_A - V_B = E_0(d - t) + E't = E_0\left(d - t + \frac{t}{K}\right) = \frac{q}{A\varepsilon_0}\left(d - t + \frac{t}{K}\right) \]</li>
+</ul>
+
+<div class="formula-box"><span class="box-label">Capacitance with Dielectric or Metal Slab</span>
+\[ C = \frac{q}{V_A - V_B} = \frac{A\varepsilon_0}{d - t + \dfrac{t}{K}} = \frac{C_0}{1 - \dfrac{t}{d}\left(1 - \dfrac{1}{K}\right)} \]
+<ul>
+<li><b>Independent of position \(x\)</b> of the dielectric slab between the plates.</li>
+<li>If <b>fully filled (\(t = d\))</b>: \(C = \dfrac{A\varepsilon_0 K}{d} = K C_0\).</li>
+<li>If <b>metal slab (\(K \to \infty\))</b> of thickness \(t\) is inserted: field inside metal is \(E' = 0\), and \(C = \dfrac{A\varepsilon_0}{d - t}\).</li>
+</ul></div>
+
+<h3 id="dielectrics-series-parallel">2. Dielectrics in Series &amp; Parallel Combinations</h3>
+<ul>
+<li><b>Series Combination (same area \(A\), thicknesses \(d_1, d_2, \dots\) with dielectric constants \(K_1, K_2, \dots\)):</b>
+  \[ \frac{1}{C_{\text{eq}}} = \frac{d_1}{A\varepsilon_0 K_1} + \frac{d_2}{A\varepsilon_0 K_2} + \cdots, \qquad K_{\text{eq}} = \frac{d_1 + d_2 + \cdots}{\dfrac{d_1}{K_1} + \dfrac{d_2}{K_2} + \cdots} \quad \left(\text{or } K_{\text{eq}} = \frac{\int dx}{\int \dfrac{dx}{K(x)}}\right) \]</li>
+<li><b>Parallel Combination (same separation \(d\), areas \(A_1, A_2, \dots\) with \(K_1, K_2, \dots\)):</b>
+  \[ C_{\text{eq}} = \frac{\varepsilon_0(A_1 K_1 + A_2 K_2 + \cdots)}{d}, \qquad K_{\text{eq}} = \frac{A_1 K_1 + A_2 K_2 + \cdots}{A_1 + A_2 + \cdots} \]</li>
+</ul>
+
+<div class="example"><div class="ex-h">Question · Dielectric Constant Varying Linearly with Distance</div>
+<p class="ex-q">In a parallel plate capacitor of plate area \(A\) and separation \(d\), the dielectric constant varies linearly from \(K_1\) at one plate to \(K_2\) at the other plate. Find the equivalent capacitance.</p>
+<div class="ex-s">
+<p>Treating infinitesimal layers of thickness \(dx\) at distance \(x\) in series, where \(K(x) = K_1 + \dfrac{K_2 - K_1}{d}x\):</p>
+\[ \frac{1}{C_{\text{eq}}} = \int_0^d \frac{dx}{A\varepsilon_0\left[K_1 + \dfrac{K_2 - K_1}{d}x\right]} = \frac{d}{A\varepsilon_0(K_2 - K_1)}\ln\!\left(\frac{K_2}{K_1}\right) \implies C_{\text{eq}} = \frac{A\varepsilon_0(K_2 - K_1)}{d\ln(K_2/K_1)} \]
+<p class="ex-a">Answer: \(C_{\text{eq}} = \dfrac{A\varepsilon_0(K_2 - K_1)}{d\ln(K_2/K_1)}\).</p></div></div>
+
+<h3 id="partially-filled-spherical">3. Partially Filled Spherical Capacitor &amp; Conducting Shell</h3>
+<p>For a spherical capacitor with inner radius \(a\), outer radius \(b\), and dielectric filling from \(r = a\) to \(r = r_1\) (dielectric constant \(K\)), with air from \(r_1\) to \(b\):</p>
+<div class="formula-box"><span class="box-label">Partially Filled Spherical Capacitor</span>
+\[ \frac{1}{C_{\text{eq}}} = \frac{1}{4\pi\varepsilon_0}\left(\frac{r_1 - a}{a r_1 K} + \frac{b - r_1}{b r_1}\right) \implies C_{\text{eq}} = \frac{4\pi\varepsilon_0 a r_1 b K}{b(r_1 - a)K + a(b - r_1)} \]
+<p>If a thin conducting/metal shell of radius \(r_1\) (negligible thickness) is placed inside without touching \(a\) or \(b\), \(C_{\text{eq}} = \dfrac{4\pi\varepsilon_0 ab}{b - a}\) (unchanged).</p></div>
+
+<h3 id="concentric-shells-cases">4. Concentric Shells &amp; Polarisation Boundary Cases</h3>
+<p>For concentric spheres of radii \(a, b, c\) and standard spherical geometries (such as an earthed outer shell or half-filled dielectric hemisphere of radii \(a\) and \(b\)):</p>
+<ul>
+<li>For a hemisphere split into two regions of capacitance \(C_1\) and \(C_2\) (e.g., air and dielectric \(K\)): charge divides in proportion to capacitance \(\dfrac{Q_2}{Q_1} = \dfrac{C_2}{C_1} = K\), so \(Q_1 = \dfrac{Q}{K+1}\) and \(Q_2 = \dfrac{KQ}{K+1}\).</li>
+<li>Applying Gauss's law \(\oint \vec E\cdot d\vec S = \dfrac{q_{\text{in}}}{\varepsilon_0}\) in the dielectric region gives the radial electric field inside the dielectric.</li>
+</ul>
+</section>
+
+<!-- ===================== ENERGY & HEAT ===================== -->
+<section class="topic">
+<h2 id="energy-and-heat">Energy of a Capacitor &amp; Heat Produced</h2>
+
+<h3 id="energy-and-energy-density">1. Energy Stored &amp; Electrostatic Energy Density</h3>
+<p>When a small charge \(dq\) is transferred against the potential difference \(V = \dfrac{q}{C}\) between the plates, the external work done is \(dW_{\text{ext}} = V\,dq = \dfrac{q}{C}\,dq\):</p>
+<div class="formula-box"><span class="box-label">Energy Stored &amp; Energy Density</span>
+\[ U = \int_0^Q \frac{q}{C}\,dq = \frac{Q^2}{2C} = \frac{1}{2}CV^2 = \frac{1}{2}QV \]
+<p><b>Work done by battery while charging an uncharged capacitor to potential \(V\):</b> \(W_B = Q\cdot V = CV^2\).</p>
+<p><b>Electrostatic potential energy density (energy per unit volume \(Ad\)):</b></p>
+\[ u = \frac{U}{\text{Volume}} = \frac{\frac{1}{2}CV^2}{Ad} = \frac{1}{2}\varepsilon_0 E^2 \]</div>
+
+<h3 id="heat-and-charge-flown">2. Heat Produced &amp; Charge Flown in Switching Circuits</h3>
+<div class="formula-box"><span class="box-label">Energy &amp; Heat Relation</span>
+\[ \Delta H = W_{\text{battery}} - \Delta U_{\text{capacitor}} \quad (\text{or } H_{\text{total}} = U_i - U_f + W_{\text{battery}}) \]
+<p>Let \(x\) be the charge flown across the closed switch/branch. Using KVL around the loop gives \(x\), and total heat dissipated in the circuit (resistors + connecting wires) is found from work done by batteries and change in capacitor potential energies.</p></div>
+
+<div class="example"><div class="ex-h">Question · Switch Closed Between Capacitors with Batteries \(V\) and \(2V\)</div>
+<p class="ex-q">Find the charge flown through the switch \(S\) and the heat produced after closing the switch in the circuit shown in the notes (capacitors \(C\) and \(2C\), batteries \(V\) and \(2V\)).</p>
+<div class="ex-s">
+<p>Applying KVL around the closed loop with charge \(x\) flowing across the switch:</p>
+\[ \frac{+CV - x}{C} + \frac{4CV - x}{2C} = 0 \implies 2(CV - x) + (4CV - x) = 0 \implies 6CV - 3x = 0 \implies x = 2CV \]
+<p>Using \(H = U_i - U_f\): \(U_i = \frac{1}{2}CV^2 + \frac{1}{2}(2C)(2V)^2 = \frac{9}{2}CV^2\), and final capacitor energy \(U_f = \frac{1}{2}CV^2 + \frac{1}{2}(2C)(2V)^2\) (for the identical-potential case in the notes, \(H = 3CV^2\) in the first derivation).</p>
+<p class="ex-a">Answer: Charge flown \(x = 2CV\); heat dissipated follows \(H = W_{\text{battery}} - \Delta U\) (or \(U_i - U_f\) when no net battery work occurs).</p></div></div>
+</section>
+
+<!-- ===================== FORCE ON PLATES & DIELECTRIC ===================== -->
+<section class="topic">
+<h2 id="force-on-plates-and-dielectric">Force Between Plates &amp; Force on Dielectric Slab</h2>
+
+<h3 id="force-between-plates">1. Force Between Plates of a Parallel Plate Capacitor</h3>
+<p>Each plate of a parallel plate capacitor experiences the electric field due to the <b>other</b> plate alone, which has magnitude \(\dfrac{\sigma}{2\varepsilon_0}\):</p>
+<ul>
+<li><b>Isolated Capacitor (\(q\) constant):</b>
+  \[ F = q\left(\frac{\sigma}{2\varepsilon_0}\right) = \frac{q^2}{2A\varepsilon_0} = \frac{\sigma^2 A}{2\varepsilon_0} \implies \text{Electrostatic pressure } P = \frac{|F|}{A} = \frac{\sigma^2}{2\varepsilon_0} = \frac{1}{2}\varepsilon_0 E^2 \]
+  (Independent of plate separation \(d\); negative sign indicates attractive force).</li>
+<li><b>Capacitor Connected to a Battery (\(V\) constant):</b> Since \(q = CV = \dfrac{A\varepsilon_0 V}{d}\),
+  \[ |F| = \frac{q^2}{2A\varepsilon_0} = \frac{\varepsilon_0 A V^2}{2d^2} \propto \frac{1}{d^2} \]</li>
+</ul>
+
+<h3 id="force-on-dielectric-slab">2. Force on a Dielectric Slab &amp; Fringing Effect</h3>
+<p>Near the edges of a parallel plate capacitor, electric field lines bulge outward (<b>fringing / edge effect</b>), creating a non-uniform field component that pulls a dielectric slab (\(K &gt; 1\)) inward into the region between the plates.</p>
+
+<figure class="fig">
+<svg viewBox="0 0 460 175" role="img" aria-label="Dielectric slab pulled into a parallel plate capacitor with fringing field lines">
+  <line x1="65" y1="35" x2="365" y2="35" class="s-wire"/>
+  <line x1="65" y1="135" x2="365" y2="135" class="s-line" style="stroke:var(--c-neg);stroke-width:4"/>
+  <!-- Dielectric slab partially inserted from right -->
+  <rect x="210" y="65" width="185" height="40" class="s-box-hi"/>
+  <text x="275" y="90" class="s-txt" font-weight="bold">Dielectric (K)</text>
+  <!-- Fringing curves at right edge -->
+  <path d="M350 38 C 385 45, 395 62, 385 75" class="s-curve ar"/>
+  <path d="M350 132 C 385 125, 395 108, 385 95" class="s-curve ar"/>
+  <!-- Pull force F_x -->
+  <path d="M210 85 H140" class="s-line arr"/>
+  <text x="142" y="76" class="s-sm" font-weight="bold" fill="var(--c-pos)">F_x (inward pull)</text>
+  <line x1="45" y1="35" x2="45" y2="135" class="s-thin" marker-start="url(#arw)" marker-end="url(#arw)"/>
+  <text x="28" y="90" class="s-sm">d</text>
+</svg>
+<figcaption>Fringing electric field at the edges pulls a dielectric slab of thickness d and width b inward.</figcaption>
+</figure>
+
+<div class="formula-box"><span class="box-label">Force &amp; Oscillation of Dielectric Slab (Width b, Plate Separation d)</span>
+<p><b>Connected to battery (constant potential \(V\)):</b> As slab moves inward by \(dx\), \(dU = dW_B - dW_F\):
+\[ F = \frac{1}{2}\frac{b\varepsilon_0(K - 1)V^2}{d} \quad (\text{independent of insertion depth } x) \implies \text{Acceleration } a = \frac{b\varepsilon_0(K - 1)V^2}{2md} \]
+Time to be pulled completely in from insertion length \(x\) (plate length \(l\)): \(t = \sqrt{\dfrac{4(l - x)md}{b\varepsilon_0(K - 1)V^2}}\).</p>
+<p><b>Isolated charged capacitor (constant charge \(q = \sigma A\)):</b>
+\[ F = \frac{\sigma^2 A(K - 1)}{2\varepsilon_0 K} \quad (\text{or } \frac{q^2(K - 1)}{2\varepsilon_0 K A}) \]</p></div>
+</section>
+
+<!-- ===================== DIELECTRICS & POLARISATION ===================== -->
+<section class="topic">
+<h2 id="dielectrics-polarisation">Dielectrics, Polarisation &amp; Gauss's Law</h2>
+
+<h3 id="polar-nonpolar-dielectrics">1. Polar &amp; Non-Polar Dielectrics in an External Electric Field</h3>
+<ul>
+<li><b>Non-Polar Molecules:</b> Centre of positive charge coincides with centre of negative charge (\(\vec p_{\text{molecule}} = 0\) in absence of field). In an external field \(\vec E_0\), an induced dipole moment \(\vec p = \alpha \varepsilon_0 \vec E_0\) is produced (\(\alpha\) = atomic/molecular polarisability, dimension \([\mathrm{L}^3]\)), giving net sample dipole moment \(\vec P_{\text{sample}} \ne 0\).</li>
+<li><b>Polar Molecules:</b> Centre of positive and negative charges do not coincide (\(\vec p_{\text{molecule}} \ne 0\)). Without an external field, thermal agitation randomises orientations so \(\vec P_{\text{sample}} = 0\). In an external field \(\vec E_0\), molecular dipoles align along \(\vec E_0\), yielding \(\vec P_{\text{sample}} \ne 0\).</li>
+</ul>
+
+<h3 id="dielectric-constant-susceptibility">2. Polarisation Vector (\(\vec P\)), Dielectric Constant (\(K\)) &amp; Susceptibility (\(\chi\))</h3>
+<ul>
+<li><b>Polarisation Vector (\(\vec P\)):</b> Induced dipole moment per unit volume:
+  \[ \vec P = \frac{q_{\text{in}} \cdot d}{A \cdot d}\hat n = \sigma_{\text{in}}\hat n, \qquad \vec E_{\text{in}} = \frac{\sigma_{\text{in}}}{\varepsilon_0} = \frac{P}{\varepsilon_0} \]</li>
+<li><b>Dielectric Constant (\(K\)):</b> Ratio of applied electric field \(\vec E_0\) to reduced net electric field \(\vec E\) inside the dielectric:
+  \[ K = \frac{E_0}{E} \implies E = \frac{E_0}{K}, \qquad \sigma_{\text{in}} = \sigma\left(1 - \frac{1}{K}\right), \qquad q_{\text{in}} = q\left(1 - \frac{1}{K}\right) \]</li>
+<li><b>Electric Susceptibility (\(\chi_e\)):</b> Since \(\vec P = \chi_e \varepsilon_0 \vec E\):
+  \[ E = E_0 - E_{\text{in}} = K E - \frac{\chi_e \varepsilon_0 E}{\varepsilon_0} \implies \mathbf{K = 1 + \chi_e} \]</li>
+</ul>
+
+<h3 id="alternate-gauss-law">3. Alternate Form of Gauss's Law in Dielectrics</h3>
+<div class="formula-box"><span class="box-label">Gauss's Law with Free &amp; Bound Charge</span>
+\[ \oint \vec E\cdot d\vec S = \frac{q_{\text{free}} - q_{\text{bound}}}{\varepsilon_0} = \frac{q - q\left(1 - \dfrac{1}{K}\right)}{\varepsilon_0} = \frac{q}{K\varepsilon_0} \implies \oint K\vec E\cdot d\vec S = \frac{q_{\text{free}}}{\varepsilon_0} \]</div>
+</section>
+
+</main>
+</div>
+
+<script>
+(function () {
+  var toc = document.getElementById('toc');
+  var toggle = document.querySelector('.toc-toggle');
+  var links = [].slice.call(toc.querySelectorAll('a[href^="#"]'));
+  var byId = {};
+  links.forEach(function (a) { byId[a.getAttribute('href').slice(1)] = a; });
+  var heads = [].slice.call(document.querySelectorAll('main [id]')).filter(function (el) { return byId[el.id]; });
+  var current = null;
+
+  function setActive(id) {
+    if (current === id) return;
+    current = id;
+    links.forEach(function (a) { a.classList.remove('active'); });
+    var a = byId[id];
+    if (!a) return;
+    a.classList.add('active');
+    var box = toc.getBoundingClientRect(), r = a.getBoundingClientRect();
+    if (r.top < box.top + 60 || r.bottom > box.bottom - 20) {
+      toc.scrollTop += r.top - box.top - box.height / 2;
+    }
+  }
+
+  function onScroll() {
+    var y = 120, best = heads[0];
+    for (var i = 0; i < heads.length; i++) {
+      if (heads[i].getBoundingClientRect().top - y <= 0) best = heads[i]; else break;
+    }
+    if (best) setActive(best.id);
+  }
+
+  var ticking = false;
+  window.addEventListener('scroll', function () {
+    if (!ticking) {
+      ticking = true;
+      window.requestAnimationFrame(function () { onScroll(); ticking = false; });
+    }
+  }, { passive: true });
+  window.addEventListener('resize', onScroll);
+  window.addEventListener('load', onScroll);
+
+  toggle.addEventListener('click', function () {
+    var open = toc.classList.toggle('is-open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  links.forEach(function (a) {
+    a.addEventListener('click', function () {
+      toc.classList.remove('is-open');
+      toggle.setAttribute('aria-expanded', 'false');
+    });
+  });
+  onScroll();
+})();
+</script>
+</body>
+</html>

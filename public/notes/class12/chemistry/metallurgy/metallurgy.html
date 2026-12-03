@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Metallurgy – JEE Chemistry Notes</title>
+<link rel="stylesheet" href="/css/notes-content.css">
+<link rel="stylesheet" href="metallurgy.css">
+<script>
+window.MathJax = { tex: { inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']] }, svg: { fontCache: 'global' } };
+</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<marker id="arw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" style="fill:var(--c-text)"/></marker>
+<marker id="arwr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" style="fill:var(--c-pos)"/></marker>
+<marker id="arwb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" style="fill:var(--c-accent)"/></marker>
+<symbol id="qp" viewBox="-10 -10 20 20"><circle r="9" class="s-pos"/><text y="4.5" class="s-mid">+</text></symbol>
+<symbol id="qn" viewBox="-10 -10 20 20"><circle r="9" class="s-neg"/><text y="4.5" class="s-mid">−</text></symbol>
+</defs>
+</svg>
+
+<header class="notes-header">
+  <button class="toc-toggle" type="button" aria-controls="toc" aria-expanded="false">☰ Contents</button>
+  <div>
+    <h1 class="notes-title">Metallurgy</h1>
+    <p class="notes-sub">JEE Chemistry · General Principles &amp; Processes of Isolation of Elements · Chapter Notes</p>
+  </div>
+</header>
+
+<div class="notes-layout">
+
+<nav class="toc" id="toc" aria-label="Table of contents">
+  <p class="toc-title">Contents</p>
+  <ul>
+    <li><a href="#minerals-and-ores">Minerals, Ores &amp; Classification</a></li>
+    <li><a href="#steps-and-concentration">Steps in Metallurgy &amp; Concentration of Ores</a>
+      <ul>
+        <li><a href="#physical-concentration">Gravity, Magnetic &amp; Froth Flotation</a></li>
+        <li><a href="#chemical-leaching">Chemical Concentration: Leaching</a></li>
+      </ul>
+    </li>
+    <li><a href="#calcination-roasting">Conversion to Oxide: Calcination &amp; Roasting</a>
+      <ul>
+        <li><a href="#calcination-vs-roasting">Calcination vs Roasting</a></li>
+        <li><a href="#roasting-specific-metals">Roasting in Fe, Sn, Pb, Zn &amp; Cu Metallurgy</a></li>
+      </ul>
+    </li>
+    <li><a href="#thermodynamics-ellingham">Thermodynamics &amp; Ellingham Diagram</a></li>
+    <li><a href="#reduction-methods">Smelting &amp; Reduction Methods</a>
+      <ul>
+        <li><a href="#smelting-flux-slag">Smelting, Flux, Slag &amp; Self-Reduction</a></li>
+        <li><a href="#blast-furnace-iron">Blast Furnace in Iron Metallurgy</a></li>
+        <li><a href="#thermite-kroll-hydrogen">Thermite, Kroll/IMI &amp; Hydrogen Reduction</a></li>
+        <li><a href="#electrolytic-reduction-al">Electrolytic Reduction of Alumina</a></li>
+      </ul>
+    </li>
+    <li><a href="#refining-of-metals">Refining &amp; Purification of Metals</a>
+      <ul>
+        <li><a href="#electrorefining">Electrolytic Refining (Cu, Al, Ag, Pb, Zn)</a></li>
+        <li><a href="#vapour-phase-physical-refining">Vapour Phase, Liquation, Poling, Cupellation &amp; Zone Refining</a></li>
+      </ul>
+    </li>
+    <li><a href="#extraction-flowcharts">Complete Extraction &amp; Refining Flowcharts</a>
+      <ul>
+        <li><a href="#extraction-au-ag">Gold (\(\text{Au}\)) &amp; Silver (\(\text{Ag}\))</a></li>
+        <li><a href="#extraction-sn-zn">Tin (\(\text{Sn}\)) &amp; Zinc (\(\text{Zn}\))</a></li>
+        <li><a href="#extraction-cu-pb">Copper (\(\text{Cu}\)) &amp; Lead (\(\text{Pb}\))</a></li>
+        <li><a href="#extraction-fe-steel">Iron (\(\text{Fe}\)) &amp; Heat Treatment of Steel</a></li>
+      </ul>
+    </li>
+  </ul>
+</nav>
+
+<main class="notes-main">
+
+<!-- ===================== MINERALS & ORES ===================== -->
+<section class="topic">
+<h2 id="minerals-and-ores">Minerals, Ores &amp; Classification</h2>
+<div class="def-box"><span class="box-label">Definitions</span>
+<ul>
+<li><b>Minerals:</b> Naturally occurring chemical substances found in the earth's crust (mines) having a definite chemical composition.</li>
+<li><b>Ores:</b> Those minerals from which a metal can be extracted <b>economically and profitably</b>. Thus, <b>all ores are minerals, but all minerals are not ores</b>.</li>
+<li><b>Gangue / Matrix:</b> Unwanted earthy and siliceous impurities (such as sand, clay, \(\text{SiO}_2\), etc.) associated with the ore.</li>
+</ul></div>
+
+<p><b>Classification of Ores:</b></p>
+<ol>
+<li><b>Native Ores:</b> Ores in which metals occur in the free / uncombined state (i.e., \(0\) oxidation state) due to very low reactivity: <b>\(\text{Au, Ag, Pt, Hg, Cu}\)</b>.</li>
+<li><b>Combined Ores:</b> Ores in which metals occur in combined form as compounds (oxides, sulphides, carbonates, halides, sulphates):</li>
+</ol>
+
+<table class="compare">
+<tr><th>Ore Category</th><th>Important Ores &amp; Chemical Formulas</th></tr>
+<tr><td><b>Oxide Ores</b></td><td>
+  <ul>
+    <li><b>Haematite:</b> \(\text{Fe}_2\text{O}_3\); \(\quad\) <b>Magnetite:</b> \(\text{Fe}_3\text{O}_4\); \(\quad\) <b>Limonite:</b> \(\text{Fe}_2\text{O}_3\cdot 3\text{H}_2\text{O}\)</li>
+    <li><b>Bauxite:</b> \(\text{Al}_2\text{O}_3\cdot 2\text{H}_2\text{O}\); \(\quad\) <b>Corundum / Alumina:</b> \(\text{Al}_2\text{O}_3\)</li>
+    <li><b>Cuprite:</b> \(\text{Cu}_2\text{O}\); \(\quad\) <b>Zincite:</b> \(\text{ZnO}\); \(\quad\) <b>Tin stone / Cassiterite:</b> \(\text{SnO}_2\)</li>
+    <li><b>Pyrolusite:</b> \(\text{MnO}_2\); \(\quad\) <b>Rutile:</b> \(\text{TiO}_2\); \(\quad\) <b>Pitchblende:</b> \(\text{U}_3\text{O}_8\); \(\quad\) <b>Chromite:</b> \(\text{FeO}\cdot\text{Cr}_2\text{O}_3\)</li>
+  </ul>
+</td></tr>
+<tr><td><b>Sulphide Ores</b></td><td>
+  <ul>
+    <li><b>Iron pyrite (Fool's gold):</b> \(\text{FeS}_2\); \(\quad\) <b>Galena:</b> \(\text{PbS}\); \(\quad\) <b>Zinc blende (Sphalerite):</b> \(\text{ZnS}\)</li>
+    <li><b>Copper glance:</b> \(\text{Cu}_2\text{S}\); \(\quad\) <b>Chalcopyrite / Copper pyrite:</b> \(\text{CuFeS}_2\) (contains \(\text{Cu}^+\) and \(\text{Fe}^{3+}\))</li>
+    <li><b>Argentite / Silver glance:</b> \(\text{Ag}_2\text{S}\); \(\quad\) <b>Cinnabar:</b> \(\text{HgS}\); \(\quad\) <b>Millerite:</b> \(\text{NiS}\)</li>
+  </ul>
+</td></tr>
+<tr><td><b>Carbonate Ores</b></td><td>
+  <ul>
+    <li><b>Limestone:</b> \(\text{CaCO}_3\); \(\quad\) <b>Magnesite:</b> \(\text{MgCO}_3\); \(\quad\) <b>Dolomite:</b> \(\text{CaCO}_3\cdot\text{MgCO}_3\)</li>
+    <li><b>Siderite:</b> \(\text{FeCO}_3\); \(\quad\) <b>Calamine:</b> \(\text{ZnCO}_3\); \(\quad\) <b>Cerussite:</b> \(\text{PbCO}_3\); \(\quad\) <b>Witherite:</b> \(\text{BaCO}_3\)</li>
+    <li><b>Malachite (green):</b> \(\text{CuCO}_3\cdot\text{Cu(OH)}_2\); \(\quad\) <b>Azurite (blue):</b> \(2\text{CuCO}_3\cdot\text{Cu(OH)}_2\)</li>
+    <li><b>White lead:</b> \(2\text{PbCO}_3\cdot\text{Pb(OH)}_2\); \(\quad\) <b>Trona:</b> \(\text{Na}_2\text{CO}_3\cdot\text{NaHCO}_3\cdot 2\text{H}_2\text{O}\)</li>
+  </ul>
+</td></tr>
+<tr><td><b>Halide, Sulphate &amp; Phosphate Ores</b></td><td>
+  <ul>
+    <li><b>Horn silver:</b> \(\text{AgCl}\) (note: \(\text{AgNO}_3\) is <i>Lunar caustic</i>); \(\quad\) <b>Cryolite:</b> \(\text{Na}_3\text{AlF}_6\); \(\quad\) <b>Fluorspar:</b> \(\text{CaF}_2\)</li>
+    <li><b>Sylvine:</b> \(\text{KCl}\); \(\quad\) <b>Carnallite:</b> \(\text{KCl}\cdot\text{MgCl}_2\cdot 6\text{H}_2\text{O}\); \(\quad\) <b>Anglesite:</b> \(\text{PbSO}_4\)</li>
+    <li><b>Apatite Family:</b> \(3\text{Ca}_3(\text{PO}_4)_2\cdot\text{CaX}_2\) (\(\text{X} = \text{F}\) Fluorapatite, \(\text{Cl}\) Chlorapatite, \(\text{OH}\) Hydroxyapatite)</li>
+  </ul>
+</td></tr>
+</table>
+</section>
+
+<!-- ===================== STEPS & CONCENTRATION ===================== -->
+<section class="topic">
+<h2 id="steps-and-concentration">Steps in Metallurgy &amp; Concentration of Ores</h2>
+
+<figure class="fig">
+<svg viewBox="0 0 680 175" role="img" aria-label="Flowchart of general steps in metallurgy">
+  <rect x="10" y="20" width="75" height="36" class="s-box-hi"/><text x="34" y="42" class="s-txt" font-weight="bold">Ore</text>
+  <path d="M85 38 H108" class="s-line ar"/>
+  <rect x="108" y="15" width="110" height="46" class="s-box"/><text x="120" y="34" class="s-sm" font-weight="bold">Pulverisation</text><text x="116" y="50" class="s-sm">(Stamp / Ball mill)</text>
+  <path d="M218 38 H242" class="s-line ar"/>
+  <rect x="242" y="15" width="125" height="46" class="s-box-hi"/><text x="256" y="34" class="s-sm" font-weight="bold">Concentration</text><text x="252" y="50" class="s-sm">(Physical / Leaching)</text>
+  <path d="M367 38 H392" class="s-line ar"/>
+  <rect x="392" y="15" width="130" height="46" class="s-box"/><text x="404" y="34" class="s-sm" font-weight="bold">Conversion to Oxide</text><text x="404" y="50" class="s-sm">(Calcination/Roasting)</text>
+  <path d="M522 38 H546" class="s-line ar"/>
+  <rect x="546" y="15" width="124" height="46" class="s-box-ppt"/><text x="562" y="34" class="s-sm" font-weight="bold">Metal Oxide</text><text x="568" y="50" class="s-sm">(+ Impurities)</text>
+
+  <path d="M608 61 V88 H475 V105" class="s-line ar"/>
+  <rect x="395" y="105" width="155" height="48" class="s-box-hi"/><text x="408" y="124" class="s-sm" font-weight="bold">Smelting &amp; Reduction</text><text x="405" y="141" class="s-sm">(C, Al, Self, Electrolysis)</text>
+  <path d="M395 129 H360" class="s-line ar"/>
+  <rect x="245" y="108" width="115" height="42" class="s-box"/><text x="262" y="133" class="s-sm" font-weight="bold">Impure Metal</text>
+  <path d="M245 129 H210" class="s-line ar"/>
+  <rect x="105" y="108" width="105" height="42" class="s-box-hi"/><text x="132" y="133" class="s-sm" font-weight="bold">Refining</text>
+  <path d="M105 129 H82" class="s-line ar"/>
+  <rect x="10" y="108" width="72" height="42" class="s-box-ppt"/><text x="20" y="133" class="s-sm" font-weight="bold">Pure Metal</text>
+</svg>
+<figcaption>Complete sequence of steps involved in metallurgical extraction.</figcaption>
+</figure>
+
+<h3 id="physical-concentration">1. Physical Concentration (Dressing / Benefaction)</h3>
+<ol>
+<li><b>Gravity Separation (Levigation / Hydraulic Washing / Wilfley Table):</b>
+  <ul>
+    <li>Based on the <b>difference in specific gravity (density)</b> between heavy ore particles and lighter earthy gangue particles.</li>
+    <li>Used generally for <b>oxide ores</b> (\(\text{Fe}_2\text{O}_3, \text{SnO}_2\)) and <b>carbonate ores</b>.</li>
+  </ul>
+</li>
+<li><b>Magnetic Separation:</b>
+  <ul>
+    <li>Used when either the ore or the gangue is magnetic while the other is non-magnetic.</li>
+    <li><b>Examples:</b>
+      <ul>
+        <li>Magnetic ore + non-magnetic gangue: Chromite (\(\text{FeO}\cdot\text{Cr}_2\text{O}_3\)), Magnetite (\(\text{Fe}_3\text{O}_4\)), Pyrolusite (\(\text{MnO}_2\)) separated from siliceous gangue.</li>
+        <li>Non-magnetic ore + magnetic gangue: <b>Cassiterite (\(\text{SnO}_2\), non-magnetic)</b> separated from magnetic <b>Wolframite (\(\text{FeWO}_4 + \text{MnWO}_4\))</b> impurities!</li>
+      </ul>
+    </li>
+  </ul>
+</li>
+<li><b>Froth Flotation Process:</b>
+  <ul>
+    <li>Used <b>exclusively for sulphide ores</b> (except \(\text{Ag}_2\text{S}\), which is concentrated by cyanide leaching), based on preferential wetting: sulphide ore particles are preferentially wetted by oil (become hydrophobic/aerophilic) and rise with air bubbles, whereas gangue particles are wetted by water (hydrophilic) and settle at the bottom.</li>
+    <li><b>Components Added:</b>
+      <ul>
+        <li><b>Frother:</b> <b>Pine oil</b> or <b>Eucalyptus oil</b> (lowers surface tension of air–water interface and produces froth).</li>
+        <li><b>Collector:</b> <b>Sodium ethyl xanthate</b> or potassium ethyl xanthate (adsorbs onto ore particles via its polar head and makes them water-repellent via its non-polar hydrocarbon tail).</li>
+        <li><b>Froth Stabiliser:</b> <b>Aniline</b> or <b>Cresol</b> (stabilises the froth and increases bubble lifetime).</li>
+        <li><b>Depressant:</b> Used when a mixture of two sulphide ores is present (e.g., \(\text{PbS} + \text{ZnS}\)). Adding <b>\(\text{NaCN}\)</b> selectively prevents \(\text{ZnS}\) from forming froth by forming a soluble surface complex \(\text{Na}_2[\text{Zn(CN)}_4]\), allowing \(\text{PbS}\) to come into the froth alone.</li>
+        <li><b>Activator:</b> Adding <b>\(\text{CuSO}_4\)</b> reactivates the depressed \(\text{ZnS}\) so it can be floated in the next stage.</li>
+      </ul>
+    </li>
+  </ul>
+</li>
+</ol>
+
+<figure class="fig">
+<svg viewBox="0 0 640 190" role="img" aria-label="Magnetic separation and Froth flotation diagrams">
+  <!-- Magnetic Separation -->
+  <text x="70" y="18" class="s-txt" font-weight="bold">1. Magnetic Separation</text>
+  <circle cx="75" cy="95" r="24" class="s-box"/>
+  <circle cx="215" cy="95" r="24" style="fill:#fdeeee;stroke:#d64545;stroke-width:2"/>
+  <text x="193" y="99" class="s-sm" font-weight="bold" fill="var(--c-pos)">Magnet</text>
+  <line x1="75" y1="71" x2="215" y2="71" class="s-line"/>
+  <line x1="75" y1="119" x2="215" y2="119" class="s-line"/>
+  <polygon points="55,32 85,32 75,65 65,65" class="s-box-hi"/>
+  <text x="15" y="45" class="s-sm">Powdered ore</text>
+  <!-- Falling streams -->
+  <path d="M239 98 Q 252 135 262 162" class="s-dash"/>
+  <path d="M218 119 Q 214 145 208 162" class="s-curve"/>
+  <text x="248" y="176" class="s-sm">Non-magnetic</text>
+  <text x="165" y="176" class="s-sm" font-weight="bold" fill="var(--c-pos)">Magnetic</text>
+
+  <line x1="330" y1="12" x2="330" y2="180" class="s-dash"/>
+
+  <!-- Froth Flotation -->
+  <text x="435" y="18" class="s-txt" font-weight="bold">2. Froth Flotation (Sulphide Ores)</text>
+  <rect x="380" y="55" width="180" height="105" class="s-box"/>
+  <rect x="381" y="75" width="178" height="84" class="s-liq"/>
+  <!-- Froth bubbles at top -->
+  <circle cx="400" cy="62" r="9" class="s-box-ppt"/><circle cx="420" cy="60" r="10" class="s-box-ppt"/>
+  <circle cx="442" cy="62" r="9" class="s-box-ppt"/><circle cx="465" cy="60" r="10" class="s-box-ppt"/>
+  <circle cx="488" cy="62" r="9" class="s-box-ppt"/><circle cx="512" cy="60" r="10" class="s-box-ppt"/>
+  <circle cx="536" cy="62" r="9" class="s-box-ppt"/>
+  <text x="565" y="65" class="s-sm" font-weight="bold" fill="#d98a00">Froth + Ore</text>
+  <!-- Air tube -->
+  <rect x="466" y="30" width="8" height="105" class="s-box"/>
+  <text x="480" y="38" class="s-sm">Air blast</text>
+  <text x="410" y="115" class="s-sm">Ore + Pine oil + Water</text>
+  <text x="435" y="152" class="s-sm" font-weight="bold">Gangue settled</text>
+</svg>
+<figcaption>Magnetic separation (left) and Froth flotation (right) for physical concentration of ores.</figcaption>
+</figure>
+
+<h3 id="chemical-leaching">2. Chemical Concentration: Leaching</h3>
+<p>In <b>leaching</b>, the powdered ore is dissolved selectively in a suitable chemical reagent while insoluble gangue is filtered off. Used mainly for <b>\(\text{Ag}, \text{Au}, \text{Al},\) and low-grade \(\text{Cu}\)</b>:</p>
+
+<ol>
+<li><b>MacArthur–Forrest Cyanide Process (for \(\text{Ag}\) and \(\text{Au}\)):</b>
+  <ul>
+    <li>The ore (\(\text{Ag}_2\text{S}\) or native \(\text{Au}/\text{Ag}\)) is leached with dilute \(\text{NaCN}\) (or \(\text{KCN}\)) solution in the presence of <b>air (\(\text{O}_2\))</b>, which acts as an oxidising agent to shift the reversible reaction forward:
+      \[ \text{Ag}_2\text{S} + 4\text{NaCN} \underset{\text{air}}{\overset{\text{O}_2}{\rightleftharpoons}} 2\text{Na}[\text{Ag(CN)}_2] \text{ (soluble)} + \text{Na}_2\text{S} \xrightarrow{+\text{O}_2} \text{Na}_2\text{SO}_4 \]
+      \[ 4\text{Au} + 8\text{NaCN} + 2\text{H}_2\text{O} + \text{O}_2 \longrightarrow 4\text{Na}[\text{Au(CN)}_2] + 4\text{NaOH} \]</li>
+    <li>The metal is then recovered by displacement with a more electropositive metal (<b>\(\text{Zn}\) dust</b>):
+      \[ 2\text{Na}[\text{Ag(CN)}_2] + \text{Zn} \longrightarrow \text{Na}_2[\text{Zn(CN)}_4] + 2\text{Ag}\downarrow \]</li>
+  </ul>
+</li>
+<li><b>Leaching of Bauxite (\(\text{Al}_2\text{O}_3\cdot 2\text{H}_2\text{O}\)) to Pure Alumina (\(\text{Al}_2\text{O}_3\)):</b>
+  <ul>
+    <li><b>(a) Bayer's Process (for Red Bauxite — \(\text{Fe}_2\text{O}_3\) is major impurity, \(\text{SiO}_2\) minor):</b>
+      \[ \text{Al}_2\text{O}_3\cdot 2\text{H}_2\text{O} + 2\text{NaOH} \xrightarrow{150\text{–}200^\circ\text{C},\ 35\text{ atm}} 2\text{NaAlO}_2 \text{ (or }\text{Na}[\text{Al(OH)}_4]\text{)} + 3\text{H}_2\text{O} \]
+      \(\text{Fe}_2\text{O}_3\) remains insoluble (red mud) and is filtered out; \(\text{SiO}_2\) dissolves as \(\text{Na}_2\text{SiO}_3\). On dilution and seeding with freshly prepared \(\text{Al(OH)}_3\) (or passing \(\text{CO}_2\)), \(\text{Al(OH)}_3\downarrow\) precipitates out (leaving \(\text{Na}_2\text{SiO}_3\) in solution):
+      \[ \text{Na}[\text{Al(OH)}_4] \xrightarrow{\text{dilution / CO}_2} \mathbf{\text{Al(OH)}_3\downarrow} + \text{NaOH} \text{ (or }\text{NaHCO}_3\text{)} \xrightarrow{1100^\circ\text{C}} \mathbf{\text{Al}_2\text{O}_3 \text{ (pure alumina)}} + 3\text{H}_2\text{O} \]</li>
+    <li><b>(b) Hall's Process (for Red Bauxite):</b> Fuse bauxite with \(\text{Na}_2\text{CO}_3 \rightarrow 2\text{NaAlO}_2 + \text{CO}_2\uparrow\), extract with water, filter \(\text{Fe}_2\text{O}_3\), pass \(\text{CO}_2\) at \(50\text{–}60^\circ\text{C} \rightarrow \text{Al(OH)}_3\downarrow + \text{Na}_2\text{CO}_3\), then ignite to \(\text{Al}_2\text{O}_3\).</li>
+    <li><b>(c) Serpeck's Process (for White Bauxite — \(\text{SiO}_2\) is major impurity):</b>
+      \[ \text{Al}_2\text{O}_3 + 3\text{C} + \text{N}_2 \xrightarrow{1800^\circ\text{C}} 2\text{AlN} + 3\text{CO}\uparrow, \qquad \text{SiO}_2 + 2\text{C} \xrightarrow{1800^\circ\text{C}} \text{Si}\uparrow \text{ (volatilises)} + 2\text{CO}\uparrow \]
+      \[ \text{AlN} + 3\text{H}_2\text{O} \longrightarrow \mathbf{\text{Al(OH)}_3\downarrow} + \text{NH}_3\uparrow \xrightarrow{\Delta} \mathbf{\text{Al}_2\text{O}_3} \]</li>
+  </ul>
+</li>
+</ol>
+</section>
+
+<!-- ===================== CALCINATION & ROASTING ===================== -->
+<section class="topic">
+<h2 id="calcination-roasting">Conversion to Oxide: Calcination &amp; Roasting</h2>
+<p><b>Why are sulphide ores converted into oxides before reduction?</b> Because reduction of a metal oxide with Carbon is thermodynamically much more favourable (\(\Delta G^\circ\) of \(\text{CO}/\text{CO}_2\) formation is strongly negative) than reduction of a metal sulphide with Carbon (\(\Delta G^\circ\) of \(\text{CS}_2\) formation is not favourable).</p>
+
+<h3 id="calcination-vs-roasting">1. Calcination vs Roasting</h3>
+<table class="compare">
+<tr><th>Property</th><th>Calcination</th><th>Roasting</th></tr>
+<tr><td><b>Condition</b></td><td>Heating concentrated ore below its melting point in the <b>absence or limited supply of air</b>.</td><td>Heating concentrated ore below its fusion temperature in the <b>excess supply of air (\(\text{O}_2\))</b>.</td></tr>
+<tr><td><b>Type of Ores</b></td><td>Mainly <b>carbonate</b> and <b>hydrated oxide</b> ores.</td><td>Mainly <b>sulphide ores</b> (and lower oxides).</td></tr>
+<tr><td><b>Chemical Change</b></td><td><b>Thermal decomposition</b> takes place; moisture &amp; \(\text{CO}_2\) are expelled.</td><td><b>Oxidation</b> takes place; \(\text{S}, \text{As}, \text{Sb}\) impurities are removed as volatile oxides (\(\text{SO}_2, \text{As}_2\text{O}_3, \text{Sb}_2\text{O}_3\)).</td></tr>
+<tr><td><b>Physical Effect</b></td><td colspan="2">In both processes, the ore becomes <b>porous, anhydrous, and its surface area increases</b>, making subsequent reduction easier.</td></tr>
+<tr><td><b>Reactions</b></td><td>\(\text{ZnCO}_3 \xrightarrow{\Delta} \text{ZnO} + \text{CO}_2\uparrow\)<br>\(\text{MgCO}_3 \xrightarrow{\Delta} \text{MgO} + \text{CO}_2\uparrow\)<br>\(\text{CaCO}_3\cdot\text{MgCO}_3 \xrightarrow{\Delta} \text{CaO} + \text{MgO} + 2\text{CO}_2\uparrow\)<br>\(\text{Al}_2\text{O}_3\cdot 2\text{H}_2\text{O} \xrightarrow{\Delta} \text{Al}_2\text{O}_3 + 2\text{H}_2\text{O}\uparrow\)<br>\(\text{Fe}_2\text{O}_3\cdot 3\text{H}_2\text{O} \xrightarrow{\Delta} \text{Fe}_2\text{O}_3 + 3\text{H}_2\text{O}\uparrow\)<br>\(\text{CuCO}_3\cdot\text{Cu(OH)}_2 \xrightarrow{\Delta} 2\text{CuO} + \text{CO}_2\uparrow + \text{H}_2\text{O}\uparrow\)</td><td>\(2\text{MS} + 3\text{O}_2 \xrightarrow{\Delta} 2\text{MO} \text{ (major)} + 2\text{SO}_2\uparrow\)<br>\(\text{MS} + 2\text{O}_2 \xrightarrow{\Delta} \text{MSO}_4 \text{ (minor)}\)<br>\(\text{S}_8 + 8\text{O}_2 \rightarrow 8\text{SO}_2\uparrow\)<br>\(4\text{As} + 3\text{O}_2 \rightarrow 2\text{As}_2\text{O}_3\uparrow\)<br>\(4\text{Sb} + 3\text{O}_2 \rightarrow 2\text{Sb}_2\text{O}_3\uparrow\)</td></tr>
+</table>
+
+<h3 id="roasting-specific-metals">2. Roasting in Specific Metal Extractions (Fe, Sn, Pb, Zn, Cu)</h3>
+<ul>
+<li><b>Iron (\(\text{Fe}\)) Metallurgy (Reverberatory Furnace):</b> Hydrated ore loses water, and any \(\text{FeO}\) present is oxidised to \(\text{Fe}_2\text{O}_3\) (\(4\text{FeO} + \text{O}_2 \rightarrow 2\text{Fe}_2\text{O}_3\)) so that \(\text{FeO}\) does not react with \(\text{SiO}_2\) during smelting to form fusible \(\text{FeSiO}_3\) slag (which would cause loss of iron).</li>
+<li><b>Tin (\(\text{Sn}\)) Metallurgy:</b> Cassiterite (\(\text{SnO}_2\), unaffected by \(\text{O}_2\)) contains \(\text{Cu}_2\text{S}\) and \(\text{FeS}\) impurities, which roast to water-soluble \(\text{CuSO}_4\) and \(\text{FeSO}_4\) and are washed away with hot water.</li>
+<li><b>Lead (\(\text{Pb}\)) &amp; Zinc (\(\text{Zn}\)) Metallurgy:</b>
+  <ul>
+    <li>\(2\text{PbS} + 3\text{O}_2 \rightarrow 2\text{PbO} \text{ (major)} + 2\text{SO}_2\uparrow\); \(\quad \text{PbS} + 2\text{O}_2 \rightarrow \text{PbSO}_4 \text{ (minor)}\).</li>
+    <li>\(2\text{ZnS} + 3\text{O}_2 \rightarrow 2\text{ZnO} \text{ (major)} + 2\text{SO}_2\uparrow\); \(\quad \text{ZnS} + 2\text{O}_2 \rightarrow \text{ZnSO}_4 \text{ (minor)}\).</li>
+  </ul>
+</li>
+<li><b>Copper (\(\text{Cu}\)) Metallurgy (Partial Roasting in Reverberatory Furnace):</b>
+  \[ 2\text{CuFeS}_2 + \text{O}_2 \longrightarrow \text{Cu}_2\text{S} + 2\text{FeS} + \text{SO}_2\uparrow \]
+  Partial oxidation converts some \(\text{Cu}_2\text{S} \rightarrow \text{Cu}_2\text{O}\) and \(\text{FeS} \rightarrow \text{FeO}\). The molten mixture of <b>\(98\%\ \text{Cu}_2\text{S} + 2\%\ \text{FeS}\)</b> collected at the base is called <b>Copper Matte</b>.</li>
+</ul>
+</section>
+
+<!-- ===================== THERMODYNAMICS & ELLINGHAM DIAGRAM ===================== -->
+<section class="topic">
+<h2 id="thermodynamics-ellingham">Thermodynamics &amp; Ellingham Diagram</h2>
+<p>An <b>Ellingham diagram</b> is a plot of standard Gibbs free energy of formation (\(\Delta G^\circ\)) of metal oxides (per mole of \(\text{O}_2\) consumed) versus absolute temperature (\(T\)):</p>
+<div class="formula-box"><span class="box-label">Ellingham Equation: \(\Delta G^\circ = \Delta H^\circ - T\Delta S^\circ\)</span>
+\[ x\text{M}(s) + \tfrac{y}{2}\text{O}_2(g) \longrightarrow \text{M}_x\text{O}_y(s) \]
+<ul>
+<li>Comparing with \(y = c + mx\): Intercept \(c = \Delta H^\circ\) (negative, exothermic), and slope \(m = -\Delta S^\circ\).</li>
+<li>Because gaseous \(\text{O}_2\) is consumed to form a solid oxide, \(\Delta S^\circ < 0 \implies\) <b>slope \(m = -\Delta S^\circ\) is positive</b> (all metal oxide lines slope upwards with increasing \(T\)).</li>
+<li>Whenever a phase change (melting or boiling of metal/oxide) occurs, \(\Delta S^\circ\) becomes even more negative and the line shows an <b>upward bend / kink</b> (e.g., \(\text{MgO}\) bends sharply upward at \(1120^\circ\text{C}\), the boiling point of Mg).</li>
+<li><b>Core Principle:</b> A metal \(\text{M}_1\) whose \(\Delta G^\circ\) line lies <b>lower</b> on the Ellingham diagram can reduce the oxide of a metal \(\text{M}_2\) whose line lies <b>above</b> it (since \(\Delta G^\circ_{\text{net}} < 0\)).</li>
+</ul></div>
+
+<figure class="fig">
+<svg viewBox="0 0 640 270" role="img" aria-label="Ellingham diagram showing Delta G versus Temperature for metal oxides and carbon">
+  <!-- Axes -->
+  <line x1="65" y1="25" x2="65" y2="245" class="s-axis"/>
+  <line x1="65" y1="35" x2="610" y2="35" class="s-axis ar"/>
+  <text x="15" y="38" class="s-sm" font-weight="bold">0 kJ</text>
+  <text x="10" y="85" class="s-sm">−300</text>
+  <text x="10" y="135" class="s-sm">−600</text>
+  <text x="10" y="185" class="s-sm">−900</text>
+  <text x="5" y="235" class="s-sm">−1200</text>
+  <text x="12" y="18" class="s-txt" font-weight="bold">ΔG°</text>
+  <text x="595" y="52" class="s-txt" font-weight="bold">T (°C)</text>
+
+  <!-- Ag2O and HgO crossing 0 -->
+  <line x1="65" y1="55" x2="135" y2="18" class="s-thin"/><text x="138" y="24" class="s-sm">Ag₂O (300°C)</text>
+  <line x1="65" y1="75" x2="215" y2="22" class="s-thin"/><text x="218" y="28" class="s-sm">HgO (400°C)</text>
+
+  <!-- FeO and ZnO -->
+  <line x1="65" y1="115" x2="365" y2="62" class="s-line"/><text x="275" y="68" class="s-sm" font-weight="bold">FeO</text>
+  <line x1="65" y1="142" x2="320" y2="95" class="s-line"/><polyline points="320,95 415,45" class="s-line"/><text x="265" y="114" class="s-sm" font-weight="bold">ZnO</text>
+
+  <!-- Al2O3 and MgO -->
+  <line x1="65" y1="195" x2="540" y2="115" class="s-curve"/><text x="415" y="128" class="s-sm" font-weight="bold" fill="var(--c-accent)">Al₂O₃</text>
+  <polyline points="65,218 395,165 485,82" class="s-line"/><text x="240" y="198" class="s-sm" font-weight="bold">MgO</text>
+
+  <!-- Three Carbon lines -->
+  <line x1="65" y1="98" x2="585" y2="98" class="s-thin" style="stroke:#2e9b57"/><text x="490" y="92" class="s-sm" fill="#2e9b57">C + O₂ → CO₂ (horizontal)</text>
+  <line x1="65" y1="84" x2="585" y2="175" class="s-wire"/><text x="470" y="172" class="s-sm" font-weight="bold" fill="var(--c-pos)">2C + O₂ → 2CO (downward)</text>
+  <line x1="65" y1="125" x2="435" y2="68" class="s-dash"/><text x="115" y="126" class="s-sm">2CO + O₂ → 2CO₂</text>
+
+  <!-- 710 C intersection -->
+  <line x1="210" y1="35" x2="210" y2="108" class="s-dash"/>
+  <circle cx="210" cy="108" r="4" class="s-pos"/>
+  <text x="180" y="255" class="s-sm" font-weight="bold" fill="var(--c-pos)">710°C (C/CO crossover)</text>
+  <line x1="432" y1="35" x2="432" y2="132" class="s-dash"/>
+  <text x="405" y="255" class="s-sm" font-weight="bold">~1350°C (MgO/Al₂O₃)</text>
+</svg>
+<figcaption>Ellingham diagram showing the three carbon oxidation lines, 710°C crossover, and MgO/Al₂O₃ intersection.</figcaption>
+</figure>
+
+<p><b>The Three Carbon Lines &amp; The \(710^\circ\text{C}\) Rule (Crucial for JEE):</b></p>
+<ol>
+<li>\(\text{C}(s) + \text{O}_2(g) \longrightarrow \text{CO}_2(g)\): \(\Delta n_g = 0 \implies \Delta S^\circ \approx 0 \implies\) <b>Nearly horizontal line</b>.</li>
+<li>\(2\text{C}(s) + \text{O}_2(g) \longrightarrow 2\text{CO}(g)\): \(\Delta n_g = +1 \implies \Delta S^\circ > 0 \implies\) <b>Downward sloping line</b> (as \(T\) increases, \(\text{CO}\) becomes more stable, making Carbon a universal reducing agent at very high temperatures!).</li>
+<li>\(2\text{CO}(g) + \text{O}_2(g) \longrightarrow 2\text{CO}_2(g)\): \(\Delta n_g = -1 \implies \Delta S^\circ < 0 \implies\) <b>Upward sloping line</b>.</li>
+</ol>
+<ul>
+<li>All three lines intersect at <b>\(710^\circ\text{C}\) (\(983\text{ K}\))</b>:
+  <ul>
+    <li><b>Below \(710^\circ\text{C}\):</b> \(\text{CO} \rightarrow \text{CO}_2\) lies lower than \(\text{C} \rightarrow \text{CO} \implies\) <b>\(\text{CO}\) is a better reducing agent than \(\text{C}\)</b> (e.g., in upper zone of blast furnace: \(\text{FeO} + \text{CO} \rightarrow \text{Fe} + \text{CO}_2\)).</li>
+    <li><b>Above \(710^\circ\text{C}\):</b> \(\text{C} \rightarrow \text{CO}\) lies lower than \(\text{CO} \rightarrow \text{CO}_2 \implies\) <b>\(\text{C}\) (coke) is a better reducing agent than \(\text{CO}\)</b> (e.g., \(\text{ZnO} + \text{C} \xrightarrow{>1000^\circ\text{C}} \text{Zn} + \text{CO}\uparrow\); note \(\text{ZnO}\) is NOT reduced by \(\text{CO}\)).</li>
+  </ul>
+</li>
+<li><b>\(\text{MgO}\) vs \(\text{Al}_2\text{O}_3\) Crossover (\(\sim 1350^\circ\text{C}\)):</b> Below \(1350^\circ\text{C}\), \(\text{Mg}\) can reduce \(\text{Al}_2\text{O}_3\) (\(3\text{Mg} + \text{Al}_2\text{O}_3 \rightarrow 3\text{MgO} + 2\text{Al}\)); above \(1350^\circ\text{C}\), \(\text{Al}\) can reduce \(\text{MgO}\) (\(2\text{Al} + 3\text{MgO} \rightarrow \text{Al}_2\text{O}_3 + 3\text{Mg}\)).</li>
+<li><b>Thermal Decomposition of \(\text{Ag}_2\text{O}\) and \(\text{HgO}\):</b> Their lines cross \(\Delta G^\circ = 0\) at \(300^\circ\text{C}\) and \(400^\circ\text{C}\) respectively, so they decompose on simple heating without any reducing agent.</li>
+</ul>
+</section>
+<!-- ===================== REDUCTION METHODS ===================== -->
+<section class="topic">
+<h2 id="reduction-methods">Smelting &amp; Reduction Methods</h2>
+
+<h3 id="smelting-flux-slag">1. Smelting, Flux, Slag &amp; Self-Reduction</h3>
+<div class="def-box"><span class="box-label">Smelting, Flux &amp; Slag</span>
+<ul>
+<li><b>Smelting:</b> Extraction of a metal in the molten state by heating the roasted/calcined ore with a suitable reducing agent (coke, \(\text{CO}\)) and a <b>flux</b> above its melting point.</li>
+<li><b>Flux:</b> A foreign substance added during smelting that reacts with infusible earthy impurities (gangue) to form a low-melting, fusible mass called <b>Slag</b> (\(\text{Flux} + \text{Impurities} \longrightarrow \text{Slag}\)).
+  <ul>
+    <li><b>Acidic Flux</b> (used to remove basic impurities like \(\text{FeO}, \text{CaO}\)): \(\text{SiO}_2, \text{P}_4\text{O}_{10}, \text{Na}_2\text{B}_4\text{O}_7\) (borax). E.g., \(\text{FeO} + \text{SiO}_2 \rightarrow \text{FeSiO}_3\) (slag in Cu/Pb metallurgy).</li>
+    <li><b>Basic Flux</b> (used to remove acidic impurities like \(\text{SiO}_2\)): \(\text{CaO}, \text{MgO}, \text{CaCO}_3, \text{MgCO}_3, \text{FeO}\). E.g., \(\text{CaO} + \text{SiO}_2 \rightarrow \text{CaSiO}_3\) (slag in Fe metallurgy).</li>
+    <li><b>Neutral Flux</b> (used in electrometallurgy to lower MP and increase conductivity): \(\text{CaF}_2, \text{Na}_3\text{AlF}_6, \text{KCl}\).</li>
+  </ul>
+</li>
+<li><b>Properties of Slag:</b> Lower melting point than metal, lower density than molten metal (floats on top as a separate immiscible layer), and prevents re-oxidation of the molten metal.</li>
+</ul></div>
+
+<p><b>Self-Reduction / Auto-Reduction (No External Reducing Agent Required):</b> Shown by sulphide ores of less electropositive metals (<b>\(\text{Cu}, \text{Pb}, \text{Hg}\)</b>), where partial roasting produces oxide/sulphate which then reduces the remaining sulphide:</p>
+<ul>
+<li><b>Copper (Bessemer Converter):</b>
+  <br>Step 1 (Slag removal): \(2\text{FeS} + 3\text{O}_2 \rightarrow 2\text{FeO} + 2\text{SO}_2\uparrow\); \(\quad \text{FeO} + \text{SiO}_2 \text{ (acidic flux)} \rightarrow \text{FeSiO}_3\downarrow \text{ (slag)}\).
+  <br>Step 2 (Self-reduction): \(2\text{Cu}_2\text{S} + 3\text{O}_2 \rightarrow 2\text{Cu}_2\text{O} + 2\text{SO}_2\uparrow\); \(\quad \mathbf{\text{Cu}_2\text{S} + 2\text{Cu}_2\text{O} \longrightarrow 6\text{Cu} + \text{SO}_2\uparrow}\).
+  <br><i>(As molten copper solidifies, dissolved \(\text{SO}_2\) escapes leaving blisters on the surface — hence called <b>Blister Copper</b>, \(\sim 98\text{–}99\%\) pure).</i></li>
+<li><b>Lead (Reverberatory Furnace):</b>
+  <br>\(2\text{PbS} + 3\text{O}_2 \rightarrow 2\text{PbO} + 2\text{SO}_2\uparrow\); \(\quad \text{PbS} + 2\text{O}_2 \rightarrow \text{PbSO}_4\); \(\quad \mathbf{\text{PbS} + 2\text{PbO} \longrightarrow 3\text{Pb} + \text{SO}_2\uparrow}\); \(\quad \mathbf{\text{PbS} + \text{PbSO}_4 \longrightarrow 2\text{Pb} + 2\text{SO}_2\uparrow}\).</li>
+<li><b>Mercury:</b> \(2\text{HgS} + 3\text{O}_2 \rightarrow 2\text{HgO} + 2\text{SO}_2\uparrow\); \(\quad \mathbf{\text{HgS} + 2\text{HgO} \longrightarrow 3\text{Hg} + \text{SO}_2\uparrow}\).</li>
+</ul>
+
+<h3 id="blast-furnace-iron">2. Smelting in Iron Metallurgy: Blast Furnace</h3>
+<p>Roasted iron ore (\(\text{Fe}_2\text{O}_3\)), limestone (\(\text{CaCO}_3\), flux), and coke (\(\text{C}\), fuel + reducing agent) are fed from the top of the blast furnace, while a blast of preheated air/oxygen is blown from the bottom. Note: Magnesite (\(\text{MgO}\)) is used as refractory lining in furnaces, whereas graphite lining is used in the slag zone.</p>
+
+<figure class="fig">
+<svg viewBox="0 0 660 315" role="img" aria-label="Blast furnace diagram with temperature zones and reactions">
+  <!-- Furnace body -->
+  <polygon points="240,45 290,45 320,220 295,275 235,275 210,220" class="s-box"/>
+  <!-- Top hopper -->
+  <polygon points="230,22 300,22 280,45 250,45" class="s-box-hi"/>
+  <text x="15" y="25" class="s-sm" font-weight="bold">Charge: Ore (Fe₂O₃) + Limestone (CaCO₃) + Coke (C)</text>
+  <!-- Exhaust outlets -->
+  <line x1="292" y1="62" x2="345" y2="48" class="s-line ar"/>
+  <text x="352" y="52" class="s-sm" font-weight="bold">Exhaust gases (CO, CO₂, N₂)</text>
+
+  <!-- Temperature Zones inside -->
+  <text x="248" y="82" class="s-sm" font-weight="bold" fill="var(--c-accent)">700 K</text>
+  <text x="248" y="114" class="s-sm" font-weight="bold" fill="var(--c-accent)">875 K</text>
+  <text x="245" y="146" class="s-sm" font-weight="bold" fill="var(--c-accent)">1070 K</text>
+  <text x="245" y="178" class="s-sm" font-weight="bold" fill="var(--c-pos)">1270 K</text>
+  <text x="245" y="210" class="s-sm" font-weight="bold" fill="var(--c-pos)">1570 K</text>
+  <text x="245" y="242" class="s-sm" font-weight="bold" fill="var(--c-pos)">2170 K</text>
+
+  <!-- Right side reactions -->
+  <text x="330" y="85" class="s-sm"><b>Zone of Reduction (500–800 K):</b></text>
+  <text x="330" y="101" class="s-sm">3Fe₂O₃ + CO → 2Fe₃O₄ + CO₂</text>
+  <text x="330" y="117" class="s-sm">Fe₃O₄ + 4CO → 3Fe + 4CO₂ (Spongy iron)</text>
+  <text x="330" y="133" class="s-sm">Fe₂O₃ + CO → 2FeO + CO₂</text>
+
+  <text x="330" y="162" class="s-sm"><b>Higher Temp Zone (900–1500 K):</b></text>
+  <text x="330" y="178" class="s-sm">FeO + CO → Fe + CO₂;  C + CO₂ → 2CO</text>
+  <text x="330" y="194" class="s-sm">FeO + C → Fe + CO (direct reduction)</text>
+
+  <text x="330" y="226" class="s-sm"><b>Zone of Combustion (~2170 K):</b></text>
+  <text x="330" y="242" class="s-sm">C + O₂ → CO₂ + Heat</text>
+
+  <!-- Left side slag reactions -->
+  <text x="15" y="135" class="s-sm"><b>Zone of Slag Formation:</b></text>
+  <text x="15" y="152" class="s-sm">CaCO₃ → CaO + CO₂↑</text>
+  <text x="15" y="168" class="s-sm">CaO + SiO₂ → CaSiO₃ (Slag)</text>
+  <text x="15" y="198" class="s-sm"><b>Zone of Fusion (1200–1400°C):</b></text>
+  <text x="15" y="214" class="s-sm">Iron melts &amp; dissolves C, Si, P, Mn</text>
+
+  <!-- Hot air blast -->
+  <path d="M175 258 L222 246" class="s-line arr"/>
+  <path d="M355 258 L308 246" class="s-line arr"/>
+  <text x="85" y="264" class="s-sm" font-weight="bold" fill="var(--c-pos)">Hot air + O₂ blast</text>
+
+  <!-- Bottom molten layers -->
+  <rect x="235" y="255" width="60" height="10" class="s-box-ppt"/>
+  <rect x="235" y="265" width="60" height="10" class="s-box-hi"/>
+  <path d="M235 260 L195 288" class="s-line ar"/><text x="130" y="302" class="s-sm" font-weight="bold">Molten Slag (CaSiO₃)</text>
+  <path d="M295 270 L335 288" class="s-line ar"/><text x="342" y="302" class="s-sm" font-weight="bold">Molten Pig Iron (~4% C)</text>
+</svg>
+<figcaption>Blast furnace temperature zones and chemical reactions in Iron extraction (CO is the main RA in Fe metallurgy).</figcaption>
+</figure>
+
+<p><i>Note:</i> In Thomas converter (basic Bessemer process for phosphorus-rich iron), \(\text{CaO}\) reacts with \(\text{P}_4\text{O}_{10}\) to form <b>Thomas Slag \(\text{Ca}_3(\text{PO}_4)_2\)</b>, which is used as a phosphatic fertiliser.</p>
+
+<h3 id="thermite-kroll-hydrogen">3. Goldschmidt Thermite, Kroll/IMI &amp; Hydrogen Reduction</h3>
+<ul>
+<li><b>Goldschmidt Aluminothermic (Thermite) Process:</b>
+  <ul>
+    <li>Used for high-melting metal oxides whose reduction with Carbon forms unwanted metal carbides (<b>\(\text{Cr}_2\text{O}_3, \text{Mn}_3\text{O}_4, \text{TiO}_2, \text{B}_2\text{O}_3\)</b>):
+      \[ \text{Cr}_2\text{O}_3 + 2\text{Al} \xrightarrow{\Delta} 2\text{Cr} + \text{Al}_2\text{O}_3, \qquad 3\text{Mn}_3\text{O}_4 + 8\text{Al} \xrightarrow{\Delta} 9\text{Mn} + 4\text{Al}_2\text{O}_3 \]</li>
+    <li><b>Ignition Mixture:</b> \(\text{BaO}_2 + \text{Mg}\) powder (or \(\text{KClO}_3 + \text{Mg}\) ribbon) is used to ignite the thermite mixture and supply activation energy (\(\text{BaO}_2 \rightarrow \text{BaO} + \tfrac{1}{2}\text{O}_2\)).</li>
+    <li><b>Thermite Welding:</b> A \(3:1\) mixture of \(\text{Fe}_2\text{O}_3 + \text{Al}\) powder produces molten iron (\(T > 1500^\circ\text{C}\)) used for welding broken railway tracks and machine parts (\(\text{Fe}_2\text{O}_3\) is not commercially extracted by thermite reduction because \(\text{Al}\) is costlier than \(\text{Fe}\)).</li>
+  </ul>
+</li>
+<li><b>Reduction by Active Metals (\(\text{Mg}\) / \(\text{Na}\)):</b>
+  <ul>
+    <li><b>Kroll Process:</b> \(\text{TiCl}_4 + 2\text{Mg} \xrightarrow{1100\text{ K},\ \text{Ar}} \text{Ti} + 2\text{MgCl}_2\).</li>
+    <li><b>IMI Process:</b> \(\text{TiCl}_4 + 4\text{Na} \xrightarrow{\text{Ar}} \text{Ti} + 4\text{NaCl}\) (also \(\text{TiO}_2 + 4\text{Na} \rightarrow \text{Ti} + 2\text{Na}_2\text{O}\)).</li>
+  </ul>
+</li>
+<li><b>Reduction by \(\text{H}_2\) Gas:</b> Used only for specific heavy metal oxides like \(\text{WO}_3, \text{MoO}_3, \text{GeO}_2, \text{CoO}\) (\(\text{WO}_3 + 3\text{H}_2 \rightarrow \text{W} + 3\text{H}_2\text{O}\)).
+  <br><i>Why is \(\text{H}_2\) NOT commonly used as a reducing agent in metallurgy?</i> (1) The \(\text{H}_2 \rightarrow \text{H}_2\text{O}\) line lies high on the Ellingham diagram (above most metal oxides), (2) with active metals above hydrogen, \(\text{H}_2\) forms brittle <b>metal hydrides</b>, and (3) \(\text{H}_2\) is highly inflammable and reacts explosively with \(\text{O}_2\) at elevated temperatures.</li>
+</ul>
+
+<h3 id="electrolytic-reduction-al">4. Electrolytic Reduction of Alumina (Hall–Héroult Process)</h3>
+<p>Highly electropositive metals (\(s\)-block metals and \(\text{Al}\)) are extracted by electrolysis of their fused salts (electrometallurgy).</p>
+<ul>
+<li><b>Electrolyte:</b> Purified \(\text{Al}_2\text{O}_3\) (\(20\%\)) dissolved in molten <b>Cryolite \(\text{Na}_3\text{AlF}_6\) (\(60\%\))</b> and <b>Fluorspar \(\text{CaF}_2\) (\(20\%\))</b> at \(\sim 900^\circ\text{C}\).</li>
+<li><b>Functions of Cryolite (\(\text{Na}_3\text{AlF}_6\)) and Fluorspar (\(\text{CaF}_2\)):</b>
+  <ol>
+    <li>Lower the high melting point of pure alumina from \(2050^\circ\text{C}\) down to \(\sim 900^\circ\text{C}\) (saving fuel cost).</li>
+    <li>Act as a solvent to dissolve \(\text{Al}_2\text{O}_3\) and dramatically <b>increase the electrical conductivity</b> of the melt.</li>
+  </ol>
+</li>
+<li><b>Electrodes &amp; Reactions:</b> Steel tank lined with carbon/graphite acts as <b>Cathode</b>; graphite rods dipped in melt act as <b>Anode</b> (covered with coke powder to prevent heat loss and burning):
+  <ul>
+    <li><b>Cathode:</b> \(\text{Al}^{3+} + 3e^- \longrightarrow \text{Al}(l)\) (molten Al collects at bottom).</li>
+    <li><b>Anode:</b> \(2\text{O}^{2-} \longrightarrow \text{O}_2\uparrow + 4e^-\); liberated \(\text{O}_2\) reacts with graphite anode (\(\text{C} + \text{O}_2 \rightarrow \text{CO}_2\uparrow\), \(2\text{C} + \text{O}_2 \rightarrow 2\text{CO}\uparrow\)), corroding the anode so it must be replaced periodically (<b>\(0.5\text{ kg}\) of graphite anode is consumed per \(\text{kg}\) of \(\text{Al}\) produced</b>).</li>
+  </ul>
+</li>
+<li><i>NCERT Fact:</i> \(\text{BeF}_2\) is not added because it is toxic/impure; anhydrous \(\text{AlCl}_3\) or \(\text{Al(NO}_3)_3\) cannot be used because \(\text{AlCl}_3\) is covalent and sublimes easily, and aqueous solutions discharge \(\text{H}_2\) instead of \(\text{Al}\).</li>
+</ul>
+</section>
+
+<!-- ===================== REFINING OF METALS ===================== -->
+<section class="topic">
+<h2 id="refining-of-metals">Refining &amp; Purification of Metals</h2>
+
+<h3 id="electrorefining">1. Electrolytic Refining</h3>
+<p><b>Setup:</b> <b>Anode</b> = thick block of impure metal (\(\text{M} \rightarrow \text{M}^{n+} + ne^-\)); <b>Cathode</b> = thin strip of pure metal (\(\text{M}^{n+} + ne^- \rightarrow \text{M}\)); <b>Electrolyte</b> = acidified aqueous solution of a soluble salt of the metal.</p>
+<ul>
+<li>More electropositive impurities (\(\text{Zn}, \text{Fe}\)) pass into solution as ions, while less electropositive noble impurities (\(\text{Ag}, \text{Au}, \text{Pt}\)) fall below the anode as <b>Anode Mud</b>.</li>
+</ul>
+
+<table class="compare">
+<tr><th>Metal</th><th>Anode</th><th>Cathode</th><th>Electrolyte</th><th>Special Notes</th></tr>
+<tr><td><b>Copper (\(\text{Cu}\))</b></td><td>Impure Blister Cu</td><td>Pure Cu strip</td><td>\(\text{CuSO}_4 + \text{dil. H}_2\text{SO}_4\)</td><td>Yields \(99.9\%\) pure Cu; \(\text{Ag, Au, Pt}\) recovered from anode mud</td></tr>
+<tr><td><b>Silver (\(\text{Ag}\))</b></td><td>Impure Ag</td><td>Pure Ag</td><td>\(\text{AgNO}_3 + \text{dil. HNO}_3\)</td><td>\(\text{Au, Pt}\) settle as anode mud</td></tr>
+<tr><td><b>Lead (\(\text{Pb}\))</b></td><td>Impure Pb</td><td>Pure Pb</td><td>\(\text{PbSiF}_6 + \text{H}_2[\text{SiF}_6]\)</td><td><b>Bett's Electrolytic Process</b></td></tr>
+<tr><td><b>Zinc (\(\text{Zn}\))</b></td><td>Impure Zn</td><td>Pure Zn</td><td>\(\text{ZnSO}_4 + \text{dil. H}_2\text{SO}_4\)</td><td>Electrolytic zinc refining</td></tr>
+<tr><td><b>Aluminium (\(\text{Al}\))</b></td><td>Bottom molten impure Al + Cu alloy (heaviest)</td><td>Top molten pure Al layer (lightest)</td><td>Middle molten fluorides (\(\text{Na}_3\text{AlF}_6 + \text{BaF}_2 + \text{AlF}_3\))</td><td><b>Hoop's Process (3-layer electrolysis):</b> \(\text{BaF}_2\) adjusts density; \(\text{Fe, Si, Cu}\) stay in bottom layer; gives \(99.98\%\) pure Al</td></tr>
+</table>
+
+<h3 id="vapour-phase-physical-refining">2. Vapour Phase, Liquation, Poling, Cupellation &amp; Zone Refining</h3>
+<ol>
+<li><b>Vapour Phase Refining:</b> Metal is converted into a volatile unstable compound (impurities do not react) which is then decomposed at higher temperature to yield pure metal:
+  <ul>
+    <li><b>Mond's Process (for Nickel, \(\text{Ni}\)):</b>
+      \[ \text{Ni (impure)} + 4\text{CO} \xrightarrow{330\text{–}350\text{ K } (50\text{–}80^\circ\text{C})} [\text{Ni(CO)}_4] \text{ (volatile)} \xrightarrow{450\text{–}470\text{ K } (180\text{–}200^\circ\text{C})} \mathbf{\text{Ni (pure)}} + 4\text{CO}\uparrow \]</li>
+    <li><b>Van Arkel–de Boer Process (for \(\text{Ti}, \text{Zr}, \text{Hf}, \text{B}\) — removes \(\text{O}_2\) &amp; \(\text{N}_2\) impurities):</b>
+      \[ \text{Ti (impure)} + 2\text{I}_2 \xrightarrow{523\text{ K}} \text{TiI}_4 \text{ (volatile)} \xrightarrow{1700\text{ K (tungsten filament)}} \mathbf{\text{Ti (ultra-pure)}} + 2\text{I}_2 \]
+      Similarly: \(\text{Zr} + 2\text{I}_2 \xrightarrow{870\text{ K}} \text{ZrI}_4 \xrightarrow{2075\text{ K}} \text{Zr} + 2\text{I}_2\); \(\quad 2\text{B} + 3\text{I}_2 \xrightarrow{\Delta} 2\text{BI}_3 \xrightarrow{\text{Ta filament}} 2\text{B} + 3\text{I}_2\).</li>
+  </ul>
+</li>
+<li><b>Distillation:</b> Used for low-boiling volatile metals (<b>\(\text{Zn}, \text{Cd}, \text{Hg}\)</b>); pure metal distils over leaving non-volatile impurities behind.</li>
+<li><b>Liquation:</b> Used for low-melting metals (<b>\(\text{Sn}, \text{Pb}, \text{Bi}, \text{Sb}\)</b>) having higher-melting impurities; molten metal flows down a sloping hearth while solid infusible impurities (dross) remain behind.</li>
+<li><b>Poling:</b> Used when the impure metal contains its <b>own metal oxide</b> as impurity (e.g., \(\text{Cu}_2\text{O}\) in blister copper, \(\text{SnO}_2\) in crude tin). Molten metal is stirred with <b>green bamboo / wood poles</b>; pyrolysis releases hydrocarbon gases (\(\text{CH}_4\)) that reduce the metal oxide back to pure metal (\(4\text{Cu}_2\text{O} + \text{CH}_4 \rightarrow 8\text{Cu} + \text{CO}_2\uparrow + 2\text{H}_2\text{O}\)).</li>
+<li><b>Parke's Process (Desilverisation of Lead):</b> Based on <b>Nernst Distribution Law</b> (solvent extraction). \(1\%\) molten \(\text{Zn}\) is added to argentiferous lead (\(\text{Pb} + \text{Ag}\)); \(\text{Ag}\) is \(300\) times more soluble in molten \(\text{Zn}\) than in \(\text{Pb}\), forming a lighter \(\text{Zn–Ag}\) alloy layer on top which solidifies first and is skimmed off (\(\text{Zn}\) is then distilled off to recover \(\text{Ag}\)).</li>
+<li><b>Cupellation:</b> Used to remove easily oxidisable <b>\(\text{Pb}\)</b> impurities from <b>\(\text{Ag}\) or \(\text{Au}\)</b>. Heated in a bone-ash dish (cupel) in a blast of air; \(\text{Pb}\) oxidises to volatile/absorbed \(\text{PbO}\) (litharge), leaving lustrous pure \(\text{Ag}/\text{Au}\) behind.</li>
+<li><b>Zone Refining (Fractional Crystallisation):</b> Based on the principle that <b>impurities are more soluble in the melt (liquid) than in the solid state</b> of the metal. A moving circular heater melts a narrow zone of a metal rod in an inert atmosphere; as the heater moves forward, pure metal crystallises behind while impurities concentrate in the molten zone and are swept to one end. Used for ultra-pure semiconductors (<b>\(\text{Si}, \text{Ge}, \text{Ga}, \text{B}, \text{In}, \text{As}\)</b>; impurities reduced to \(\text{ppm}\) level).</li>
+</ol>
+</section>
+
+<!-- ===================== COMPLETE EXTRACTION FLOWCHARTS ===================== -->
+<section class="topic">
+<h2 id="extraction-flowcharts">Complete Extraction &amp; Refining Flowcharts</h2>
+
+<h3 id="extraction-au-ag">1. Extraction &amp; Refining of Gold (\(\text{Au}\)) and Silver (\(\text{Ag}\))</h3>
+<ul>
+<li><b>Gold (\(\text{Au}\)) Extraction (MacArthur–Forrest Cyanide Process):</b>
+  <br>Finely divided auriferous quartz \(\xrightarrow{\text{leached with } 0.2\%\ \text{NaCN} + \text{air (O}_2\text{)}}\) Filtrate \(\text{Na}[\text{Au(CN)}_2]\) \(\xrightarrow{+\ \text{Zn dust (slight excess)}}\) Crude \(\text{Au}\downarrow\) + Filtrate \(\text{Na}_2[\text{Zn(CN)}_4]\).
+  <br><b>Refining of Crude \(\text{Au}\) (\(\text{Zn, Pb, Cu, Ag}\) impurities):</b>
+  <br>Crude \(\text{Au} \xrightarrow{\text{dil. H}_2\text{SO}_4} \text{Zn}\) removed \(\rightarrow \xrightarrow{\text{Cupellation}} \text{Pb}\) removed as \(\text{PbO} \rightarrow \xrightarrow{\text{Parting with conc. H}_2\text{SO}_4} \text{Ag, Cu}\) dissolve \(\rightarrow\) Pure \(\text{Au}\) (\(99.6\text{–}99.9\%\)). <i>(Alternatively, \(\text{Cl}_2\) gas is bubbled into molten \(\text{Au}\) with borax: \(\text{Zn, Pb, Cu}\) form volatile chlorides and \(\text{AgCl}\) floats as scum).</i></li>
+<li><b>Silver (\(\text{Ag}\)) Extraction:</b>
+  <br>Argentite ore (\(\text{Ag}_2\text{S}\)) \(\xrightarrow{\text{froth flotation}} \xrightarrow{0.5\%\ \text{NaCN} + \text{air (O}_2\text{)}}\) Filtrate \(\text{Na}[\text{Ag(CN)}_2]\) \(\xrightarrow{+\ \text{Zn powder}}\) Crude \(\text{Ag}\downarrow \xrightarrow{\text{Electrorefining (AgNO}_3 + \text{HNO}_3\text{)}}\) Pure \(\text{Ag}\).</li>
+</ul>
+
+<h3 id="extraction-sn-zn">2. Extraction &amp; Refining of Tin (\(\text{Sn}\)) and Zinc (\(\text{Zn}\))</h3>
+<ul>
+<li><b>Tin (\(\text{Sn}\)) Extraction:</b>
+  <br>Cassiterite (\(\text{SnO}_2\)) \(\xrightarrow{\text{gravity separation}} \xrightarrow{\text{roasting}} \text{CuSO}_4, \text{FeSO}_4\) washed with hot water \(\xrightarrow{\text{magnetic separation}}\) Black Tin (\(60\text{–}70\%\ \text{SnO}_2\); wolframite \(\text{FeWO}_4/\text{MnWO}_4\) removed) \(\xrightarrow{\text{smelting with } 15\%\ \text{anthracite coke at } 1200\text{–}1300^\circ\text{C}}\) Crude \(\text{Sn}\) \(\xrightarrow{\text{Liquation} \rightarrow \text{Poling} \rightarrow \text{Electrorefining}}\) Pure \(\text{Sn}\) (\(99.5\%+\)).</li>
+<li><b>Zinc (\(\text{Zn}\)) Extraction:</b>
+  <br>Zinc blende (\(\text{ZnS}\)) \(\xrightarrow{\text{froth flotation}} \xrightarrow{\text{roasting at } 850^\circ\text{C}} \text{ZnO} \xrightarrow{\text{reduction with excess coke at } 1400\text{–}1500^\circ\text{C (Belgian process)}} \text{Zn (vapour)} \xrightarrow{\text{condensation}}\) Spelter \(\text{Zn}\) (\(\sim 97\%\), contains \(\text{Fe, Pb, Cd}\)) \(\xrightarrow{\text{Fractional Distillation / Electrorefining}}\) Pure \(\text{Zn}\).</li>
+</ul>
+
+<h3 id="extraction-cu-pb">3. Extraction &amp; Refining of Copper (\(\text{Cu}\)) and Lead (\(\text{Pb}\))</h3>
+<ul>
+<li><b>Copper (\(\text{Cu}\)) Extraction:</b>
+  <br>Chalcopyrite (\(\text{CuFeS}_2\)) \(\xrightarrow{\text{froth flotation}} \xrightarrow{\text{roasting in reverberatory furnace}} \text{Cu}_2\text{S} + \text{FeS} + \text{FeO} \xrightarrow{\text{smelting in blast furnace with coke} + \text{SiO}_2} \text{Copper Matte } (\text{Cu}_2\text{S} + \text{FeS})\) (slag \(\text{FeSiO}_3\) removed) \(\xrightarrow{\text{Bessemer converter (self-reduction)}} \text{Blister Copper} \xrightarrow{\text{Poling} \rightarrow \text{Electrorefining}}\) Pure \(\text{Cu}\) (\(99.99\%\)).</li>
+<li><b>Lead (\(\text{Pb}\)) Extraction:</b>
+  <br>Galena (\(\text{PbS}\)) \(\xrightarrow{\text{froth flotation with NaCN depressant}} \xrightarrow{\text{roasting in reverberatory furnace}} \text{PbO} + \text{PbSO}_4 \xrightarrow{\text{self-reduction / blast furnace smelting}} \text{Crude Pb (Hard lead)}\) \(\xrightarrow{\text{Softening (air oxidation removes Cu, Sb, As scum)}} \text{Soft Lead} \xrightarrow{\text{Parke's process (desilverisation)}} \text{Desilverised Lead} \xrightarrow{\text{Bett's electrorefining}}\) Pure \(\text{Pb}\).</li>
+</ul>
+
+<h3 id="extraction-fe-steel">4. Extraction of Iron (\(\text{Fe}\)) &amp; Heat Treatment of Steel</h3>
+<ul>
+<li><b>Varieties of Iron (Increasing Purity &amp; Decreasing Carbon Content):</b>
+  <ol>
+    <li><b>Pig Iron:</b> Obtained directly from Blast Furnace; contains \(\sim 4\%\ \text{C}\) and impurities (\(\text{S, P, Si, Mn}\)); hard and brittle.</li>
+    <li><b>Cast Iron:</b> Made by melting pig iron with scrap iron and coke; contains \(\sim 3\%\ \text{C}\); extremely hard and brittle.</li>
+    <li><b>Wrought Iron (Malleable Iron):</b> <b>Purest commercial form of iron</b> (\(< 0.25\%\ \text{C}\), usually \(0.12\text{–}0.25\%\ \text{C}\)); prepared from cast iron in a <b>Puddling Furnace</b> lined with <b>haematite (\(\text{Fe}_2\text{O}_3\))</b> which oxidises impurities:
+      <br>\(3\text{C} + \text{Fe}_2\text{O}_3 \rightarrow 2\text{Fe} + 3\text{CO}\uparrow\); \(\quad 3\text{Si} + 2\text{Fe}_2\text{O}_3 \rightarrow 4\text{Fe} + 3\text{SiO}_2\); \(\quad 3\text{Mn} + \text{Fe}_2\text{O}_3 \rightarrow 2\text{Fe} + 3\text{MnO}\); \(\quad \text{MnO} + \text{SiO}_2 \rightarrow \text{MnSiO}_3 \text{ (slag)}\); \(\quad 4\text{P} + 5\text{O}_2 \rightarrow \text{P}_4\text{O}_{10} \xrightarrow{+\text{Fe}_2\text{O}_3} 2\text{FePO}_4 \text{ (slag)}\).</li>
+    <li><b>Steel:</b> Intermediate carbon content (<b>\(0.5\text{–}1.5\%\ \text{C}\)</b>); <b>Stainless Steel</b> contains \(\text{Fe} + \text{Cr} (12\text{–}14\%) + \text{Ni} (2\text{–}4\%)\).</li>
+  </ol>
+</li>
+</ul>
+
+<div class="note-box"><span class="box-label">Note · Characteristic Reactions of \(\text{Mn}^{2+}\) (From Page 14)</span>
+<ul>
+<li>\(\text{Mn}^{2+} + \text{NaOH} \longrightarrow \text{Mn(OH)}_2\downarrow\) (white) \(\xrightarrow{\text{air (O}_2\text{)}} \text{MnO(OH)}_2\) (brown; insoluble in excess \(\text{NaOH}\)).</li>
+<li>\(\text{Mn}^{2+} + \text{NH}_4\text{OH} \longrightarrow \text{Mn(OH)}_2\downarrow\) (soluble in presence of \(\text{NH}_4\text{Cl}\) due to common ion effect).</li>
+<li>\(\text{Mn}^{2+} + \text{H}_2\text{S} \text{ (basic)} \longrightarrow \text{MnS}\downarrow\) (pink/buff, soluble in dil. acids); \(\quad \text{Mn}^{2+} + \text{NH}_3 + \text{HPO}_4^{2-} \longrightarrow \text{Mn(NH}_4)\text{PO}_4\downarrow\) (pink; without \(\text{NH}_3\) gives \(\text{Mn}_3(\text{PO}_4)_2\downarrow\), both soluble in acids).</li>
+</ul></div>
+
+<p><b>Heat &amp; Surface Treatment of Steel:</b></p>
+<table class="compare">
+<tr><th>Treatment Process</th><th>Procedure</th><th>Effect on Steel Properties</th></tr>
+<tr><td><b>1. Annealing</b></td><td>Heating steel to bright redness followed by <b>slow cooling</b>.</td><td>Steel becomes <b>soft, ductile, and elastic</b> (relieves internal stress).</td></tr>
+<tr><td><b>2. Quenching (Hardening)</b></td><td>Heating steel to bright redness followed by <b>sudden/rapid cooling</b> in water or oil.</td><td>Steel becomes <b>extremely hard and brittle</b>.</td></tr>
+<tr><td><b>3. Tempering</b></td><td>Reheating quenched steel to a temperature <b>below redness</b> (\(200\text{–}300^\circ\text{C}\)) followed by <b>slow cooling</b>.</td><td><b>Brittleness disappears</b> while hardness and toughness are retained.</td></tr>
+<tr><td><b>4. Case Hardening</b></td><td>Heating mild steel in contact with <b>charcoal</b> (carbon).</td><td>Produces a hard surface coating of <b>iron carbide (cementite, \(\text{Fe}_3\text{C}\))</b> while core stays tough.</td></tr>
+<tr><td><b>5. Nitriding</b></td><td>Heating steel in an atmosphere of <b>ammonia (\(\text{NH}_3\))</b> at \(500\text{–}600^\circ\text{C}\).</td><td>Produces an ultra-hard surface coating of <b>iron nitride</b>.</td></tr>
+</table>
+</section>
+
+</main>
+</div>
+
+<script>
+(function () {
+  var toc = document.getElementById('toc');
+  var toggle = document.querySelector('.toc-toggle');
+  var links = [].slice.call(toc.querySelectorAll('a[href^="#"]'));
+  var byId = {};
+  links.forEach(function (a) { byId[a.getAttribute('href').slice(1)] = a; });
+  var heads = [].slice.call(document.querySelectorAll('main [id]')).filter(function (el) { return byId[el.id]; });
+  var current = null;
+
+  function setActive(id) {
+    if (current === id) return;
+    current = id;
+    links.forEach(function (a) { a.classList.remove('active'); });
+    var a = byId[id];
+    if (!a) return;
+    a.classList.add('active');
+    var box = toc.getBoundingClientRect(), r = a.getBoundingClientRect();
+    if (r.top < box.top + 60 || r.bottom > box.bottom - 20) {
+      toc.scrollTop += r.top - box.top - box.height / 2;
+    }
+  }
+
+  function onScroll() {
+    var y = 120, best = heads[0];
+    for (var i = 0; i < heads.length; i++) {
+      if (heads[i].getBoundingClientRect().top - y <= 0) best = heads[i]; else break;
+    }
+    if (best) setActive(best.id);
+  }
+
+  var ticking = false;
+  window.addEventListener('scroll', function () {
+    if (!ticking) {
+      ticking = true;
+      window.requestAnimationFrame(function () { onScroll(); ticking = false; });
+    }
+  }, { passive: true });
+  window.addEventListener('resize', onScroll);
+  window.addEventListener('load', onScroll);
+
+  toggle.addEventListener('click', function () {
+    var open = toc.classList.toggle('is-open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  links.forEach(function (a) {
+    a.addEventListener('click', function () {
+      toc.classList.remove('is-open');
+      toggle.setAttribute('aria-expanded', 'false');
+    });
+  });
+  onScroll();
+})();
+</script>
+</body>
+</html>

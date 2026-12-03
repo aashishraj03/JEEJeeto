@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Magnetics &amp; Magnetism – JEE Physics Notes</title>
+<link rel="stylesheet" href="/css/notes-content.css">
+<link rel="stylesheet" href="magnetics.css">
+<script>
+window.MathJax = { tex: { inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']] }, svg: { fontCache: 'global' } };
+</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<marker id="arw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" style="fill:var(--c-text)"/></marker>
+<marker id="arwr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" style="fill:var(--c-pos)"/></marker>
+<marker id="arwb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" style="fill:var(--c-accent)"/></marker>
+<symbol id="qp" viewBox="-10 -10 20 20"><circle r="9" class="s-pos"/><text y="4.5" class="s-mid">+</text></symbol>
+<symbol id="qn" viewBox="-10 -10 20 20"><circle r="9" class="s-neg"/><text y="4.5" class="s-mid">−</text></symbol>
+</defs>
+</svg>
+
+<header class="notes-header">
+  <button class="toc-toggle" type="button" aria-controls="toc" aria-expanded="false">☰ Contents</button>
+  <div>
+    <h1 class="notes-title">Magnetics &amp; Magnetism</h1>
+    <p class="notes-sub">JEE Physics · Class 12 · Chapter Notes</p>
+  </div>
+</header>
+
+<div class="notes-layout">
+
+<nav class="toc" id="toc" aria-label="Table of contents">
+  <p class="toc-title">Contents</p>
+  <ul>
+    <li><a href="#magnetic-effect-biot-savart">Biot–Savart Law &amp; Magnetic Field</a>
+      <ul>
+        <li><a href="#biot-savart-law">Biot–Savart Law &amp; Permeability</a></li>
+        <li><a href="#straight-wire-field">Magnetic Field Due to Straight Wire</a></li>
+        <li><a href="#circular-coil-and-arc">Circular Coil, Arc &amp; Axial Field</a></li>
+        <li><a href="#sheets-solenoids-moving-charge">Sheets, Solenoids, Toroid &amp; Moving Charge</a></li>
+      </ul>
+    </li>
+    <li><a href="#amperes-circuital-law">Ampere's Circuital Law &amp; Applications</a>
+      <ul>
+        <li><a href="#ampere-law-statement">Statement, Path Independence &amp; Symmetry</a></li>
+        <li><a href="#ampere-applications">Cylinders, Sheets, Solenoids &amp; Cavity</a></li>
+      </ul>
+    </li>
+    <li><a href="#magnetic-force-and-motion">Magnetic Force &amp; Motion of Charged Particles</a>
+      <ul>
+        <li><a href="#lorentz-circular-helical">Circular, Helical &amp; Boundary Motion</a></li>
+        <li><a href="#combined-fields-and-wire-force">Combined E &amp; B Fields, Force on Wire &amp; Loop</a></li>
+        <li><a href="#dipole-moment-and-torque">Magnetic Dipole Moment, Torque, Energy &amp; Pressure</a></li>
+      </ul>
+    </li>
+    <li><a href="#classical-magnetism-and-earth">Classical Magnetism &amp; Earth's Magnetism</a>
+      <ul>
+        <li><a href="#bar-magnet-and-coulomb">Bar Magnet, Coulomb's Law &amp; Field Lines</a></li>
+        <li><a href="#earths-magnetism">Elements of Earth's Magnetism &amp; Dip Circle</a></li>
+        <li><a href="#magnetic-materials-hysteresis">Magnetic Materials, Hysteresis &amp; Curie's Law</a></li>
+      </ul>
+    </li>
+  </ul>
+</nav>
+
+<main class="notes-main">
+
+<!-- ===================== BIOT-SAVART LAW & MAGNETIC FIELD ===================== -->
+<section class="topic">
+<h2 id="magnetic-effect-biot-savart">Biot–Savart Law &amp; Magnetic Field</h2>
+
+<h3 id="biot-savart-law">1. Oersted Experiment, Biot–Savart Law &amp; Permeability</h3>
+<p>In Oersted's experiment, when current is switched on in a wire, a magnetic needle placed nearby gets deflected, showing that a magnetic field appears around a current-carrying wire. A moving charge can produce both electric and magnetic fields.</p>
+
+<div class="formula-box"><span class="box-label">Biot–Savart Law</span>
+\[ dB \propto \frac{I\,dl\sin\theta}{r^2}, \qquad dB = \frac{\mu_0}{4\pi}\frac{I\,dl\sin\theta}{r^2}, \qquad d\vec B = \frac{\mu_0}{4\pi}\frac{I(d\vec l \times \vec r)}{r^3}, \qquad \vec B = \int \frac{\mu_0}{4\pi}\frac{I(d\vec l \times \vec r)}{r^3} \]
+<p>Here \(\mu_0\) is the permeability of free space, with \(\dfrac{\mu_0}{4\pi} = 10^{-7}\text{ T}\cdot\text{m/A}\) (\(\mu_0 = 4\pi \times 10^{-7}\text{ T}\cdot\text{m/A}\)), and \(\theta\) is the angle between \(d\vec l\) and \(\vec r\).</p></div>
+
+<h3 id="straight-wire-field">2. Magnetic Field Due to a Straight Current-Carrying Wire</h3>
+<p>For a straight wire at perpendicular distance \(R\) with angles \(\alpha\) and \(\beta\) subtended at the observation point by the ends of the wire:</p>
+<div class="formula-box"><span class="box-label">Straight Wire Formula &amp; Special Cases</span>
+\[ B = \frac{\mu_0 I}{4\pi R}\left[\sin\alpha + \sin\beta\right] \]
+<ul>
+<li><b>Semi-infinite wire (\(\alpha = 0, \beta = 90^\circ\)):</b> \(B = \dfrac{\mu_0 I}{4\pi R}\).</li>
+<li><b>Infinitely long wire (\(\alpha = 90^\circ, \beta = 90^\circ\)):</b> \(B = \dfrac{\mu_0 I}{2\pi R}\).</li>
+</ul>
+<p><b>Right-Hand Thumb Rule:</b> Hold the current-carrying wire with your right hand so the thumb points in the direction of current; the curling of fingers represents magnetic field lines, and the tangent at a point gives the direction of magnetic field.</p></div>
+
+<div class="example"><div class="ex-h">Questions on Straight Wires &amp; Polygons</div>
+<p class="ex-q">Standard field results from straight current-carrying wires and regular polygons in the notes:</p>
+<div class="ex-s">
+<ul>
+<li><b>Two parallel wires carrying current \(I\) in opposite directions:</b> Between them at midpoint \(P\), \(\vec B_1\) and \(\vec B_2\) oppose/add according to direction; outside at \(Q\) and \(R\) at distance \(a\), \(B_{\text{net}} = \dfrac{\mu_0 I}{2\pi a} + \dfrac{\mu_0 I}{2\pi(3a)} = \dfrac{4\mu_0 I}{6\pi a}\) (or \(\dfrac{\mu_0 I}{2\pi a}\times \dfrac{4}{3}\)).</li>
+<li><b>Regular \(N\)-sided polygon of side \(a\) carrying current \(I\):</b> Field at centre is \(B = N\left[\dfrac{\mu_0 I}{4\pi r}\cdot 2\sin\dfrac{\pi}{N}\right]\), which as \(N \to \infty\) becomes \(B = \dfrac{\mu_0 I}{2r}\) (circular coil).</li>
+<li><b>Two arcs of angles \(\theta\) and \(2\pi - \theta\) with currents \(I_1, I_2\) and equal resistance/area:</b> \(I_1 \theta = I_2 (2\pi - \theta) \implies B_{\text{net}} = 0\) at the centre.</li>
+</ul>
+<p class="ex-a">Answers: Follows directly from superposition of \(d\vec B = \dfrac{\mu_0}{4\pi}\dfrac{I(d\vec l \times \vec r)}{r^3}\).</p></div></div>
+
+<h3 id="circular-coil-and-arc">3. Circular Current-Carrying Coil, Arc &amp; Axial Field</h3>
+<figure class="fig">
+<svg viewBox="0 0 460 195" role="img" aria-label="Circular current carrying loop with axial point at distance x and magnetic field components">
+  <ellipse cx="115" cy="98" rx="34" ry="72" class="s-curve"/>
+  <path d="M115 26 A34 72 0 0 1 115 170" class="s-line ar"/>
+  <text x="72" y="98" class="s-txt" font-weight="bold">I</text>
+  <line x1="115" y1="98" x2="365" y2="98" class="s-dash"/>
+  <line x1="115" y1="26" x2="310" y2="98" class="s-thin"/>
+  <line x1="115" y1="170" x2="310" y2="98" class="s-thin"/>
+  <circle cx="310" cy="98" r="4" class="s-fill"/>
+  <text x="195" y="114" class="s-sm">x</text><text x="122" y="64" class="s-sm">R</text>
+  <text x="262" y="90" class="s-sm">θ</text><text x="262" y="114" class="s-sm">θ</text>
+  <!-- dB1 and dB2 -->
+  <path d="M310 98 L350 42" class="s-line arr"/><text x="354" y="40" class="s-sm" fill="var(--c-pos)">dB₁</text>
+  <path d="M310 98 L350 154" class="s-line arr"/><text x="354" y="162" class="s-sm" fill="var(--c-pos)">dB₂</text>
+  <!-- Components -->
+  <path d="M310 98 H395" class="s-line arb"/><text x="398" y="102" class="s-sm" font-weight="bold" fill="var(--c-accent)">2 dB sinθ</text>
+  <path d="M310 98 V56" class="s-thin ar"/><text x="275" y="54" class="s-sm">dB₁ cosθ</text>
+  <path d="M310 98 V140" class="s-thin ar"/><text x="275" y="148" class="s-sm">dB₂ cosθ</text>
+</svg>
+<figcaption>Components of magnetic field on the axis of a circular coil: dB cosθ cancels; 2 dB sinθ adds along the axis.</figcaption>
+</figure>
+
+<div class="formula-box"><span class="box-label">Circular Arc, Centre &amp; Axial Magnetic Field</span>
+<ul>
+<li><b>Circular arc subtending angle \(\alpha\) at centre (radius \(R\)):</b> \(B = \dfrac{\mu_0 I}{4\pi R}\alpha\).
+  <ul>
+    <li>Full circle (\(\alpha = 2\pi\)): \(B = \dfrac{\mu_0 I}{2R}\) (for \(N\) turns: \(B = \dfrac{\mu_0 N I}{2R}\)).</li>
+    <li>Semicircle (\(\alpha = \pi\)): \(B = \dfrac{\mu_0 I}{4R}\); Quadrant (\(\alpha = \pi/2\)): \(B = \dfrac{\mu_0 I}{8R}\).</li>
+  </ul>
+</li>
+<li><b>On the axis of a circular coil of radius \(R\) and \(N\) turns at distance \(x\) from centre:</b>
+  \[ B = \frac{\mu_0 N I R^2}{2(R^2 + x^2)^{3/2}} \]
+  At the centre (\(x = 0\)): \(B = \dfrac{\mu_0 N I}{2R}\).</li>
+</ul></div>
+
+<h3 id="sheets-solenoids-moving-charge">4. Sheets, Solenoids, Toroid &amp; Moving Charge</h3>
+<ul>
+<li><b>Infinite current-carrying thin sheet (surface current density \(\lambda\) = current per unit width):</b>
+  \[ B = \frac{\mu_0 \lambda}{2} \quad (\text{independent of distance}) \]</li>
+<li><b>Finite / Real Solenoid (total turns \(N\), turns per unit length \(n\), length \(L\), radius \(R\)):</b>
+  \[ B = \frac{\mu_0 n I}{2}\left[\sin\beta - \sin\alpha\right] \]
+  <ul>
+    <li><b>Infinitely long solenoid (\(r \ll L\)):</b> Inside \(B = \mu_0 n I\) (uniform); outside \(B = 0\); near an end \(B_{\text{end}} = \dfrac{\mu_0 n I}{2}\).</li>
+    <li><b>Toroid (circular solenoid of \(N\) turns and mean radius \(R\)):</b> \(B_{\text{toroid}} = \dfrac{\mu_0 N I}{2\pi R}\); inside and outside the toroid \(B_{\text{inside}} = B_{\text{outside}} = 0\).</li>
+  </ul>
+</li>
+<li><b>Magnetic field due to moving charge \(q\) with velocity \(\vec v\):</b>
+  \[ \vec B = \frac{\mu_0}{4\pi}\frac{q(\vec v \times \vec r)}{r^3} \]</li>
+<li><b>Revolving charge \(q\) in circle of radius \(R\) with angular speed \(\omega\):</b> \(I = \dfrac{q\omega}{2\pi} \implies B_{\text{centre}} = \dfrac{\mu_0 q\omega}{4\pi R}\).</li>
+<li><b>Rotating disc with surface charge density \(\sigma\), radius \(R\), angular speed \(\omega\):</b> Integrating concentric rings \(dq = \sigma(2\pi y\,dy)\) at axial distance \(x\):
+  \[ B = \frac{\mu_0 \sigma \omega}{2}\left[\frac{R^2 + 2x^2}{\sqrt{R^2 + x^2}} - 2x\right] \]</li>
+</ul>
+</section>
+
+<!-- ===================== AMPERE'S CIRCUITAL LAW ===================== -->
+<section class="topic">
+<h2 id="amperes-circuital-law">Ampere's Circuital Law &amp; Applications</h2>
+
+<h3 id="ampere-law-statement">1. Statement, Path Independence &amp; Symmetry</h3>
+<div class="def-box"><span class="box-label">Ampere's Circuital Law</span>
+<p>The line integral of magnetic field along any closed loop (Amperian loop) is equal to \(\mu_0\) times the total current passing through that loop:</p>
+\[ \oint \vec B\cdot d\vec l = \mu_0 \sum I_{\text{enclosed}} \]
+<p>Sign of \(I_{\text{enclosed}}\) is determined by the right-hand thumb rule. Note that \(\oint \vec B\cdot d\vec l\) is path-independent for loops enclosing the same net current, and if a current outside the loop or equal opposite currents pass through the loop, \(\oint \vec B\cdot d\vec l = 0\).</p></div>
+
+<h3 id="ampere-applications">2. Applications: Cylinders, Sheets, Solenoids &amp; Cavity</h3>
+<ul>
+<li><b>Infinitely long wire:</b> \(\oint \vec B\cdot d\vec l = B(2\pi r) = \mu_0 I \implies B = \dfrac{\mu_0 I}{2\pi r}\).</li>
+<li><b>Infinitely long cylinder of radius \(R\) with uniform current density \(J\):</b>
+  <ul>
+    <li><b>Inside (\(r &lt; R\)):</b> \(B(2\pi r) = \mu_0 J(\pi r^2) \implies B_{\text{in}} = \dfrac{\mu_0 J r}{2}\) (\(B \propto r\)).</li>
+    <li><b>Outside (\(r &gt; R\)):</b> \(B(2\pi r) = \mu_0 J(\pi R^2) \implies B_{\text{out}} = \dfrac{\mu_0 J R^2}{2r}\) (\(B \propto \dfrac{1}{r}\)).</li>
+  </ul>
+</li>
+<li><b>Infinite current-carrying thick sheet (current density \(J\), thickness \(2d\)):</b>
+  <ul>
+    <li><b>Inside (\(x \le d\) from mid-plane):</b> \(B(2L) = \mu_0 J(2x L) \implies B_{\text{in}} = \mu_0 J x\) (uniform across plane).</li>
+    <li><b>Outside (\(x \ge d\)):</b> \(B_{\text{out}} = \mu_0 J d\) (constant).</li>
+  </ul>
+</li>
+<li><b>Infinite solenoid:</b> Amperian loop \(PQRS\) of length \(l\) gives \(Bl = \mu_0 (nl)I \implies B = \mu_0 n I\).</li>
+<li><b>Cavity problem in current-carrying cylinder:</b> Using superposition (solid cylinder \(+J\) minus cavity cylinder \(-J\) with centre offset \(\vec d\)):
+  \[ \vec B_{\text{cavity}} = \vec B_1 - \vec B_2 = \frac{\mu_0(\vec J \times \vec d)}{2} \]
+  which is uniform throughout the cavity and perpendicular to the line joining the axes of the cylinder and cavity.</li>
+</ul>
+</section>
+<!-- ===================== MAGNETIC FORCE & PARTICLE MOTION ===================== -->
+<section class="topic">
+<h2 id="magnetic-force-and-motion">Magnetic Force &amp; Motion of Charged Particles</h2>
+
+<h3 id="lorentz-circular-helical">1. Circular, Helical &amp; Boundary Motion in Magnetic Field</h3>
+<p>A charged particle \(q\) moving with velocity \(\vec v\) in a magnetic field \(\vec B\) experiences magnetic force:</p>
+<div class="formula-box"><span class="box-label">Magnetic Force &amp; Work–Energy Result</span>
+\[ \vec F_m = q(\vec v \times \vec B), \qquad |\vec F_m| = qvB\sin\theta \]
+<p>Because \(\vec F_m \perp \vec v\) always, power \(P = \vec F_m \cdot \vec v = 0\), work done by magnetic force \(dW_m = 0\), and by the work–energy theorem \(\Delta K = 0\): <b>speed and kinetic energy of a charged particle remain constant</b> under a magnetic force alone.</p></div>
+
+<ul>
+<li><b>Perpendicular Entry (\(\vec v \perp \vec B\), circular motion):</b>
+  \[ r = \frac{mv}{qB} = \frac{p}{qB} = \frac{\sqrt{2mK}}{qB} = \frac{\sqrt{2mqV}}{qB}, \qquad T = \frac{2\pi m}{qB}, \qquad \omega = \frac{qB}{m}, \qquad f = \frac{qB}{2\pi m} \]
+  Angle rotated in time \(t\) is \(\theta = \omega t = \dfrac{qB}{m}t\) (independent of speed/velocity).</li>
+<li><b>Entry at Angle \(\theta\) with \(\vec B\) (helical motion):</b> Resolve velocity into \(v_\parallel = v\cos\theta\) (along \(\vec B\), uniform linear motion) and \(v_\perp = v\sin\theta\) (perpendicular to \(\vec B\), circular motion):
+  \[ r = \frac{mv\sin\theta}{qB}, \qquad T = \frac{2\pi m}{qB}, \qquad \text{Pitch } p = (v\cos\theta)T = \frac{2\pi m v\cos\theta}{qB} \]</li>
+<li><b>Region of Width \(x\) with Perpendicular Magnetic Field (Entry &amp; Exit):</b>
+  <ul>
+    <li>When \(x \le r\): angle of emergence \(\phi = \theta\) (angle of entry), angle rotated within field \(= 2\theta\), distance travelled \(= 2r\theta\), time spent \(= \dfrac{2m\theta}{qB}\), linear deviation \(y = r(1 - \cos\theta) \approx \dfrac{x^2}{2r}\) for small \(\theta\).</li>
+    <li>When \(x &gt; r\) (particle turns back): angle rotated within field \(= 2(\pi - \theta)\), distance travelled \(= 2r(\pi - \theta)\), time spent \(= \dfrac{2m(\pi - \theta)}{qB}\).</li>
+  </ul>
+</li>
+</ul>
+
+<figure class="fig">
+<svg viewBox="0 0 420 190" role="img" aria-label="Charged particle entering a magnetic field region of width x and exiting at same angle theta">
+  <rect x="135" y="15" width="165" height="155" class="s-liq"/>
+  <line x1="135" y1="15" x2="135" y2="170" class="s-line"/>
+  <line x1="300" y1="15" x2="300" y2="170" class="s-line"/>
+  <text x="195" y="184" class="s-sm">x &gt; r or region width x</text>
+  <!-- Crosses -->
+  <text x="155" y="42" class="s-sm">×   ×   ×   ×</text>
+  <text x="155" y="72" class="s-sm">×   ×   ×   ×</text>
+  <text x="155" y="102" class="s-sm">×   ×   ×   ×</text>
+  <text x="155" y="132" class="s-sm">×   ×   ×   ×</text>
+  <!-- Circular arc -->
+  <path d="M135 148 A95 95 0 0 0 300 45" class="s-curve"/>
+  <line x1="85" y1="165" x2="135" y2="148" class="s-thin ar"/><text x="82" y="155" class="s-sm">v⃗, θ</text>
+  <line x1="300" y1="45" x2="345" y2="18" class="s-thin ar"/><text x="348" y="20" class="s-sm">θ (exit)</text>
+  <circle cx="85" cy="68" r="3" class="s-fill"/><text x="68" y="64" class="s-sm">C</text>
+  <line x1="85" y1="68" x2="135" y2="148" class="s-dash"/><text x="95" y="112" class="s-sm">r</text>
+  <line x1="85" y1="68" x2="300" y2="45" class="s-dash"/><text x="190" y="52" class="s-sm">r</text>
+</svg>
+<figcaption>Charged particle moving along a circular arc of radius r in a uniform perpendicular magnetic field.</figcaption>
+</figure>
+
+<h3 id="combined-fields-and-wire-force">2. Combined E &amp; B Fields, Force on Wire &amp; Parallel Conductors</h3>
+<ul>
+<li><b>Velocity Selector (Lorentz force \(\vec F = q\vec E + q(\vec v \times \vec B) = 0\)):</b> When \(\vec E \perp \vec B \perp \vec v\), particle passes undeviated if \(qE = qvB \implies v = \dfrac{E}{B}\).</li>
+<li><b>Crossed \(\vec E = E_0\hat i\) and \(\vec B = B_0\hat k\) from Rest at Origin (Cycloid):</b>
+  \[ x(t) = \frac{E_0}{B_0 \omega}(1 - \cos\omega t), \qquad y(t) = -\frac{E_0}{B_0 \omega}(\omega t - \sin\omega t), \qquad \omega = \frac{qB_0}{m}, \qquad x_{\max} = \frac{2E_0 m}{qB_0^2} \]
+  The trajectory is a <b>cycloid</b>.</li>
+<li><b>Force on a Current-Carrying Wire &amp; Closed Loop:</b>
+  \[ d\vec F_m = I(d\vec l \times \vec B), \qquad \vec F_m = I\int_P^Q (d\vec l \times \vec B) \]
+  For a uniform magnetic field \(\vec B\): \(\vec F_m = I(\vec L_{\text{effective}} \times \vec B)\). For any <b>closed current loop</b> in a uniform magnetic field, \(\oint d\vec l = 0 \implies \vec F_m = 0\).</li>
+<li><b>Tension / Compression in Current-Carrying Circular Loop of Radius \(r\) in Perpendicular Field \(B\):</b>
+  \[ 2T\sin d\theta = I(2r\,d\theta)B \xrightarrow{d\theta \to 0} T = IrB \quad (\text{or } F_{\text{compression}} = IrB) \]</li>
+<li><b>Force Between Two Parallel Current-Carrying Wires (Separation \(d\), Length \(l\)):</b>
+  \[ \frac{F}{l} = \frac{\mu_0 I_1 I_2}{2\pi d} \]
+  Same direction currents <b>attract</b>; opposite direction currents <b>repel</b>.</li>
+</ul>
+
+<h3 id="dipole-moment-and-torque">3. Magnetic Dipole Moment, Torque, Potential Energy &amp; Magnetic Pressure</h3>
+<div class="formula-box"><span class="box-label">Magnetic Dipole Moment, Torque &amp; Energy</span>
+<ul>
+<li><b>Current loop of area \(A\) and current \(I\):</b> \(\vec M = NIA\hat n\) (direction by right-hand thumb rule, from South to North pole; SI unit \(\text{A}\cdot\text{m}^2\)).</li>
+<li><b>Rotating charge \(q\) (angular speed \(\omega\), orbital angular momentum \(L\)):</b>
+  \[ M = \frac{q\omega r^2}{2} = \frac{q}{2m}L \implies \frac{M}{L} = \frac{q}{2m} \text{ (gyromagnetic ratio)} \]</li>
+<li><b>Torque on a loop/dipole in uniform magnetic field:</b> \(\vec\tau = \vec M \times \vec B\), \(\quad |\tau| = MB\sin\theta\).</li>
+<li><b>Work done and potential energy:</b> \(W_{\text{ext}} = MB(\cos\theta_1 - \cos\theta_2)\), \(\quad U = -\vec M \cdot \vec B = -MB\cos\theta = -I\Phi_B\).</li>
+<li><b>Small oscillations about equilibrium:</b> \(\omega_0 = \sqrt{\dfrac{MB}{I_{\text{moI}}}} \implies T = 2\pi\sqrt{\dfrac{I_{\text{moI}}}{MB}}\).</li>
+<li><b>Magnetic pressure &amp; magnetic energy density:</b>
+  \[ P_m = \frac{dF}{dA} = \frac{B^2}{2\mu_0} = \text{Magnetic energy density } (u_m) \]</li>
+</ul></div>
+</section>
+
+<!-- ===================== CLASSICAL MAGNETISM & EARTH ===================== -->
+<section class="topic">
+<h2 id="classical-magnetism-and-earth">Classical Magnetism &amp; Earth's Magnetism</h2>
+
+<h3 id="bar-magnet-and-coulomb">1. Bar Magnet, Coulomb's Law &amp; Magnetic Field Lines</h3>
+<ul>
+<li><b>Pole Strength (\(m\)):</b> Measure of ability to attract magnetic material; \(m \propto A\) (area of cross section) and depends on magnetisation state; SI unit \(\text{A}\cdot\text{m}\). Magnetic dipole moment of bar magnet of magnetic length \(l_m\) (\(\approx \dfrac{5}{6}\) geometric length): \(\vec M = m\vec l_m\) (from South to North).</li>
+<li><b>Cutting a magnet:</b> Along length (parallel to axis) divides pole strength \(m\); perpendicular to length (transverse) keeps pole strength \(m\) same and divides dipole moment \(M\).</li>
+<li><b>Coulomb's Law in Magnetism &amp; Gauss's Law:</b>
+  \[ F = \frac{\mu_0}{4\pi}\frac{m_1 m_2}{r^2}, \qquad B = \frac{\mu_0 m}{4\pi r^2}, \qquad \oint \vec B\cdot d\vec S = 0 \text{ (no isolated magnetic monopoles)} \]</li>
+<li><b>Bar Magnet Field Formulas (short magnet \(l \ll r\)):</b>
+  \[ B_{\text{axial}} = \frac{\mu_0}{4\pi}\frac{2M}{r^3}, \qquad B_{\text{equatorial}} = \frac{\mu_0}{4\pi}\frac{M}{r^3} \text{ (opposite to }\vec M\text{)}, \qquad B_{\text{net}}(r,\theta) = \frac{\mu_0 M}{4\pi r^3}\sqrt{3\cos^2\theta + 1}, \qquad \tan\alpha = \frac{\tan\theta}{2} \]</li>
+<li><b>Tangent Law:</b> When two perpendicular magnetic fields \(B\) and \(H\) act on a magnet, in equilibrium \(mH l\sin\theta = mB l\cos\theta \implies \tan\theta = \dfrac{B}{H}\).</li>
+<li><b>Magnetic Field Lines:</b> Form closed loops (North to South outside magnet, South to North inside), never intersect, and are crowded where field is stronger. Placing a soft-iron ring shields the interior from field lines (<b>magnetic screening / shielding</b>).</li>
+</ul>
+
+<h3 id="earths-magnetism">2. Elements of Earth's Magnetism &amp; Dip Circle</h3>
+<ul>
+<li><b>Declination (\(\alpha\)):</b> Angle between geographic meridian and magnetic meridian at a place.</li>
+<li><b>Angle of Dip / Inclination (\(\delta\)):</b> Angle of Earth's magnetic field \(\vec B\) with the horizontal in the magnetic meridian:
+  \[ B_H = B\cos\delta, \qquad B_V = B\sin\delta, \qquad \tan\delta = \frac{B_V}{B_H}, \qquad B = \sqrt{B_H^2 + B_V^2} \]
+  At magnetic equator \(\delta = 0^\circ\); at magnetic poles \(\delta = 90^\circ\); relation with magnetic latitude \(\lambda\): \(\tan\delta = 2\tan\lambda\).</li>
+<li><b>Apparent Angle of Dip (\(\delta_a\)):</b> If a dip circle is placed in a vertical plane making angle \(\theta\) with the magnetic meridian, horizontal component is \(B_H\cos\theta\) while vertical component \(B_V\) is unchanged:
+  \[ \tan\delta_a = \frac{B_V}{B_H\cos\theta} = \frac{\tan\delta}{\cos\theta} \]
+  For two mutually perpendicular vertical planes (\(\theta\) and \(90^\circ - \theta\)):
+  \[ \cot^2\delta_{a1} + \cot^2\delta_{a2} = \cot^2\delta \]</li>
+</ul>
+
+<h3 id="magnetic-materials-hysteresis">3. Magnetic Materials, Hysteresis &amp; Curie's Law</h3>
+<div class="formula-box"><span class="box-label">Magnetisation, Permeability &amp; Susceptibility Relations</span>
+\[ \vec H = \frac{\vec B_0}{\mu_0} \text{ (magnetising field intensity)}, \qquad \vec I = \frac{\vec M}{\text{Volume}} = \frac{m}{A}\hat n \text{ (intensity of magnetisation)} \]
+\[ \vec B = \vec B_0 + \vec B_{\text{in}} = \mu_0(\vec H + \vec I) = \mu\vec H, \qquad \chi_m = \frac{I}{H}, \qquad \mu_r = \frac{\mu}{\mu_0} = 1 + \chi_m \]</div>
+
+<table class="compare">
+<tr><th>Property</th><th>Diamagnetic</th><th>Paramagnetic</th><th>Ferromagnetic</th></tr>
+<tr><td><b>Response to \(\vec H\)</b></td><td>Weakly magnetised opposite to \(\vec H\); repelled by magnets (moves from strong to weak field); expels field lines.</td><td>Weakly magnetised along \(\vec H\); weakly attracted by magnets (moves towards strong field).</td><td>Strongly magnetised along \(\vec H\); strongly attracted by magnets; non-linear \(\vec I\text{–}\vec H\) with saturation \(I_s\).</td></tr>
+<tr><td><b>\(\chi_m\) &amp; \(\mu_r\)</b></td><td>\(\chi_m\) small &amp; negative (\(\approx -10^{-5}\)); \(\mu_r &lt; 1\) (slightly less than 1).</td><td>\(\chi_m\) small &amp; positive (\(\sim 10^{-3}\text{–}10^{-5}\)); \(\mu_r &gt; 1\).</td><td>\(\chi_m\) and \(\mu_r\) very large &amp; positive (\(\sim 10^3\text{–}10^5\)).</td></tr>
+<tr><td><b>Temperature Effect</b></td><td>\(\chi_m\) nearly independent of temperature.</td><td><b>Curie's Law:</b> \(\chi_m = \dfrac{C}{T}\) (\(T\) in Kelvin).</td><td><b>Curie–Weiss Law:</b> \(\chi_m \propto \dfrac{1}{T - \theta_c}\) (for \(T &gt; \theta_c\), Curie temp; above \(\theta_c\) becomes paramagnetic).</td></tr>
+</table>
+
+<figure class="fig">
+<svg viewBox="0 0 420 205" role="img" aria-label="Magnetic hysteresis B-H loop showing retentivity and coercivity">
+  <line x1="35" y1="102" x2="385" y2="102" class="s-axis ar"/><text x="388" y="106" class="s-txt" font-weight="bold">H</text>
+  <line x1="210" y1="185" x2="210" y2="18" class="s-axis ar"/><text x="216" y="22" class="s-txt" font-weight="bold">B</text>
+  <!-- Initial curve -->
+  <path d="M210 102 Q 260 65 320 42" class="s-curve"/>
+  <!-- Hysteresis loop -->
+  <path d="M320 42 C 260 40, 225 48, 210 58 C 165 62, 138 82, 130 102 C 138 145, 165 162, 210 164 C 265 162, 295 135, 305 102 C 312 72, 318 52, 320 42" class="s-line"/>
+  <circle cx="210" cy="58" r="3.5" class="s-pos"/><text x="125" y="55" class="s-sm" font-weight="bold" fill="var(--c-pos)">Retentivity (H = 0, B ≠ 0)</text>
+  <circle cx="130" cy="102" r="3.5" class="s-neg"/><text x="55" y="122" class="s-sm" font-weight="bold" fill="var(--c-neg)">Coercivity (−H₀)</text>
+  <circle cx="305" cy="102" r="3.5" class="s-neg"/><text x="310" y="122" class="s-sm" font-weight="bold" fill="var(--c-neg)">+H₀</text>
+  <text x="220" y="196" class="s-sm">Loop area = hysteresis energy loss per cycle per unit volume</text>
+</svg>
+<figcaption>B–H hysteresis loop indicating retentivity and coercivity.</figcaption>
+</figure>
+
+<ul>
+<li><b>Soft Magnetic Materials (e.g., soft iron, mumetal):</b> Low retentivity, low coercivity, small hysteresis loop area — used for electromagnets, transformers, motors, and generators (where field reverses rapidly, e.g., 100 times/sec in 50 Hz AC).</li>
+<li><b>Hard Magnetic Materials (e.g., steel, alnico, alcomax, ticonal):</b> High retentivity, high coercivity, large hysteresis loop area — suitable for permanent magnets, electric meters, and loudspeakers.</li>
+</ul>
+</section>
+
+</main>
+</div>
+
+<script>
+(function () {
+  var toc = document.getElementById('toc');
+  var toggle = document.querySelector('.toc-toggle');
+  var links = [].slice.call(toc.querySelectorAll('a[href^="#"]'));
+  var byId = {};
+  links.forEach(function (a) { byId[a.getAttribute('href').slice(1)] = a; });
+  var heads = [].slice.call(document.querySelectorAll('main [id]')).filter(function (el) { return byId[el.id]; });
+  var current = null;
+
+  function setActive(id) {
+    if (current === id) return;
+    current = id;
+    links.forEach(function (a) { a.classList.remove('active'); });
+    var a = byId[id];
+    if (!a) return;
+    a.classList.add('active');
+    var box = toc.getBoundingClientRect(), r = a.getBoundingClientRect();
+    if (r.top < box.top + 60 || r.bottom > box.bottom - 20) {
+      toc.scrollTop += r.top - box.top - box.height / 2;
+    }
+  }
+
+  function onScroll() {
+    var y = 120, best = heads[0];
+    for (var i = 0; i < heads.length; i++) {
+      if (heads[i].getBoundingClientRect().top - y <= 0) best = heads[i]; else break;
+    }
+    if (best) setActive(best.id);
+  }
+
+  var ticking = false;
+  window.addEventListener('scroll', function () {
+    if (!ticking) {
+      ticking = true;
+      window.requestAnimationFrame(function () { onScroll(); ticking = false; });
+    }
+  }, { passive: true });
+  window.addEventListener('resize', onScroll);
+  window.addEventListener('load', onScroll);
+
+  toggle.addEventListener('click', function () {
+    var open = toc.classList.toggle('is-open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  links.forEach(function (a) {
+    a.addEventListener('click', function () {
+      toc.classList.remove('is-open');
+      toggle.setAttribute('aria-expanded', 'false');
+    });
+  });
+  onScroll();
+})();
+</script>
+</body>
+</html>

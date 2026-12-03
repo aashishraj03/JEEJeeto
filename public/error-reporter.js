@@ -4,6 +4,7 @@
 (function () {
   var ERROR_PAGE = '/error.html';
   var SHOW_FOR_AUTO_ERRORS = true; // false = auto-caught errors are ignored; only manual report() calls show the page
+  var REPORT_API_5XX = true;       // true = a 5xx response from /api/... shows the error page
   var shown = false, seen = {};
 
   function newId() { return Math.random().toString(36).slice(2, 8).toUpperCase(); }
@@ -67,6 +68,23 @@
     report(r instanceof Error ? r : { message: 'Unhandled promise rejection: ' + String(r) },
       { show: SHOW_FOR_AUTO_ERRORS });
   });
+
+  // A server error (5xx) from our own API does not throw in the browser, so catch it here
+  if (REPORT_API_5XX && window.fetch) {
+    var origFetch = window.fetch;
+    window.fetch = function (input) {
+      return origFetch.apply(this, arguments).then(function (res) {
+        try {
+          var u = new URL(typeof input === 'string' ? input : (input && input.url) || '', location.href);
+          if (res.status >= 500 && u.origin === location.origin && u.pathname.indexOf('/api/') === 0) {
+            report({ message: 'Server error ' + res.status + ' on ' + u.pathname },
+              { context: 'API request failed (' + res.status + ')' });
+          }
+        } catch (e) {}
+        return res;
+      });
+    };
+  }
 
   window.JeePortalError = { report: report };
 })();

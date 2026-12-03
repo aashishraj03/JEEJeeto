@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Current Electricity – JEE Physics Notes</title>
+<link rel="stylesheet" href="/css/notes-content.css">
+<link rel="stylesheet" href="current-electricity.css">
+<script>
+window.MathJax = { tex: { inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']] }, svg: { fontCache: 'global' } };
+</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<marker id="arw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" style="fill:var(--c-text)"/></marker>
+<marker id="arwr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" style="fill:var(--c-pos)"/></marker>
+<marker id="arwb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" style="fill:var(--c-accent)"/></marker>
+<symbol id="qp" viewBox="-10 -10 20 20"><circle r="9" class="s-pos"/><text y="4.5" class="s-mid">+</text></symbol>
+<symbol id="qn" viewBox="-10 -10 20 20"><circle r="9" class="s-neg"/><text y="4.5" class="s-mid">−</text></symbol>
+</defs>
+</svg>
+
+<header class="notes-header">
+  <button class="toc-toggle" type="button" aria-controls="toc" aria-expanded="false">☰ Contents</button>
+  <div>
+    <h1 class="notes-title">Current Electricity</h1>
+    <p class="notes-sub">JEE Physics · Class 12 · Chapter Notes</p>
+  </div>
+</header>
+
+<div class="notes-layout">
+
+<nav class="toc" id="toc" aria-label="Table of contents">
+  <p class="toc-title">Contents</p>
+  <ul>
+    <li><a href="#electric-current-and-density">Electric Current &amp; Current Density</a>
+      <ul>
+        <li><a href="#current-definition">Definition, Units &amp; Charge Flown</a></li>
+        <li><a href="#current-density">Current Density (\(\vec J\))</a></li>
+        <li><a href="#charge-carriers-conduction">Charge Carriers &amp; Metallic Conduction</a></li>
+      </ul>
+    </li>
+    <li><a href="#drift-velocity-and-ohms-law">Drift Velocity, Ohm's Law &amp; Resistivity</a>
+      <ul>
+        <li><a href="#drift-velocity">Drift Velocity &amp; Current Relation</a></li>
+        <li><a href="#ohms-law-and-resistance">Ohm's Law, Resistance &amp; Conductivity</a></li>
+        <li><a href="#temp-dependence-and-geometry">Temperature Dependence &amp; Resistance Geometry</a></li>
+      </ul>
+    </li>
+    <li><a href="#resistors-and-circuit-analysis">Resistors, Colour Code &amp; Circuit Analysis</a>
+      <ul>
+        <li><a href="#series-parallel-resistors">Resistors in Series &amp; Parallel</a></li>
+        <li><a href="#carbon-resistor-colour-code">Colour Code of Carbon Resistor</a></li>
+        <li><a href="#nodal-and-symmetry-methods">Zero Potential, Nodal Analysis &amp; Symmetry</a></li>
+        <li><a href="#superposition-and-grid">Superposition Principle &amp; Infinite Grid</a></li>
+      </ul>
+    </li>
+    <li><a href="#cells-and-grouping">Electric Cells &amp; Grouping of Cells</a>
+      <ul>
+        <li><a href="#working-of-cell-emf">Working of a Cell, EMF, Terminal PD &amp; Internal Resistance</a></li>
+        <li><a href="#series-parallel-mixed-cells">Series, Parallel &amp; Mixed Grouping of Cells</a></li>
+      </ul>
+    </li>
+    <li><a href="#heating-effects-and-power">Heating Effects of Current &amp; Electric Power</a>
+      <ul>
+        <li><a href="#joule-heating-and-max-power">Joule Heating &amp; Maximum Power Theorem</a></li>
+        <li><a href="#bulbs-and-fuse-wire">Bulbs in Series/Parallel, Fusing &amp; Fuse Wire</a></li>
+      </ul>
+    </li>
+    <li><a href="#bridges-and-measuring-instruments">Wheatstone Bridge, Metre Bridge &amp; Instruments</a>
+      <ul>
+        <li><a href="#wheatstone-and-metre-bridge">Wheatstone Bridge &amp; Metre Bridge</a></li>
+        <li><a href="#galvanometer-ammeter-voltmeter">Moving Coil Galvanometer, Ammeter &amp; Voltmeter</a></li>
+        <li><a href="#potentiometer">Potentiometer &amp; Its Applications</a></li>
+      </ul>
+    </li>
+    <li><a href="#rc-circuits">RC Circuits &amp; Time Constant</a>
+      <ul>
+        <li><a href="#charging-of-capacitor">Charging of Capacitor (Zero &amp; Non-Zero Initial Charge)</a></li>
+        <li><a href="#discharging-and-leaky-capacitor">Discharging of Capacitor &amp; Leaky Capacitor</a></li>
+      </ul>
+    </li>
+  </ul>
+</nav>
+
+<main class="notes-main">
+
+<!-- ===================== CURRENT & CURRENT DENSITY ===================== -->
+<section class="topic">
+<h2 id="electric-current-and-density">Electric Current &amp; Current Density</h2>
+
+<h3 id="current-definition">1. Definition, Units &amp; Charge Flown</h3>
+<div class="def-box"><span class="box-label">Definition</span>
+<p><b>Current (\(I\)):</b> Rate of flow of charge through a given cross section is called electric current.</p>
+\[ I_{\text{average}} = \frac{q}{t}, \qquad I = \frac{dq}{dt} \text{ (Instantaneous current)} = \text{slope of } q\text{–}t \text{ graph} \]</div>
+
+<ul>
+<li><b>SI unit of current:</b> Ampere (\(\text{A}\)), where \(1\,\text{A} = 1\,\text{C/s}\).</li>
+<li><b>Current is a scalar</b> quantity because it does not follow vector law of addition.</li>
+<li><b>Conventional direction of current:</b> Taken along the flow of positive charge OR opposite to the flow of negative charge.</li>
+<li><b>Charge flown through a given cross section bounded with time:</b>
+  \[ dq = I\,dt \implies q = \int I\,dt = \text{Area under } I\text{–}t \text{ graph} \]</li>
+<li><b>Combined flow of charges:</b>
+  <ul>
+    <li>Total current: \(I = \dfrac{n_1 q_1}{t} + \dfrac{n_2 q_2}{t}\).</li>
+    <li>For charge \(q\) moving in a circle of frequency \(f\) or angular speed \(\omega\): \(T = \dfrac{2\pi}{\omega}\), \(\quad I = \dfrac{q}{T} = \dfrac{q\omega}{2\pi} = qf\).</li>
+    <li>If \(+ve\) charge flows \(L \rightarrow R\) (\(I_1 = \dfrac{n_1 q_1}{t}\) towards \(L \rightarrow R\)) and \(-ve\) charge flows \(L \rightarrow R\) (\(I_2 = \dfrac{n_2 q_2}{t}\) towards \(R \rightarrow L\)), net current direction follows the conventional sign convention.</li>
+  </ul>
+</li>
+</ul>
+
+<h3 id="current-density">2. Current Density (\(\vec J\))</h3>
+<p>If \(dI\) is electric current passing normally through a given small cross section \(dS\) (area vector \(d\vec S\) at angle \(\theta\) to \(\vec J\)):</p>
+<div class="formula-box"><span class="box-label">Current Density</span>
+\[ dI = J\,dS\cos\theta \implies J = \frac{dI}{dS\cos\theta}, \qquad I = \int \vec J\cdot d\vec S \]
+<p>Clearly, total current is the flux of current density. SI unit of \(\vec J\) is \(\text{A/m}^2\); it is a <b>vector</b> quantity.</p></div>
+
+<h3 id="charge-carriers-conduction">3. Charge Carriers &amp; Current Conduction Through Metallic Conductor</h3>
+<ul>
+<li><b>Charge carriers</b> (whose flow gives rise to current):
+  <ul>
+    <li><b>Metallic conductors:</b> Free electrons</li>
+    <li><b>Electrolyte:</b> Ions (aqueous)</li>
+    <li><b>Gases:</b> Electrons and ions</li>
+    <li><b>Semiconductor:</b> Electrons and holes</li>
+  </ul>
+</li>
+<li><b>Conductors vs Insulators:</b> Conductors conduct electricity; insulators do not allow electricity. To set up current in a metallic conductor, we apply a potential difference across it.</li>
+<li><b>Thermal velocity:</b> Free electrons move randomly within the material with very high speed (nearly of the order of \(10^5\text{–}10^6\text{ m/s}\)), following a zig-zag path. Average thermal velocity is zero:
+  \[ \vec V_{\text{th}} = \frac{\vec V_1 + \vec V_2 + \cdots + \vec V_N}{N} = 0 \]</li>
+<li><b>After applying potential difference across conductor:</b> An electric field \(\vec E\) is set up within the conductor, and free electrons experience an electric force opposite to \(\vec E\). During motion they make several collisions with metal atoms (of order \(10^{15}\) to \(10^{30}\)) and lose a part of K.E. in each collision.</li>
+<li><b>Relaxation time (\(\tau\)):</b> Average time consumed between two successive collisions.</li>
+<li><b>Mean free path (\(\lambda\)):</b> Average distance travelled by a free electron between two successive collisions.</li>
+</ul>
+
+<figure class="fig">
+<svg viewBox="0 0 380 190" role="img" aria-label="Metallic conductor connected to battery with electric field E">
+  <rect x="115" y="20" width="140" height="92" class="s-box"/>
+  <circle cx="145" cy="42" r="9" class="s-thin"/><circle cx="185" cy="38" r="9" class="s-thin"/><circle cx="225" cy="45" r="9" class="s-thin"/>
+  <circle cx="140" cy="70" r="9" class="s-thin"/><circle cx="185" cy="68" r="9" class="s-thin"/><circle cx="228" cy="74" r="9" class="s-thin"/>
+  <circle cx="155" cy="96" r="9" class="s-thin"/><circle cx="205" cy="95" r="9" class="s-thin"/>
+  <path d="M155 14 H215" class="s-line ar"/><text x="180" y="11" class="s-sm" font-weight="bold">E⃗</text>
+  <text x="118" y="34" class="s-sm" fill="var(--c-pos)">+</text><text x="242" y="34" class="s-sm" fill="var(--c-neg)">−</text>
+  <!-- Leads and battery -->
+  <path d="M115 66 H75 V160 H175 M255 66 H295 V160 H195" class="s-line"/>
+  <line x1="175" y1="145" x2="175" y2="175" class="s-wire"/>
+  <line x1="195" y1="152" x2="195" y2="168" class="s-line"/>
+</svg>
+<figcaption>Metallic conductor with fixed metal ions/atoms under electric field E⃗ from a battery.</figcaption>
+</figure>
+</section>
+
+<!-- ===================== DRIFT VELOCITY & OHM'S LAW ===================== -->
+<section class="topic">
+<h2 id="drift-velocity-and-ohms-law">Drift Velocity, Ohm's Law &amp; Resistivity</h2>
+
+<h3 id="drift-velocity">1. Drift Velocity (\(V_d\)) &amp; Relation with Current</h3>
+<div class="def-box"><span class="box-label">Drift Velocity</span>
+<p>Average velocity with which free electrons drift from negative end to positive end of a conductor is called <b>drift velocity</b> (\(V_d\)).</p></div>
+
+<div class="formula-box"><span class="box-label">Expressions for Drift Velocity, Current &amp; Current Density</span>
+<p>For \(n\) = free electron density (number of free electrons per unit volume), force on each electron \(\vec F = -e\vec E\), acceleration \(\vec a = -\dfrac{e\vec E}{m}\), and \(\vec E = \dfrac{V}{l}\) (for length \(l\) and potential difference \(V\)):</p>
+\[ \vec V_d = -\frac{e\vec E}{m}\tau, \qquad V_d = \frac{eV}{ml}\tau \quad (\text{negative sign shows velocity is opposite to }\vec E) \]
+<p>In a small volume element \(Adx\), charge \(dq = e(nAdx)\), so \(I = \dfrac{dq}{dt} = enA\dfrac{dx}{dt}\):</p>
+\[ I = enAV_d, \qquad J = enV_d = \left(\frac{ne^2\tau}{m}\right)E = \sigma E \quad (\text{microscopic form of Ohm's law}) \]</div>
+
+<h3 id="ohms-law-and-resistance">2. Ohm's Law, Resistance &amp; Conductivity</h3>
+<ul>
+<li><b>Ohm's law:</b> Current through a conductor is directly proportional to potential difference across its ends provided physical conditions like temperature are kept unchanged: \(I \propto V \implies V = RI\).</li>
+<li><b>Resistance (\(R\)):</b>
+  \[ R = \frac{ml}{ne^2 A\tau} = \rho\frac{l}{A}, \qquad \text{Resistivity } \rho = \frac{m}{ne^2\tau} \]
+  Resistivity depends only on nature of material and temperature; resistance depends on nature of material, temperature, and shape/size (\(l, A\)).</li>
+<li><b>Conductance &amp; Conductivity:</b> Conductance \(G = \dfrac{1}{R}\); Conductivity \(\sigma = \dfrac{1}{\rho}\).</li>
+<li><b>Ohmic vs Non-Ohmic Conductors:</b> Ohmic conductors obey Ohm's law (\(V\text{–}I\) graph is a straight line through origin, slope \(= R\)). Non-ohmic conductors do not have a straight-line \(V\text{–}I\) graph; dynamic resistance is \(R_d = \dfrac{dV}{dI}\) (or \(\dfrac{\Delta V}{\Delta I}\)).</li>
+</ul>
+
+<h3 id="temp-dependence-and-geometry">3. Temperature Dependence &amp; Resistance Geometry</h3>
+<ul>
+<li><b>Temperature coefficient of resistivity (\(\alpha\)):</b> Fractional change in resistivity per unit temperature change (\(\alpha\) is of order \(10^{-5}\text{–}10^{-6}\text{ /}^\circ\text{C}\)):
+  \[ \alpha = \frac{1}{\rho}\frac{d\rho}{dt} \implies \rho = \rho_0 e^{\alpha t} \approx \rho_0(1 + \alpha t) \quad (\text{for }\alpha t \ll 1) \]</li>
+<li><b>Temperature coefficient of resistance:</b> Similarly, \(R = R_0 e^{\alpha t} \approx R_0(1 + \alpha t)\) for \(\alpha t \ll 1\).</li>
+<li><b>Standard Geometry Integrals (from the notes):</b>
+  <ul>
+    <li><b>Cuboid of sides \(l, 2l, 3l\):</b> Along \(AB\) (length \(3l\), area \(2l^2\)): \(R_{AB} = \rho\dfrac{3l}{2l^2}\); along \(XY\) (length \(2l\), area \(3l^2\)): \(R_{XY} = \rho\dfrac{2l}{3l^2}\); along \(LM\) (length \(l\), area \(6l^2\)): \(R_{LM} = \rho\dfrac{l}{6l^2}\).</li>
+    <li><b>Cylindrical shell from radius \(a\) to \(b\) of length \(l\) (radial flow):</b> \(dR = \rho\dfrac{dr}{2\pi r l} \implies R = \dfrac{\rho}{2\pi l}\ln\!\left(\dfrac{b}{a}\right)\).</li>
+    <li><b>Spherical shell from radius \(a\) to \(b\) (radial flow):</b> \(dR = \rho\dfrac{dr}{4\pi r^2} \implies R = \dfrac{\rho}{4\pi}\left(\dfrac{1}{a} - \dfrac{1}{b}\right) = \dfrac{\rho(b - a)}{4\pi ab}\).</li>
+    <li><b>Frustum / tapering cylinder of length \(l\) with end radii \(a\) and \(b\):</b> \(R = \dfrac{\rho l}{\pi ab}\).</li>
+  </ul>
+</li>
+</ul>
+</section>
+
+<!-- ===================== RESISTORS & CIRCUIT ANALYSIS ===================== -->
+<section class="topic">
+<h2 id="resistors-and-circuit-analysis">Resistors, Colour Code &amp; Circuit Analysis</h2>
+
+<h3 id="series-parallel-resistors">1. Resistors in Series &amp; Parallel</h3>
+<ul>
+<li><b>Series:</b> Same current \(I\) passes through all resistors; \(V = V_1 + V_2 + V_3\), \(\quad R_{\text{eq}} = R_1 + R_2 + R_3\), \(\quad I = \dfrac{V}{R_{\text{eq}}}\), and potential across \(R_1\) is \(V_1 = \dfrac{R_1 V}{R_1 + R_2 + R_3}\).</li>
+<li><b>Parallel:</b> Potential difference across terminals is the same (\(V\)); \(I = I_1 + I_2 + I_3\), \(\quad \dfrac{1}{R_{\text{eq}}} = \dfrac{1}{R_1} + \dfrac{1}{R_2} + \dfrac{1}{R_3}\).</li>
+</ul>
+
+<h3 id="carbon-resistor-colour-code">2. Colour Code of Carbon Resistor</h3>
+<table class="compare">
+<tr><th>Colour</th><th>1st / 2nd Digit</th><th>Multiplier</th><th>Tolerance</th></tr>
+<tr><td><b>Black</b></td><td>\(0\)</td><td>\(10^0\)</td><td>—</td></tr>
+<tr><td><b>Brown</b></td><td>\(1\)</td><td>\(10^1\)</td><td>—</td></tr>
+<tr><td><b>Red</b></td><td>\(2\)</td><td>\(10^2\)</td><td>—</td></tr>
+<tr><td><b>Orange</b></td><td>\(3\)</td><td>\(10^3\)</td><td>—</td></tr>
+<tr><td><b>Yellow</b></td><td>\(4\)</td><td>\(10^4\)</td><td>—</td></tr>
+<tr><td><b>Green</b></td><td>\(5\)</td><td>\(10^5\)</td><td>—</td></tr>
+<tr><td><b>Blue</b></td><td>\(6\)</td><td>\(10^6\)</td><td>—</td></tr>
+<tr><td><b>Violet</b></td><td>\(7\)</td><td>\(10^7\)</td><td>—</td></tr>
+<tr><td><b>Gray</b></td><td>\(8\)</td><td>\(10^8\)</td><td>—</td></tr>
+<tr><td><b>White</b></td><td>\(9\)</td><td>\(10^9\)</td><td>—</td></tr>
+<tr><td><b>Gold</b></td><td>—</td><td>\(10^{-1}\)</td><td>\(5\%\)</td></tr>
+<tr><td><b>Silver</b></td><td>—</td><td>\(10^{-2}\)</td><td>\(10\%\)</td></tr>
+<tr><td><b>No Colour</b></td><td>—</td><td>—</td><td>\(20\%\)</td></tr>
+</table>
+
+<h3 id="nodal-and-symmetry-methods">3. Zero Potential, Nodal Analysis &amp; Method of Symmetry</h3>
+<ul>
+<li><b>Relative / Zero Potential Method:</b> Assume any reference node/wire to have potential \(0\text{ V}\) and determine potentials at other nodes.</li>
+<li><b>Nodal Analysis:</b> Apply KCL at a junction node of potential \(x\) (or \(V\)) using \(\sum \dfrac{V_{\text{node}} - V_i}{R_i} = 0\).</li>
+<li><b>Method of Symmetry:</b> Connect a source across the terminals and use mirror/folding symmetry (branches with equal current/potential can be folded or combined).</li>
+</ul>
+
+<div class="example"><div class="ex-h">Cube Skeleton Resistance Problem (Edge, Face Diagonal &amp; Body Diagonal)</div>
+<p class="ex-q">Twelve identical resistors of resistance \(R\) form the edges of a cube. Find \(R_{\text{eq}}\) across: (i) body diagonal \(AB\), (ii) face diagonal, and (iii) an edge.</p>
+<div class="ex-s">
+<p>Using nodal symmetry across a \(100\text{ V}\) source between \(A(100\text{ V})\) and \(B(0\text{ V})\):</p>
+<ul>
+<li><b>(i) Across Body Diagonal:</b> \(R_{\text{eq}} = \dfrac{R}{3} + \dfrac{R}{6} + \dfrac{R}{3} = \dfrac{5R}{6}\).</li>
+<li><b>(ii) Across Face Diagonal:</b> \(R_{\text{eq}} = \dfrac{3R}{4}\).</li>
+<li><b>(iii) Across Edge:</b> \(R_{\text{eq}} = \dfrac{7R}{12}\).</li>
+</ul>
+<p class="ex-a">Answers: Body diagonal \(= \dfrac{5R}{6}\); Face diagonal \(= \dfrac{3R}{4}\); Edge \(= \dfrac{7R}{12}\).</p></div></div>
+
+<h3 id="superposition-and-grid">4. Superposition Principle &amp; Infinite Grid</h3>
+<ul>
+<li><b>Superposition Principle:</b> When multiple sources/batteries act in a linear network, keep one battery active at a time (short-circuiting ideal voltage sources), solve for branch currents, and add the currents algebraically keeping direction in mind.</li>
+<li><b>Infinite Square Grid Between Adjacent Nodes \(A\) and \(B\):</b> By superposing current \(I\) entering at \(A\) (dividing equally into 4 branches of \(I/4\)) and current \(I\) leaving at \(B\) (drawing \(I/4\) along \(A\rightarrow B\)), total current in branch \(AB\) is \(\dfrac{I}{4} + \dfrac{I}{4} = \dfrac{I}{2}\), giving \(R_{\text{eq}} = \dfrac{R}{2}\).</li>
+</ul>
+</section>
+<!-- ===================== CELLS & GROUPING ===================== -->
+<section class="topic">
+<h2 id="cells-and-grouping">Electric Cells &amp; Grouping of Cells</h2>
+
+<h3 id="working-of-cell-emf">1. Working of a Cell, EMF, Terminal PD &amp; Internal Resistance</h3>
+<p>A cell converts chemical energy into electrical energy using two electrodes dipped in an aqueous electrolyte. As charge accumulates on electrodes, electric force increases until it balances the chemical/battery force; the maximum potential difference across the electrodes in open circuit is the <b>electromotive force (EMF, \(\mathcal{E}\) or \(E\))</b> of the cell.</p>
+
+<ul>
+<li><b>EMF (\(E\)):</b> Work done by battery force per unit charge from negative electrode to positive electrode: \(E = \dfrac{W_{\text{battery}}}{q}\).</li>
+<li><b>Terminal Potential Difference (\(V\)):</b> Work done against electric force per unit charge from negative electrode to positive electrode.</li>
+<li><b>Internal Resistance (\(r\)):</b> Resistance offered by electrolyte of a cell to the movement of ions/charge inside the cell. Depends upon: (i) distance between electrodes (\(d\)), (ii) area of electrode (\(A\)), and (iii) concentration of electrolyte.</li>
+<li><b>Primary vs Secondary Cell:</b> Primary cell is non-rechargeable; secondary cell is rechargeable.</li>
+</ul>
+
+<div class="formula-box"><span class="box-label">Terminal Potential Difference Relations</span>
+<ul>
+<li><b>Cell in Discharging Mode:</b> \(V = E - Ir\), with current \(I = \dfrac{E}{R + r}\) and \(V = IR\).</li>
+<li><b>Cell in Open Circuit (\(I = 0\)):</b> \(V = E\).</li>
+<li><b>Cell in Charging Mode:</b> \(V = E + Ir\).</li>
+</ul></div>
+
+<h3 id="series-parallel-mixed-cells">2. Series, Parallel &amp; Mixed Grouping of Cells</h3>
+<ul>
+<li><b>Cells in Parallel (general):</b>
+  \[ V_{\text{eq}} = \frac{\dfrac{E_1}{r_1} + \dfrac{E_2}{r_2} + \cdots}{\dfrac{1}{r_1} + \dfrac{1}{r_2} + \cdots} = \frac{\sum \dfrac{E_i}{r_i}}{\sum \dfrac{1}{r_i}} \]
+  For \(n\) identical cells \((E, r)\) in parallel: \(V_{\text{eq}} = E\), \(r_{\text{eq}} = \dfrac{r}{n}\), and current in external load \(R\) is \(I = \dfrac{E}{R + r/n} = \dfrac{nE}{nR + r}\). Parallel grouping is favourable when <b>internal resistance \(r \gg R\)</b> (external resistance).</li>
+<li><b>Cells in Series:</b> For \(n\) identical cells \((E, r)\) in series: \(E_{\text{net}} = nE\), \(r_{\text{net}} = nr\), and \(I = \dfrac{nE}{nr + R}\). Series grouping is favourable when <b>external resistance \(R \gg r\)</b>. If \(x\) cells are reversed out of \(n\): \(V_{\text{net}} = (n - 2x)E\).</li>
+<li><b>Mixed Grouping (\(m\) parallel branches, each with \(n\) identical cells \((E, r)\) in series):</b>
+  \[ I = \frac{mnE}{mR + nr} \]
+  <b>Condition for Maximum Current:</b> \(mR = nr\), giving:
+  \[ I_{\max} = \frac{mnE}{2nr} = \frac{mE}{2r} = \frac{nE}{2R} \]</li>
+</ul>
+</section>
+
+<!-- ===================== HEATING EFFECTS & POWER ===================== -->
+<section class="topic">
+<h2 id="heating-effects-and-power">Heating Effects of Current &amp; Electric Power</h2>
+
+<h3 id="joule-heating-and-max-power">1. Joule Heating &amp; Maximum Power Theorem</h3>
+<p>When potential difference \(V\) is applied across a resistor, free electrons drift and collide with atoms/ions, losing kinetic energy as heat. In time \(dt\), charge \(dq = I\,dt\) gives work \(dW = V\,dq = VI\,dt = I^2R\,dt\):</p>
+<div class="formula-box"><span class="box-label">Heat Produced, Power &amp; Maximum Power Theorem</span>
+\[ H = I^2 R t = VIt = \frac{V^2 t}{R}, \qquad \text{Power } P = \frac{dH}{dt} = VI = I^2R = \frac{V^2}{R} \]
+<p>For a cell of EMF \(E\) and internal resistance \(r\) connected to load \(R\), \(P = I^2 R = \left(\dfrac{E}{R + r}\right)^2 R\). Differentiating \(\dfrac{dP}{dR} = 0\) gives the <b>Maximum Power Theorem</b> condition:</p>
+\[ R = r \implies P_{\max} = \frac{E^2}{4r} \]</div>
+
+<h3 id="bulbs-and-fuse-wire">2. Bulbs in Series/Parallel, Fusing of Bulb &amp; Fuse Wire</h3>
+<ul>
+<li><b>Rated Power &amp; Resistance:</b> For a bulb rated at specified voltage \(V_s\) and wattage \(W\): \(R = \dfrac{V_s^2}{W}\) (\(R \propto \dfrac{1}{W}\) for same \(V_s\)).</li>
+<li><b>Bulbs in Series:</b> Current \(I\) is same, so power delivered is \(P = I^2 R \propto R \propto \dfrac{1}{W}\) — <b>bulb with lesser wattage glows brighter</b> (has higher resistance).</li>
+<li><b>Bulbs in Parallel:</b> Voltage \(V\) is same across all bulbs, so power is \(P = \dfrac{V^2}{R} \propto W\) — <b>bulb with higher wattage glows brighter</b>. If \(V_{\text{applied}} &gt; V_s\), power exceeds \(W\) and the bulb may fuse/get damaged; if \(V_{\text{applied}} &lt; V_s\), \(P_{\text{actual}} = \left(\dfrac{V_{\text{applied}}}{V_s}\right)^2 W\).</li>
+<li><b>Fusing of Bulb:</b> Sudden high voltage produces excess heat and sudden thermal expansion, breaking the filament; over long use, filament evaporation makes it thinner and thinner.</li>
+<li><b>Fuse Wire:</b> Protects devices from high voltage/heavy current; has <b>high resistivity and low melting point</b>, made of an alloy of <b>tin (\(70\%\)) and lead (\(30\%\))</b>. Maximum safe current capacity \(I_c\) satisfies \(I_c^2 \propto r^3 \implies I_c \propto r^{3/2}\) (where \(r\) is wire radius).</li>
+</ul>
+</section>
+
+<!-- ===================== BRIDGES & MEASURING INSTRUMENTS ===================== -->
+<section class="topic">
+<h2 id="bridges-and-measuring-instruments">Wheatstone Bridge, Metre Bridge &amp; Instruments</h2>
+
+<h3 id="wheatstone-and-metre-bridge">1. Wheatstone Bridge &amp; Metre Bridge</h3>
+<figure class="fig">
+<svg viewBox="0 0 600 185" role="img" aria-label="Balanced Wheatstone bridge and Metre bridge setup">
+  <!-- Wheatstone Bridge -->
+  <polygon points="135,25 225,85 135,145 45,85" class="s-line"/>
+  <line x1="45" y1="85" x2="225" y2="85" class="s-thin"/>
+  <circle cx="135" cy="85" r="14" class="s-box-hi"/><text x="130" y="90" class="s-txt" font-weight="bold">G</text>
+  <text x="82" y="52" class="s-txt" font-weight="bold">P</text>
+  <text x="182" y="52" class="s-txt" font-weight="bold">Q</text>
+  <text x="82" y="125" class="s-txt" font-weight="bold">S</text>
+  <text x="182" y="125" class="s-txt" font-weight="bold">R</text>
+  <text x="150" y="76" class="s-sm">I_g = 0</text>
+  <path d="M135 145 V168 H80 M135 168 H190" class="s-line"/>
+  <line x1="125" y1="162" x2="125" y2="174" class="s-wire"/>
+  <line x1="142" y1="165" x2="142" y2="171" class="s-line"/>
+  <text x="148" y="172" class="s-sm">E</text>
+
+  <line x1="275" y1="15" x2="275" y2="175" class="s-dash"/>
+
+  <!-- Metre Bridge -->
+  <text x="355" y="22" class="s-txt" font-weight="bold">Metre Bridge (100 cm wire)</text>
+  <rect x="315" y="125" width="260" height="8" class="s-box-hi"/>
+  <text x="312" y="148" class="s-sm">0 cm</text><text x="435" y="148" class="s-sm">l cm</text><text x="545" y="148" class="s-sm">100 cm</text>
+  <rect x="335" y="55" width="75" height="22" class="s-box"/><text x="345" y="70" class="s-sm" font-weight="bold">R (Res. Box)</text>
+  <rect x="465" y="55" width="75" height="22" class="s-box"/><text x="475" y="70" class="s-sm" font-weight="bold">S (Unknown)</text>
+  <line x1="315" y1="77" x2="315" y2="125" class="s-line"/>
+  <line x1="437" y1="77" x2="437" y2="125" class="s-line"/>
+  <line x1="575" y1="77" x2="575" y2="125" class="s-line"/>
+  <circle cx="437" cy="96" r="11" class="s-box-hi"/><text x="433" y="100" class="s-sm" font-weight="bold">G</text>
+  <path d="M448 96 H490 V129" class="s-line"/>
+  <polygon points="484,129 496,129 490,122" class="s-pos"/>
+  <text x="498" y="122" class="s-sm">Jockey</text>
+</svg>
+<figcaption>Balanced Wheatstone bridge (left) and Metre bridge with null point at l cm (right).</figcaption>
+</figure>
+
+<ul>
+<li><b>Balanced Wheatstone Bridge (\(I_g = 0\)):</b> \(\dfrac{P}{Q} = \dfrac{S}{R}\) or \(PR = SQ\).</li>
+<li><b>Metre Bridge:</b> Works on balanced Wheatstone bridge principle using a \(1\text{ m}\) (\(100\text{ cm}\)) uniform wire with thick low-resistance copper plates; for balance at length \(l\text{ cm}\):
+  \[ \frac{R}{S} = \frac{l}{100 - l} \implies S = \frac{R(100 - l)}{l} \]</li>
+</ul>
+
+<h3 id="galvanometer-ammeter-voltmeter">2. Moving Coil Galvanometer, Ammeter &amp; Voltmeter</h3>
+<ul>
+<li><b>Moving Coil Galvanometer (MCG):</b> Measures very small currents using a coil of \(N\) turns and area \(A\) in a radial magnetic field \(B\) (produced by cylindrical pole pieces) with restoring torque \(C\theta\) from suspension/spring:
+  \[ NIBA = C\theta \implies I = \left(\frac{C}{NBA}\right)\theta = G\theta \quad (G = \text{galvanometer constant}) \]
+  <ul>
+    <li><b>Current Sensitivity:</b> \(I_s = \dfrac{\theta}{I} = \dfrac{NBA}{C}\); reciprocal of current sensitivity is <b>Figure of Merit</b>.</li>
+    <li><b>Voltage Sensitivity:</b> \(V_s = \dfrac{\theta}{V} = \dfrac{\theta}{IR_g} = \dfrac{NBA}{CR_g}\).</li>
+    <li><b>Half Deflection Method (for galvanometer resistance \(R_g\)):</b> With key \(K_1\) closed and high resistance \(R\), deflection is \(\theta\); closing \(K_2\) with shunt \(S\) from LRB reduces deflection to \(\theta/2\): \(R_g = \dfrac{RS}{R - S}\).</li>
+  </ul>
+</li>
+<li><b>Ammeter:</b> Measures current (connected in series); convert galvanometer of resistance \(R_g\) and full-scale current \(I_g\) by connecting a small <b>shunt resistance \(S\) in parallel</b>:
+  \[ S = \frac{I_g R_g}{I - I_g}, \qquad R_A = \frac{R_g S}{R_g + S} \quad (\text{ideal ammeter: } R_A = 0) \]
+  Percentage error in current measurement: \(\dfrac{\Delta I}{I_0}\times 100 = \dfrac{R_A}{R + R_A}\times 100\).</li>
+<li><b>Voltmeter:</b> Measures potential difference (connected in parallel); convert galvanometer by connecting a <b>high resistance \(R_H\) in series</b>:
+  \[ V = I_g(R_g + R_H) \implies R_H = \frac{V}{I_g} - R_g \quad (\text{ideal voltmeter: } R_V \to \infty) \]
+  Measured voltage across \(R\) with voltmeter of resistance \(R_V\) (cell \(E, r\)): \(V_{\text{meas}} = \dfrac{ER_{\text{eff}}}{R_{\text{eff}} + r}\), where \(R_{\text{eff}} = \dfrac{RR_V}{R + R_V}\).</li>
+</ul>
+
+<h3 id="potentiometer">3. Potentiometer &amp; Its Applications</h3>
+<p>A potentiometer is a null-deflection device with a long uniform wire and driving cell; potential drop across length \(l\) is \(V = Kl\), where <b>potential gradient</b> \(K = \dfrac{V_{\text{wire}}}{L} = \dfrac{dv}{dl}\). Smaller \(K\) (larger wire length) gives higher sensitivity.</p>
+<ul>
+<li><b>EMF of a cell:</b> \(E = Kl\).</li>
+<li><b>Comparison of EMFs of two cells:</b> \(\dfrac{E_1}{E_2} = \dfrac{l_1}{l_2}\).</li>
+<li><b>Internal resistance of a cell:</b> With open shunt key (\(K_1\) closed), \(E = Kl_1\); with resistance box \(R\) across cell (\(K_1, K_2\) closed), terminal PD is \(Kl_2 = \dfrac{ER}{R + r}\), giving:
+  \[ r = R\left(\frac{l_1}{l_2} - 1\right) \]</li>
+</ul>
+</section>
+
+<!-- ===================== RC CIRCUITS ===================== -->
+<section class="topic">
+<h2 id="rc-circuits">RC Circuits &amp; Time Constant</h2>
+
+<h3 id="charging-of-capacitor">1. Charging of Capacitor (Zero &amp; Non-Zero Initial Charge)</h3>
+<p>For a series circuit with cell EMF \(\mathcal{E}\), resistor \(R\), and capacitor \(C\) (initially uncharged, switch closed at \(t = 0\)):</p>
+<div class="formula-box"><span class="box-label">Charging Equations &amp; Time Constant (\(\tau = RC\))</span>
+\[ q(t) = \mathcal{E}C\left(1 - e^{-t/(RC)}\right) = q_0\left(1 - e^{-t/\tau}\right), \qquad I(t) = \frac{dq}{dt} = \frac{\mathcal{E}}{R}e^{-t/(RC)} = I_0 e^{-t/\tau} \]
+<ul>
+<li>At \(t = 0\): \(q = 0\), \(I = I_0 = \dfrac{\mathcal{E}}{R}\) (capacitor behaves like a short circuit / zero resistance).</li>
+<li>At \(t \to \infty\) (<b>Steady State</b>): \(q_{\max} = \mathcal{E}C\), \(I = 0\) (no current passes through capacitor; behaves like open circuit / infinite resistance).</li>
+<li><b>One Time Constant (\(\tau = RC\)):</b> Time in which charge reaches \(\approx 63.2\%\) (\(1 - e^{-1}\)) of \(q_0\), and current drops to \(\approx 36.8\%\) (\(e^{-1}\)) of \(I_0\). For multi-branch networks, \(\tau = R_{\text{eq}} C_{\text{eq}}\) with voltage sources short-circuited to find \(R_{\text{eq}}\) across the capacitor.</li>
+</ul></div>
+
+<p><b>When capacitor has non-zero initial charge \(Q\) (switch closed at \(t=0\) in charging loop with cell \(\mathcal{E}\)):</b></p>
+\[ q(t) = \mathcal{E}C\left(1 - e^{-t/(RC)}\right) + Q e^{-t/(RC)}, \qquad I(t) = \frac{\mathcal{E}}{R}e^{-t/(RC)} - \frac{Q}{RC}e^{-t/(RC)} \]
+<p><b>Charging one capacitor (\(C_2\), initially uncharged) from another charged capacitor (\(C_1\), initial charge \(Q\)) through resistor \(R\):</b></p>
+\[ x(t) = \frac{QC_2}{C_1 + C_2}\left(1 - e^{-t/(RC_{\text{eq}})}\right), \qquad I(t) = \frac{Q}{RC_1}e^{-t/(RC_{\text{eq}})}, \qquad C_{\text{eq}} = \frac{C_1 C_2}{C_1 + C_2} \]
+
+<h3 id="discharging-and-leaky-capacitor">2. Discharging of Capacitor &amp; Leaky Capacitor</h3>
+<ul>
+<li><b>Discharging of Capacitor (initial charge \(q_0\) across \(R\) and \(C\), no battery):</b>
+  \[ q(t) = q_0 e^{-t/(RC)}, \qquad I(t) = \frac{q_0}{RC}e^{-t/(RC)} = I_0 e^{-t/\tau} \]</li>
+<li><b>Leaky Capacitor (dielectric of constant \(K\) and resistivity \(\rho\) filling parallel plates of area \(A\) and separation \(d\)):</b>
+  <br>Since \(R = \rho\dfrac{d}{A}\) and \(C = \dfrac{A\varepsilon_0 K}{d}\), the product \(RC\) is:
+  \[ \tau = RC = \rho\varepsilon_0 K \]
+  Charge decays as \(q(t) = q_0 e^{-t/(\rho\varepsilon_0 K)}\), and leakage current is \(I(t) = \dfrac{q_0}{\rho\varepsilon_0 K}e^{-t/(\rho\varepsilon_0 K)}\).</li>
+</ul>
+</section>
+
+</main>
+</div>
+
+<script>
+(function () {
+  var toc = document.getElementById('toc');
+  var toggle = document.querySelector('.toc-toggle');
+  var links = [].slice.call(toc.querySelectorAll('a[href^="#"]'));
+  var byId = {};
+  links.forEach(function (a) { byId[a.getAttribute('href').slice(1)] = a; });
+  var heads = [].slice.call(document.querySelectorAll('main [id]')).filter(function (el) { return byId[el.id]; });
+  var current = null;
+
+  function setActive(id) {
+    if (current === id) return;
+    current = id;
+    links.forEach(function (a) { a.classList.remove('active'); });
+    var a = byId[id];
+    if (!a) return;
+    a.classList.add('active');
+    var box = toc.getBoundingClientRect(), r = a.getBoundingClientRect();
+    if (r.top < box.top + 60 || r.bottom > box.bottom - 20) {
+      toc.scrollTop += r.top - box.top - box.height / 2;
+    }
+  }
+
+  function onScroll() {
+    var y = 120, best = heads[0];
+    for (var i = 0; i < heads.length; i++) {
+      if (heads[i].getBoundingClientRect().top - y <= 0) best = heads[i]; else break;
+    }
+    if (best) setActive(best.id);
+  }
+
+  var ticking = false;
+  window.addEventListener('scroll', function () {
+    if (!ticking) {
+      ticking = true;
+      window.requestAnimationFrame(function () { onScroll(); ticking = false; });
+    }
+  }, { passive: true });
+  window.addEventListener('resize', onScroll);
+  window.addEventListener('load', onScroll);
+
+  toggle.addEventListener('click', function () {
+    var open = toc.classList.toggle('is-open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  links.forEach(function (a) {
+    a.addEventListener('click', function () {
+      toc.classList.remove('is-open');
+      toggle.setAttribute('aria-expanded', 'false');
+    });
+  });
+  onScroll();
+})();
+</script>
+</body>
+</html>

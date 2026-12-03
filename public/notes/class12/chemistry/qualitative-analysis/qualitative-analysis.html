@@ -1,0 +1,1142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Qualitative Analysis – JEE Chemistry Notes</title>
+<link rel="stylesheet" href="/css/notes-content.css">
+<link rel="stylesheet" href="qualitative-analysis.css">
+<script>
+window.MathJax = { tex: { inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']] }, svg: { fontCache: 'global' } };
+</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<marker id="arw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" style="fill:var(--c-text)"/></marker>
+<marker id="arwr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" style="fill:var(--c-pos)"/></marker>
+<marker id="arwb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" style="fill:var(--c-accent)"/></marker>
+<symbol id="qp" viewBox="-10 -10 20 20"><circle r="9" class="s-pos"/><text y="4.5" class="s-mid">+</text></symbol>
+<symbol id="qn" viewBox="-10 -10 20 20"><circle r="9" class="s-neg"/><text y="4.5" class="s-mid">−</text></symbol>
+</defs>
+</svg>
+
+<header class="notes-header">
+  <button class="toc-toggle" type="button" aria-controls="toc" aria-expanded="false">☰ Contents</button>
+  <div>
+    <h1 class="notes-title">Qualitative Analysis</h1>
+    <p class="notes-sub">JEE Chemistry · Inorganic Salt Analysis · Chapter Notes</p>
+  </div>
+</header>
+
+<div class="notes-layout">
+
+<nav class="toc" id="toc" aria-label="Table of contents">
+  <p class="toc-title">Contents</p>
+  <ul>
+    <li><a href="#oxidising-nonoxidising-acids">Oxidising &amp; Non-Oxidising Acids</a></li>
+    <li><a href="#heating-effect-salts">Heating Effect of All Salts</a>
+      <ul>
+        <li><a href="#heating-ammonium">Ammonium Salts</a></li>
+        <li><a href="#heating-carbonate-bicarbonate">Carbonates &amp; Bicarbonates</a></li>
+        <li><a href="#heating-oxalate-formate-azide-acetate">Oxalates, Formates, Azides &amp; Acetates</a></li>
+        <li><a href="#heating-chlorate-permanganate-dichromate">Chlorates, Permanganates &amp; Dichromates</a></li>
+        <li><a href="#heating-chloride-pseudohalide">Chlorides &amp; Pseudo-Halides</a></li>
+        <li><a href="#heating-sulphate-nitrate">Sulphates &amp; Nitrates</a></li>
+      </ul>
+    </li>
+    <li><a href="#important-lab-reagents">Important Lab Reagents</a>
+      <ul>
+        <li><a href="#reagent-h2so4">Sulphuric Acid (\(\text{H}_2\text{SO}_4\))</a></li>
+        <li><a href="#reagent-hno3">Nitric Acid (\(\text{HNO}_3\))</a></li>
+        <li><a href="#reagent-naoh-cl2">Caustic Soda (\(\text{NaOH}\)) &amp; Halogens (\(\text{X}_2/\text{H}_2\text{O}\))</a></li>
+        <li><a href="#function-group-reagents">Function of \(\text{OH}^-, \text{NH}_4\text{OH}, \text{KCN}, \text{KI}\)</a></li>
+      </ul>
+    </li>
+    <li><a href="#colour-of-compounds">Colour of Insoluble Compounds &amp; Gas Properties</a></li>
+    <li><a href="#anion-analysis-overview">Anion Analysis: Classification</a>
+      <ul>
+        <li><a href="#anion-carbonate">Carbonate (\(\text{CO}_3^{2-}\)) &amp; Bicarbonate (\(\text{HCO}_3^-\))</a></li>
+        <li><a href="#anion-sulphide">Sulphide (\(\text{S}^{2-}\))</a></li>
+        <li><a href="#anion-sulphite">Sulphite (\(\text{SO}_3^{2-}\))</a></li>
+        <li><a href="#anion-thiosulphate">Thiosulphate (\(\text{S}_2\text{O}_3^{2-}\))</a></li>
+        <li><a href="#anion-nitrite-nitrate">Nitrite (\(\text{NO}_2^-\)) &amp; Nitrate (\(\text{NO}_3^-\))</a></li>
+        <li><a href="#anion-halides">Halides (\(\text{Cl}^-, \text{Br}^-, \text{I}^-\)) &amp; Layer Test</a></li>
+        <li><a href="#anion-oxalate">Oxalate (\(\text{C}_2\text{O}_4^{2-}\))</a></li>
+        <li><a href="#anion-sulphate">Sulphate (\(\text{SO}_4^{2-}\))</a></li>
+        <li><a href="#anion-acetate-phosphate">Acetate (\(\text{CH}_3\text{COO}^-\)) &amp; Phosphate (\(\text{PO}_4^{3-}\))</a></li>
+      </ul>
+    </li>
+    <li><a href="#cation-analysis-overview">Cation Analysis: Group Table &amp; Dry Tests</a>
+      <ul>
+        <li><a href="#dry-tests">Borax Bead, Microcosmic, Charcoal &amp; Cobalt Nitrate Tests</a></li>
+        <li><a href="#cation-group-1">Group 1 (\(\text{Pb}^{2+}, \text{Ag}^+, \text{Hg}_2^{2+}\))</a></li>
+        <li><a href="#cation-group-2">Group 2 (\(\text{Hg}^{2+}, \text{Pb}^{2+}, \text{Bi}^{3+}, \text{Cu}^{2+}, \text{Cd}^{2+}, \text{As}^{3+}, \text{Sb}^{3+}, \text{Sn}^{2+}\))</a></li>
+        <li><a href="#cation-group-3">Group 3 (\(\text{Fe}^{3+}, \text{Cr}^{3+}, \text{Al}^{3+}\))</a></li>
+        <li><a href="#cation-group-4">Group 4 (\(\text{Co}^{2+}, \text{Ni}^{2+}, \text{Mn}^{2+}, \text{Zn}^{2+}\))</a></li>
+        <li><a href="#cation-group-5-6-0">Groups 5, 6 &amp; Group Zero (\(\text{Ba}^{2+}, \text{Sr}^{2+}, \text{Ca}^{2+}, \text{Mg}^{2+}, \text{NH}_4^+\))</a></li>
+      </ul>
+    </li>
+    <li><a href="#p-block-intro">p-Block Elements: Inert Pair Effect &amp; OS Stability</a></li>
+  </ul>
+</nav>
+
+<main class="notes-main">
+
+<!-- ===================== OXIDISING & NON-OXIDISING ACIDS ===================== -->
+<section class="topic">
+<h2 id="oxidising-nonoxidising-acids">Oxidising and Non-Oxidising Acids</h2>
+<table class="compare">
+<tr><th>Oxidising Acid</th><th>Non-Oxidising Acid</th></tr>
+<tr><td><b>Oxidising Power:</b> Anionic part \(&gt; \text{H}^+\).<br>The anionic part prefers to get reduced, so a <b>gas other than \(\text{H}_2\) evolves</b> upon reaction with metals.</td><td><b>Oxidising Power:</b> \(\text{H}^+ &gt;\) Anionic part.<br>\(\text{H}^+\) prefers to get reduced, so <b>\(\text{H}_2\) gas is liberated</b> with active metals having negative SRP.</td></tr>
+<tr><td><b>Examples &amp; Evolved Gas:</b>
+  <ul>
+    <li>Conc. \(\text{HNO}_3 \longrightarrow \text{NO}_2\)</li>
+    <li>Dil. \(\text{HNO}_3 \longrightarrow \text{NO}\)</li>
+    <li>Very dilute \(\text{HNO}_3 \longrightarrow \text{N}_2\text{O}\) (or \(\text{NH}_4\text{NO}_3\))</li>
+    <li>Conc. \(\text{H}_2\text{SO}_4 \longrightarrow \text{SO}_2\)</li>
+    <li>\(\text{HXO}_n\) (oxyacids of halogens, \(\text{HClO}_4\))</li>
+  </ul>
+</td><td><b>Examples:</b>
+  <ul>
+    <li>Dilute \(\text{H}_2\text{SO}_4\)</li>
+    <li>\(\text{HCl}\) (dil. &amp; conc.)</li>
+    <li>\(\text{H}_3\text{PO}_4\)</li>
+    <li>\(\text{H}_2\text{CO}_3\)</li>
+    <li>\(\text{CH}_3\text{COOH}\)</li>
+    <li><i>Note:</i> \(\text{B(OH)}_3\) is a Lewis acid (monobasic weak acid).</li>
+  </ul>
+</td></tr>
+</table>
+
+<p><b>Reaction with Metals Based on Standard Reduction Potential (SRP):</b></p>
+<ul>
+<li><b>Active Metal (\(\text{SRP} = -\text{ve}\)):</b>
+  <ul>
+    <li>With Non-Oxidising Acid \(\longrightarrow\) Liberates <b>\(\text{H}_2\) gas</b>.</li>
+    <li>With Oxidising Acid \(\longrightarrow\) Reacts (evolves \(\text{NO}_2 / \text{NO} / \text{N}_2\text{O} / \text{SO}_2\)).</li>
+  </ul>
+</li>
+<li><b>Noble / Less Reactive Metal (\(\text{SRP} = +\text{ve}\), e.g., \(\text{Cu}, \text{Ag}, \text{Hg}\)):</b>
+  <ul>
+    <li>With Non-Oxidising Acid \(\longrightarrow\) <b>No reaction</b> (no \(\text{H}_2\) gas).</li>
+    <li>With Oxidising Acid \(\longrightarrow\) Reacts (e.g., \(\text{Cu} + \text{conc. HNO}_3 \rightarrow \text{NO}_2\)).</li>
+  </ul>
+</li>
+<li><b>Inert Noble Metals (\(\text{Au}, \text{Pt}\)):</b> Do not react with single oxidising or non-oxidising acids alone (dissolve only in <b>Aqua Regia</b>).</li>
+</ul>
+</section>
+
+<!-- ===================== HEATING EFFECT OF ALL SALTS ===================== -->
+<section class="topic">
+<h2 id="heating-effect-salts">Heating Effect of All Salts</h2>
+
+<h3 id="heating-ammonium">1. Heating Effect of Ammonium Salts (\(\text{NH}_4^+\))</h3>
+<div class="formula-box"><span class="box-label">General Rule</span>
+<ul>
+<li>If the <b>anionic part is an Oxidising Agent</b> (\(\text{NO}_3^-, \text{NO}_2^-, \text{Cr}_2\text{O}_7^{2-}, \text{MnO}_4^-, \text{ClO}_4^-, \text{IO}_3^-\)): <b>Intramolecular redox</b> takes place \(\implies\) <b>\(\text{N}_2\) or \(\text{N}_2\text{O}\) gas</b> is evolved (no \(\text{NH}_3\)!).</li>
+<li>If the <b>anionic part is NOT an Oxidising Agent</b> (\(\text{Cl}^-, \text{SO}_4^{2-}, \text{CO}_3^{2-}, \text{PO}_4^{3-}, \text{S}^{2-}, \text{CN}^-, \text{CH}_3\text{COO}^-, \text{BO}_3^{3-}\)): Simple acid–base dissociation takes place \(\implies\) <b>\(\text{NH}_3\uparrow + \text{Corresponding Acid}\)</b>.</li>
+</ul></div>
+
+<table class="compare">
+<tr><th>Ammonium Salt</th><th>Thermal Decomposition Reaction</th><th>Notes</th></tr>
+<tr><td>\((\text{NH}_4)_2\text{Cr}_2\text{O}_7\)</td><td>\((\text{NH}_4)_2\text{Cr}_2\text{O}_7 \xrightarrow{\Delta} \text{N}_2\uparrow + \text{Cr}_2\text{O}_3 \text{ (green)} + 4\text{H}_2\text{O}\)</td><td>Volcano experiment (NCERT)</td></tr>
+<tr><td>\(\text{NH}_4\text{NO}_2\)</td><td>\(\text{NH}_4\text{NO}_2 \xrightarrow{\Delta} \text{N}_2\uparrow + 2\text{H}_2\text{O}\)</td><td>Pure \(\text{N}_2\) preparation</td></tr>
+<tr><td>\(\text{NH}_4\text{NO}_3\)</td><td>\(\text{NH}_4\text{NO}_3 \xrightarrow{\Delta} \text{N}_2\text{O}\uparrow + 2\text{H}_2\text{O}\)<br>At high temp: \(2\text{NH}_4\text{NO}_3 \rightarrow 2\text{N}_2 + \text{O}_2 + 4\text{H}_2\text{O}\)</td><td>Used in explosive mixtures (RDX, TNT, fuel oil). In \(\text{NH}_4\text{NO}_3\), \(\text{NO}_3^-\) has N in \(+5\) (highest OS), so it only reduces to \(\text{N}_2\text{O}\) (no other N product).</td></tr>
+<tr><td>\(\text{NH}_4\text{ClO}_4\)</td><td>\(2\text{NH}_4\text{ClO}_4 \xrightarrow{\Delta} \text{N}_2\uparrow + \text{Cl}_2\uparrow + 2\text{O}_2\uparrow + 4\text{H}_2\text{O}\)</td><td>NCERT / JEE</td></tr>
+<tr><td>\(\text{N}_2\text{H}_5\text{NO}_2\) (or \(\text{N}_2\text{H}_4 + \text{HNO}_2\))</td><td>\(\text{N}_2\text{H}_4 + \text{HNO}_2 \longrightarrow \text{HN}_3 \text{ (hydrazoic acid)} + 2\text{H}_2\text{O}\)</td><td><b>JEE Advanced!</b></td></tr>
+<tr><td>\((\text{NH}_4)_2\text{CO}_3\)</td><td>\((\text{NH}_4)_2\text{CO}_3 \xrightarrow{\Delta} 2\text{NH}_3\uparrow + \text{H}_2\text{O} + \text{CO}_2\uparrow\)</td><td>\(\text{H}_2\text{CO}_3 \rightarrow \text{H}_2\text{O} + \text{CO}_2\)</td></tr>
+<tr><td>\((\text{NH}_4)_2\text{S}\) / \(\text{NH}_4\text{HS}\)</td><td>\((\text{NH}_4)_2\text{S} \xrightarrow{\Delta} 2\text{NH}_3\uparrow + \text{H}_2\text{S}\uparrow\); \(\text{NH}_4\text{HS} \rightarrow \text{NH}_3 + \text{H}_2\text{S}\)</td><td>Non-oxidising anion</td></tr>
+<tr><td>\((\text{NH}_4)_2\text{SO}_4\)</td><td>\((\text{NH}_4)_2\text{SO}_4 \xrightarrow{\Delta} 2\text{NH}_3\uparrow + \text{H}_2\text{SO}_4\) (or \(\text{NH}_4\text{HSO}_4 + \text{NH}_3\))</td><td>Non-oxidising anion</td></tr>
+<tr><td>\((\text{NH}_4)_3\text{PO}_4\) / \((\text{NH}_4)_3\text{BO}_3\)</td><td>\((\text{NH}_4)_3\text{PO}_4 \xrightarrow{\Delta} 3\text{NH}_3\uparrow + \text{H}_3\text{PO}_4\); \((\text{NH}_4)_3\text{BO}_3 \xrightarrow{\Delta} 3\text{NH}_3\uparrow + \text{H}_3\text{BO}_3\)</td><td>Non-oxidising anion</td></tr>
+<tr><td>\(\text{NH}_4\text{X}\) / \(\text{NH}_4\text{CN}\) / \(\text{CH}_3\text{COONH}_4\)</td><td>\(\text{NH}_4\text{X} \xrightarrow{\Delta} \text{NH}_3 + \text{HX}\); \(\text{NH}_4\text{CN} \rightarrow \text{NH}_3 + \text{HCN}\); \(\text{CH}_3\text{COONH}_4 \rightarrow \text{CH}_3\text{COOH} + \text{NH}_3\)</td><td>Acidic + basic \(\rightarrow\) neutral</td></tr>
+</table>
+
+<h3 id="heating-carbonate-bicarbonate">2. Heating Effect of Carbonates (\(\text{CO}_3^{2-}\)) and Bicarbonates (\(\text{HCO}_3^-\))</h3>
+<ul>
+<li><b>Carbonates (\(\text{MCO}_3\)):</b>
+  <ul>
+    <li><b>\(\text{Na}_2\text{CO}_3, \text{K}_2\text{CO}_3, \text{Rb}_2\text{CO}_3, \text{Cs}_2\text{CO}_3\):</b> <b>Do NOT decompose</b> on heating; they simply melt (thermally stable due to low polarising power).</li>
+    <li><b>\(\text{Li}_2\text{CO}_3\) &amp; all other metal carbonates:</b> \(\text{MCO}_3 \xrightarrow{\Delta} \text{Metal Oxide} + \text{CO}_2\uparrow\).</li>
+    <li><b>\(\text{Ag}_2\text{CO}_3\) &amp; \(\text{HgCO}_3\):</b> Because \(\text{Ag}_2\text{O}\) (black) and \(\text{HgO}\) (orange/yellow) are thermally unstable above \(700\text{–}800^\circ\text{C}\), they further decompose to the free metal + \(\text{O}_2\):
+      <br>\(\text{Ag}_2\text{CO}_3 \xrightarrow{\Delta} \text{Ag}_2\text{O} + \text{CO}_2 \xrightarrow{\Delta} 2\text{Ag} + \tfrac{1}{2}\text{O}_2\uparrow + \text{CO}_2\uparrow\)
+      <br>\(\text{HgCO}_3 \xrightarrow{\Delta} \text{HgO} + \text{CO}_2 \xrightarrow{\Delta} \text{Hg} + \tfrac{1}{2}\text{O}_2\uparrow + \text{CO}_2\uparrow\)</li>
+  </ul>
+</li>
+<li><b>Bicarbonates (\(\text{MHCO}_3\)):</b>
+  <ul>
+    <li>Only \(\text{NaHCO}_3, \text{KHCO}_3, \text{RbHCO}_3, \text{CsHCO}_3\) exist in the <b>solid state</b>; all other bicarbonates exist only in <b>aqueous solution</b>.</li>
+    <li>All bicarbonates decompose on heating: \(2\text{MHCO}_3 \xrightarrow{\Delta} \text{Metal Carbonate} + \text{H}_2\text{O} + \text{CO}_2\uparrow\) (which further gives Metal Oxide + \(\text{CO}_2\) if the carbonate is thermally unstable).</li>
+  </ul>
+</li>
+<li><b>Important Examples &amp; Colours:</b>
+  <ul>
+    <li>\(\text{CaCO}_3 \xrightarrow{\Delta} \text{CaO} + \text{CO}_2\uparrow\); \(\text{Li}_2\text{CO}_3 \xrightarrow{\Delta} \text{Li}_2\text{O} + \text{CO}_2\uparrow\); \(\text{MgCO}_3 \xrightarrow{\Delta} \text{MgO} + \text{CO}_2\uparrow\).</li>
+    <li>\(\text{ZnCO}_3 \xrightarrow{\Delta} \text{ZnO} + \text{CO}_2\uparrow\): <b>\(\text{ZnO}\) is white when cold and yellow when hot</b> (due to metal-excess lattice defect / F-centres).</li>
+    <li><b>Malachite (green):</b> \(\text{CuCO}_3\cdot\text{Cu(OH)}_2 \xrightarrow{\Delta} 2\text{CuO} \text{ (black)} + \text{CO}_2\uparrow + \text{H}_2\text{O}\); <b>Azurite (blue):</b> \(2\text{CuCO}_3\cdot\text{Cu(OH)}_2\).</li>
+    <li><b>White Lead:</b> \(2\text{PbCO}_3\cdot\text{Pb(OH)}_2 \xrightarrow{\Delta} 3\text{PbO} + \text{H}_2\text{O} + 2\text{CO}_2\uparrow\); in excess \(\text{O}_2\) (\(400\text{–}500^\circ\text{C}\)), \(\text{PbO}\) forms <b>Red Lead (\(\text{Pb}_3\text{O}_4\))</b>, which on strong heating gives \(\text{PbO} + \tfrac{1}{2}\text{O}_2\). Note: <b>\(\text{PbO}\) is yellow when cold (Massicot) and red when hot (Litharge)</b>.</li>
+  </ul>
+</li>
+</ul>
+
+<h3 id="heating-oxalate-formate-azide-acetate">3. Oxalates, Formates, Azides &amp; Acetates</h3>
+<ul>
+<li><b>Azide Salts (\(\text{N}_3^-\)):</b>
+  \[ \text{Metal Azide} \xrightarrow{\Delta} \text{M}(s) + \text{N}_2(g)\uparrow \quad (\text{gives spectroscopically pure }\text{N}_2\text{!}) \]
+  Examples: \(2\text{NaN}_3 \xrightarrow{\Delta} 2\text{Na}(s) + 3\text{N}_2\uparrow\) (<b>used in car airbags!</b>), \(\text{Ba(N}_3)_2 \xrightarrow{\Delta} \text{Ba}(s) + 3\text{N}_2\uparrow\), \(2\text{CsN}_3 \xrightarrow{\Delta} 2\text{Cs}(s) + 3\text{N}_2\uparrow\).</li>
+<li><b>Oxalate Salts (\(\text{C}_2\text{O}_4^{2-}\)):</b>
+  <ul>
+    <li>\(\text{Na}_2\text{C}_2\text{O}_4, \text{K}_2\text{C}_2\text{O}_4, \text{Rb}_2\text{C}_2\text{O}_4, \text{Cs}_2\text{C}_2\text{O}_4 \xrightarrow{\Delta} \text{Metal Carbonate} + \text{CO}\uparrow\) (at high temp: \(\text{Na}_2\text{C}_2\text{O}_4 \rightarrow \text{Na}_2\text{CO}_3 + \text{CO}\uparrow + \text{C}\)).</li>
+    <li>Other metal oxalates: \(\text{MC}_2\text{O}_4 \xrightarrow{\Delta} \text{Metal Oxide} + \text{CO}\uparrow + \text{CO}_2\uparrow\) (e.g., \(\text{FeC}_2\text{O}_4 \rightarrow \text{FeO} + \text{CO} + \text{CO}_2\); \(\text{SnC}_2\text{O}_4 \rightarrow \text{SnO} + \text{CO} + \text{CO}_2\)).</li>
+    <li><b>\(\text{Ag}_2\text{C}_2\text{O}_4\) &amp; \(\text{HgC}_2\text{O}_4\):</b> Give free metal + \(2\text{CO}_2\uparrow\) (no \(\text{CO}\), because \(\text{Ag}_2\text{O}/\text{HgO}\) oxidises \(\text{CO}\) to \(\text{CO}_2\)).</li>
+  </ul>
+</li>
+<li><b>Acetate Salts (\(\text{CH}_3\text{COO}^-\)):</b>
+  <ul>
+    <li>\(\text{CH}_3\text{COONa} / \text{K} / \text{Rb} / \text{Cs}\): Stable carbonate forms, releasing ethane (\(\text{CH}_3\text{–CH}_3\)) / volatile vapours on strong heating.</li>
+    <li>Divalent metal acetates (\(\text{Ca}, \text{Ba}, \text{Mg}, \text{Pb}, \text{Be}\)): \(\text{M(CH}_3\text{COO)}_2 \xrightarrow{\Delta} \text{MO} + \text{CO}_2\uparrow + \text{CH}_3\text{COCH}_3\) (acetone)!</li>
+    <li>\(\text{CH}_3\text{COOAg} \xrightarrow{\Delta} \text{Ag} + \text{O}_2 + \text{CO}_2\uparrow\); \(\text{Hg(CH}_3\text{COO)}_2 \xrightarrow{\Delta} \text{Hg} + \text{O}_2 + \text{CO}_2\uparrow + \text{CH}_3\text{COCH}_3\).</li>
+  </ul>
+</li>
+<li><b>Formate Salts (\(\text{HCOO}^-\)):</b>
+  \[ 2\text{MHCOO} \xrightarrow{\Delta} \text{Metal Carbonate} + \text{HCHO} \text{ (formaldehyde)} \quad \text{or}\quad \text{M}_2\text{C}_2\text{O}_4 + \text{H}_2\uparrow \quad (\text{at } 360^\circ\text{C for }\text{HCOONa}) \]
+  <i>Exception:</i> \(\text{HCOOAg} \xrightarrow{\Delta} \text{Ag} + \text{CO}_2\uparrow + \text{H}_2\uparrow\) (or \(\text{HCOOH}\)).</li>
+</ul>
+
+<h3 id="heating-chlorate-permanganate-dichromate">4. Chlorates, Permanganates &amp; Dichromates</h3>
+<ul>
+<li>\(2\text{KClO}_3 \xrightarrow{\Delta} 2\text{KCl} + 3\text{O}_2\uparrow\) (with \(\text{MnO}_2\) catalyst).</li>
+<li>\(2\text{KMnO}_4 \xrightarrow{\Delta} \text{K}_2\text{MnO}_4 \text{ (green)} + \text{MnO}_2 \text{ (black)} + \text{O}_2\uparrow\).</li>
+<li>\(4\text{K}_2\text{Cr}_2\text{O}_7 \xrightarrow{\Delta} 4\text{K}_2\text{CrO}_4 \text{ (yellow)} + 2\text{Cr}_2\text{O}_3 \text{ (green)} + 3\text{O}_2\uparrow\).</li>
+</ul>
+
+<h3 id="heating-chloride-pseudohalide">5. Heating Effect of Chlorides &amp; Pseudo-Halides</h3>
+<ul>
+<li><b>Anhydrous Higher-OS Metal Chlorides:</b> Decompose to lower OS chloride + \(\text{Cl}_2\uparrow\):
+  <br>\(\text{AuCl}_3 \xrightarrow{\Delta} \text{AuCl} + \text{Cl}_2\uparrow\); \(2\text{FeCl}_3 \xrightarrow{\Delta} 2\text{FeCl}_2 + \text{Cl}_2\uparrow\); \(\text{PbCl}_4 \xrightarrow{\Delta} \text{PbCl}_2 + \text{Cl}_2\uparrow\); \(2\text{CuCl}_2 \xrightarrow{\Delta} \text{Cu}_2\text{Cl}_2 + \text{Cl}_2\uparrow\).</li>
+<li><b>Pseudo-Halides (\(\text{CN}^-, \text{OCN}^-, \text{SCN}^-, \text{SeCN}^-, \text{N}_3^-\)):</b> Anions having at least one N atom whose properties resemble halide ions:
+  <br>\(\text{Pb(CN)}_4 \xrightarrow{\Delta} \text{Pb(CN)}_2 + (\text{CN})_2\uparrow\) (cyanogen); \(\text{Pb(SCN)}_4 \xrightarrow{\Delta} \text{Pb(SCN)}_2 + (\text{SCN})_2\uparrow\) (thiocyanogen).</li>
+<li><b>Hydrated Metal Chlorides:</b>
+  <ul>
+    <li><b>Covalent / High-polarising-power hydrated chlorides</b> undergo hydrolysis on heating to give <b>Metal Oxide + \(\text{HCl}\uparrow + \text{H}_2\text{O}\)</b>:
+      <br>\(\text{MgCl}_2\cdot 6\text{H}_2\text{O} \xrightarrow{\Delta} \text{MgO} + 2\text{HCl}\uparrow + 5\text{H}_2\text{O}\); \(\text{BeCl}_2\cdot 2\text{H}_2\text{O} \xrightarrow{\Delta} \text{BeO} + 2\text{HCl} + \text{H}_2\text{O}\)
+      <br>\(2\text{AlCl}_3\cdot 6\text{H}_2\text{O} \xrightarrow{\Delta} \text{Al}_2\text{O}_3 + 6\text{HCl} + 9\text{H}_2\text{O}\); \(2\text{FeCl}_3\cdot 6\text{H}_2\text{O} \xrightarrow{\Delta} \text{Fe}_2\text{O}_3 + 6\text{HCl} + 9\text{H}_2\text{O}\)
+      <br>\(\text{MCl}_2\cdot 2\text{H}_2\text{O} \xrightarrow{\Delta} \text{MO} + 2\text{HCl} + \text{H}_2\text{O}\) (for \(\text{M} = \text{Cu}^{2+}, \text{Zn}^{2+}, \text{Sn}^{2+}\), having \(18\text{e}^-\) or \((18+2)\text{e}^-\) configuration).</li>
+    <li><b>Ionic hydrated chlorides</b> simply lose water to give the anhydrous salt:
+      <br>\(\text{CaCl}_2\cdot 6\text{H}_2\text{O} \xrightarrow{\Delta} \text{CaCl}_2 + 6\text{H}_2\text{O}\uparrow\)
+      <br>\([\text{Co(H}_2\text{O)}_6]\text{Cl}_2 \text{ (pink)} \xrightarrow{\Delta} \text{CoCl}_2 \text{ (blue)} + 6\text{H}_2\text{O}\).</li>
+  </ul>
+</li>
+</ul>
+
+<h3 id="heating-sulphate-nitrate">6. Heating Effect of Sulphates (\(\text{SO}_4^{2-}\)) &amp; Nitrates (\(\text{NO}_3^-\))</h3>
+<ul>
+<li><b>Sulphate Salts:</b>
+  <ul>
+    <li>\(\text{Na}_2\text{SO}_4, \text{K}_2\text{SO}_4, \text{Rb}_2\text{SO}_4, \text{Cs}_2\text{SO}_4\): Do not decompose; melt on heating.</li>
+    <li>Hydrated sulphates first lose water of crystallisation, then at \(T < 800^\circ\text{C}\) give \(\text{MO} + \text{SO}_3\uparrow\), and at \(T > 800^\circ\text{C}\) \(\text{SO}_3\) dissociates to \(\text{SO}_2 + \tfrac{1}{2}\text{O}_2\):
+      <ul>
+        <li><b>Gypsum:</b> \(\text{CaSO}_4\cdot 2\text{H}_2\text{O} \xrightarrow{120^\circ\text{C}} \text{CaSO}_4\cdot\tfrac{1}{2}\text{H}_2\text{O} \text{ (POP)} \xrightarrow{200^\circ\text{C}} \text{CaSO}_4 \text{ (Dead burnt plaster)} \xrightarrow{>800^\circ\text{C}} \text{CaO} + \text{SO}_2 + \tfrac{1}{2}\text{O}_2\).</li>
+        <li><b>White Vitriol:</b> \(\text{ZnSO}_4\cdot 7\text{H}_2\text{O} \xrightarrow{70^\circ\text{C}} \text{ZnSO}_4\cdot 6\text{H}_2\text{O} \rightarrow \text{ZnSO}_4 \xrightarrow{<800^\circ\text{C}} \text{ZnO} + \text{SO}_3 \xrightarrow{>800^\circ\text{C}} \text{ZnO} + \text{SO}_2 + \tfrac{1}{2}\text{O}_2\).</li>
+        <li><b>Blue Vitriol:</b> \([\text{Cu(H}_2\text{O)}_4]\text{SO}_4\cdot\text{H}_2\text{O} \text{ (blue)} \xrightarrow{\Delta} \text{CuSO}_4 \text{ (white)} \xrightarrow{>720^\circ\text{C}} \text{CuO} \text{ (black)} + \text{SO}_2 + \tfrac{1}{2}\text{O}_2\).</li>
+        <li><b>Green Vitriol:</b> \(2[\text{Fe(H}_2\text{O)}_6]\text{SO}_4\cdot\text{H}_2\text{O} \xrightarrow{\Delta} \text{Fe}_2\text{O}_3 + \text{SO}_2\uparrow + \text{SO}_3\uparrow + 14\text{H}_2\text{O}\) (intramolecular redox; both \(\text{SO}_2\) and \(\text{SO}_3\) are formed!).</li>
+        <li><b>\(\text{SnSO}_4\):</b> \(\text{SnSO}_4 \xrightarrow{\Delta} \text{SnO}_2 + 2\text{SO}_2\uparrow\) (<b>no \(\text{SO}_3\) formed</b> because \(\text{Sn}^{2+}\) is oxidised to \(\text{Sn}^{4+}\) by \(\text{SO}_3\)).</li>
+      </ul>
+    </li>
+  </ul>
+</li>
+<li><b>Nitrate Salts (\(\text{NO}_3^-\)):</b>
+  <ul>
+    <li><b>\(\text{NaNO}_3, \text{KNO}_3, \text{RbNO}_3, \text{CsNO}_3\):</b> On mild heating give <b>Metal Nitrite + \(\text{O}_2\uparrow\)</b> (\(2\text{KNO}_3 \rightarrow 2\text{KNO}_2 + \text{O}_2\uparrow\)); on further strong heating give Metal Oxide + \(\text{N}_2 + \text{O}_2\).</li>
+    <li><b>\(\text{LiNO}_3\) &amp; all other metal nitrates:</b> Give <b>Metal Oxide + \(\text{NO}_2\uparrow\) (brown gas) + \(\text{O}_2\uparrow\)</b> (colourless gas), e.g., \(2\text{Pb(NO}_3)_2 \rightarrow 2\text{PbO} + 4\text{NO}_2\uparrow + \text{O}_2\uparrow\).</li>
+    <li><b>\(\text{AgNO}_3\) &amp; \(\text{Hg(NO}_3)_2\):</b> Give <b>Free Metal + \(\text{NO}_2\uparrow + \text{O}_2\uparrow\)</b> (\(2\text{AgNO}_3 \rightarrow 2\text{Ag} + 2\text{NO}_2\uparrow + \text{O}_2\uparrow\)).</li>
+    <li><b>Basic Beryllium Nitrate \(\text{Be}_4\text{O(NO}_3)_6\):</b> Formed on heating hydrated \(\text{Be(NO}_3)_2\) (isostructural with basic beryllium acetate; central \(\text{O}^{2-}\) is tetrahedrally surrounded by 4 \(\text{Be}^{2+}\) ions, with 6 bridging \(\text{NO}_3^-\) groups).</li>
+    <li><b>Uranyl Nitrate Dihydrate \([\text{UO}_2(\text{NO}_3)_2(\text{H}_2\text{O})_2]\):</b> Linear \(\text{O=U=O}^{2+}\) unit coordinated equatorially to two bidentate \(\text{NO}_3^-\) groups and two \(\text{H}_2\text{O}\) molecules (\(\text{CN} = 8\), hexagonal bipyramidal).</li>
+  </ul>
+</li>
+</ul>
+
+<figure class="fig">
+<svg viewBox="0 0 640 215" role="img" aria-label="Structures of Be4O(NO3)6 and [UO2(NO3)2(H2O)2]">
+  <!-- Be4O(NO3)6 -->
+  <text x="145" y="110" class="s-txt" font-weight="bold" fill="var(--c-pos)">O</text>
+  <text x="142" y="32" class="s-txt" font-weight="bold">Be</text>
+  <text x="142" y="182" class="s-txt" font-weight="bold">Be</text>
+  <text x="55" y="110" class="s-txt" font-weight="bold">Be</text>
+  <text x="230" y="110" class="s-txt" font-weight="bold">Be</text>
+  <line x1="150" y1="38" x2="150" y2="96" class="s-line"/>
+  <line x1="150" y1="116" x2="150" y2="168" class="s-line"/>
+  <line x1="74" y1="106" x2="140" y2="106" class="s-line"/>
+  <line x1="160" y1="106" x2="226" y2="106" class="s-line"/>
+  <!-- Bridging NO3 -->
+  <path d="M138 30 L95 55 L65 94" class="s-dash"/><text x="72" y="55" class="s-sm">NO₃⁻</text>
+  <path d="M162 30 L205 55 L235 94" class="s-dash"/><text x="200" y="55" class="s-sm">NO₃⁻</text>
+  <path d="M65 116 L95 155 L138 178" class="s-dash"/><text x="72" y="162" class="s-sm">NO₃⁻</text>
+  <path d="M235 116 L205 155 L162 178" class="s-dash"/><text x="200" y="162" class="s-sm">NO₃⁻</text>
+  <text x="85" y="205" class="s-txt" font-weight="bold">Be₄O(NO₃)₆ (6 bridging NO₃⁻)</text>
+
+  <line x1="315" y1="15" x2="315" y2="205" class="s-dash"/>
+
+  <!-- [UO2(NO3)2(H2O)2] -->
+  <text x="468" y="108" class="s-txt" font-weight="bold" font-size="14">U</text>
+  <line x1="473" y1="90" x2="473" y2="42" class="s-line"/><text x="468" y="34" class="s-txt" font-weight="bold">O</text>
+  <line x1="473" y1="114" x2="473" y2="162" class="s-line"/><text x="468" y="176" class="s-txt" font-weight="bold">O</text>
+  <!-- Left bidentate NO3 -->
+  <text x="405" y="82" class="s-txt">O</text><text x="405" y="132" class="s-txt">O</text>
+  <text x="365" y="108" class="s-txt">N=O</text>
+  <path d="M418 82 L464 98" class="s-thin ar"/>
+  <path d="M418 126 L464 110" class="s-thin ar"/>
+  <path d="M402 80 L380 96 M402 126 L380 112" class="s-thin"/>
+  <!-- Right bidentate NO3 -->
+  <text x="530" y="82" class="s-txt">O</text><text x="530" y="132" class="s-txt">O</text>
+  <text x="560" y="108" class="s-txt">N=O</text>
+  <path d="M526 82 L482 98" class="s-thin ar"/>
+  <path d="M526 126 L482 110" class="s-thin ar"/>
+  <path d="M542 80 L558 96 M542 126 L558 112" class="s-thin"/>
+  <!-- Two H2O -->
+  <text x="395" y="45" class="s-txt">H₂O</text><path d="M422 48 L464 94" class="s-thin ar"/>
+  <text x="525" y="165" class="s-txt">OH₂</text><path d="M524 156 L482 112" class="s-thin ar"/>
+  <text x="395" y="205" class="s-txt" font-weight="bold">[UO₂(NO₃)₂(H₂O)₂] (CN = 8)</text>
+</svg>
+<figcaption>Structures of basic beryllium nitrate Be₄O(NO₃)₆ and uranyl nitrate dihydrate [UO₂(NO₃)₂(H₂O)₂].</figcaption>
+</figure>
+</section>
+<!-- ===================== IMPORTANT LAB REAGENTS ===================== -->
+<section class="topic">
+<h2 id="important-lab-reagents">Important Lab Reagents</h2>
+
+<p><b>Nitrogen Oxides Interconversion Note:</b></p>
+\[ 2\text{NO}_2 \text{ (brown, paramagnetic)} \underset{\text{heat}}{\overset{\text{cool}}{\rightleftharpoons}} \text{N}_2\text{O}_4 \text{ (colourless solid/liquid, diamagnetic)} \]
+\[ \text{NO} + \text{NO}_2 \xrightarrow{250\text{ K } (-23^\circ\text{C})} \text{N}_2\text{O}_3 \text{ (blue solid/liquid)}, \qquad 2\text{NO} + \text{N}_2\text{O}_4 \longrightarrow 2\text{N}_2\text{O}_3 \]
+
+<h3 id="reagent-h2so4">1. Sulphuric Acid (\(\text{H}_2\text{SO}_4\) — King of Chemicals)</h3>
+<p>Diprotic strong acid (\(K_{a1} \gg K_{a2}\); \(K_{a1} \approx 10^3, K_{a2} = 1.2 \times 10^{-2}\)). Acts as: (i) Acid, (ii) Oxidising agent (when hot &amp; conc.), and (iii) Excellent dehydrating agent (when conc.).</p>
+
+<ul>
+<li><b>Contact Process Preparation:</b>
+  <br>\(\text{S} + \text{O}_2 \rightarrow \text{SO}_2\uparrow\) or \(4\text{FeS}_2 \text{ (iron pyrites)} + 11\text{O}_2 \rightarrow 2\text{Fe}_2\text{O}_3 + 8\text{SO}_2\uparrow\)
+  <br>\(2\text{SO}_2(g) + \text{O}_2(g) \xrightarrow{\text{V}_2\text{O}_5,\ 720\text{ K},\ 2\text{ bar}} 2\text{SO}_3(g)\)
+  <br>\(\text{SO}_3 + \text{H}_2\text{SO}_4 \longrightarrow \text{H}_2\text{S}_2\text{O}_7 \text{ (Oleum / fuming }\text{H}_2\text{SO}_4\text{)} \xrightarrow{+\text{H}_2\text{O}} 2\text{H}_2\text{SO}_4\). (Note: \(\text{SO}_3\) is not dissolved directly in \(\text{H}_2\text{O}\) because it forms a dense acid fog).</li>
+<li><b>Acidic Nature (Dilute \(\text{H}_2\text{SO}_4\)):</b>
+  <ul>
+    <li>Active Metal + dil. \(\text{H}_2\text{SO}_4 \longrightarrow \text{Metal Sulphate} + \text{H}_2\uparrow\) (except \(\text{Pb}\), which forms an insoluble protective layer of \(\text{PbSO}_4\)).</li>
+    <li>Basic Metal Oxide + \(\text{H}_2\text{SO}_4 \longrightarrow \text{Metal Sulphate} + \text{H}_2\text{O}\).</li>
+    <li>\(\text{MCO}_3 / \text{MHCO}_3 + \text{H}_2\text{SO}_4 \longrightarrow \text{Metal Sulphate} + \text{H}_2\text{O} + \text{CO}_2\uparrow\).</li>
+    <li>\(\text{MNO}_2 + \text{H}_2\text{SO}_4 \longrightarrow \text{MHSO}_4 + \text{HNO}_2\) (\(3\text{HNO}_2 \rightarrow \text{HNO}_3 + 2\text{NO} + \text{H}_2\text{O}\) or \(2\text{HNO}_2 \rightarrow \text{H}_2\text{O} + \text{NO} + \text{NO}_2\)).</li>
+    <li>\(\text{FeS} + \text{H}_2\text{SO}_4 \longrightarrow \text{FeSO}_4 + \text{H}_2\text{S}\uparrow\); \(\text{Na}_2\text{SO}_3 + \text{H}_2\text{SO}_4 \longrightarrow \text{Na}_2\text{SO}_4 + \text{H}_2\text{O} + \text{SO}_2\uparrow\).</li>
+    <li>\(\text{Na}_2\text{S}_2\text{O}_3 + \text{H}_2\text{SO}_4 \longrightarrow \text{Na}_2\text{SO}_4 + \text{H}_2\text{O} + \text{SO}_2\uparrow + \text{S}\downarrow\) (white/yellow turbidity).</li>
+  </ul>
+</li>
+<li><b>Oxidising Nature (Hot Concentrated \(\text{H}_2\text{SO}_4 \longrightarrow \text{H}_2\text{O} + \text{SO}_2 + [\text{O}]\)):</b>
+  <ul>
+    <li><b>Metals (\(\text{Zn}, \text{Cu}\)):</b> \(\text{Zn} + 2\text{H}_2\text{SO}_4 \text{ (conc.)} \longrightarrow \text{ZnSO}_4 + \text{SO}_2\uparrow + 2\text{H}_2\text{O}\) (here 1 mole \(\text{H}_2\text{SO}_4\) acts as OA and 1 mole acts as acid, so \(n\text{-factor} < 2\)).</li>
+    <li><b>Non-metals &amp; Metalloids:</b> \(\text{C} + 2\text{H}_2\text{SO}_4 \text{ (conc.)} \longrightarrow \text{CO}_2\uparrow + 2\text{SO}_2\uparrow + 2\text{H}_2\text{O}\) (here all \(\text{H}_2\text{SO}_4\) acts as OA); \(\text{S}_8 + 16\text{H}_2\text{SO}_4 \rightarrow 24\text{SO}_2 + 16\text{H}_2\text{O}\); \(\text{P}_4 \rightarrow \text{H}_3\text{PO}_4 + \text{SO}_2\).</li>
+    <li><b>With Halides (Oxidising power: \(\text{F}_2 &gt; \text{Cl}_2 &gt; \text{conc. H}_2\text{SO}_4 &gt; \text{Br}_2 &gt; \text{I}_2\)):</b>
+      <ul>
+        <li>\(\text{CaF}_2 + \text{H}_2\text{SO}_4 \rightarrow \text{CaSO}_4 + 2\text{HF}\) (no oxidation)</li>
+        <li>\(\text{NaCl} + \text{H}_2\text{SO}_4 \rightarrow \text{NaHSO}_4 + \text{HCl}\) (no oxidation)</li>
+        <li>\(2\text{NaBr} + 2\text{H}_2\text{SO}_4 \text{ (conc.)} \rightarrow \text{Na}_2\text{SO}_4 + \text{Br}_2\uparrow \text{ (reddish-brown fumes)} + \text{SO}_2\uparrow + 2\text{H}_2\text{O}\)</li>
+        <li>\(8\text{NaI} + 5\text{H}_2\text{SO}_4 \text{ (conc.)} \rightarrow 4\text{Na}_2\text{SO}_4 + 4\text{I}_2\uparrow \text{ (violet vapours)} + \text{H}_2\text{S}\uparrow \text{ (or }\text{S}, \text{SO}_2\text{)} + 4\text{H}_2\text{O}\).</li>
+      </ul>
+    </li>
+  </ul>
+</li>
+<li><b>Dehydrating Action (Due to High Hydration Enthalpy; Oxidation State Remains Constant):</b>
+  <ul>
+    <li>\(\text{HCOOH (formic acid)} \xrightarrow{\text{conc. H}_2\text{SO}_4} \text{H}_2\text{O} + \text{CO}\uparrow\)</li>
+    <li>\(\text{H}_2\text{C}_2\text{O}_4 \text{ (oxalic acid)} \xrightarrow{\text{conc. H}_2\text{SO}_4} \text{H}_2\text{O} + \text{CO}\uparrow + \text{CO}_2\uparrow\)</li>
+    <li>\(\text{CH}_2(\text{COOH})_2 \text{ (malonic acid)} \xrightarrow{\text{P}_4\text{O}_{10},\ \Delta} 2\text{H}_2\text{O} + \text{C}_3\text{O}_2 \text{ (carbon suboxide, }\text{O=C=C=C=O}\text{)}\)</li>
+    <li>\(\text{C}_6\text{H}_{12}\text{O}_6 \text{ (glucose)} \xrightarrow{\text{conc. H}_2\text{SO}_4} 6\text{C} \text{ (black char)} + 6\text{H}_2\text{O}\); \(\text{C}_{12}\text{H}_{22}\text{O}_{11} \text{ (sucrose)} \xrightarrow{\text{conc. H}_2\text{SO}_4} 12\text{C} + 11\text{H}_2\text{O}\) (charring of sugar).</li>
+    <li>Dehydration of oxyacids uses \(\text{P}_4\text{O}_{10}\) (\(\text{P}_4\text{O}_{10} &gt; \text{conc. H}_2\text{SO}_4\)): \(2\text{HNO}_3 + \text{P}_4\text{O}_{10} \rightarrow \text{N}_2\text{O}_5 + 4\text{HPO}_3\); \(2\text{HClO}_4 + \text{P}_4\text{O}_{10} \rightarrow \text{Cl}_2\text{O}_7 + 4\text{HPO}_3\).</li>
+    <li>Graphite + conc. \(\text{HNO}_3 \longrightarrow \text{C}_6(\text{COOH})_6\) (Mellitic acid).</li>
+  </ul>
+</li>
+<li><b>Drying of Gases:</b>
+  <ul>
+    <li>Acidic &amp; neutral gases (\(\text{HCl}, \text{SO}_2, \text{CO}_2, \text{O}_2, \text{N}_2, \text{N}_2\text{O}, \text{CO}\)) can be dried using <b>conc. \(\text{H}_2\text{SO}_4\)</b>.</li>
+    <li>Basic gas (\(\text{NH}_3\)) and reducing gases (\(\text{HBr}, \text{HI}, \text{H}_2\text{S}, \text{PH}_3\)) <b>cannot</b> be dried with conc. \(\text{H}_2\text{SO}_4\).</li>
+    <li><b>Question:</b> Ammonia gas (\(\text{NH}_3\)) is dried using <b>Quicklime (\(\text{CaO}\))</b>—<i>not</i> anhydrous \(\text{CaCl}_2\) (forms \(\text{CaCl}_2\cdot 8\text{NH}_3\)), \(\text{P}_4\text{O}_{10}\), or conc. \(\text{H}_2\text{SO}_4\) (reacts chemically).</li>
+  </ul>
+</li>
+</ul>
+
+<h3 id="reagent-hno3">2. Nitric Acid (\(\text{HNO}_3\))</h3>
+<ul>
+<li><b>Ostwald Process:</b>
+  <ol>
+    <li>\(4\text{NH}_3(g) + 5\text{O}_2(g) \xrightarrow{\text{Pt–Rh gauze},\ 500\text{ K},\ 9\text{ bar}} 4\text{NO}(g) + 6\text{H}_2\text{O}(g)\)</li>
+    <li>\(2\text{NO}(g) + \text{O}_2(g) \longrightarrow 2\text{NO}_2(g)\)</li>
+    <li>\(3\text{NO}_2(g) + \text{H}_2\text{O}(l) \longrightarrow 2\text{HNO}_3(aq) + \text{NO}(g)\) (recycled) \(\rightarrow\) concentrated to \(68\%\) by distillation and \(98\%\) by dehydration with conc. \(\text{H}_2\text{SO}_4\).</li>
+  </ol>
+  <i>(Also Birkeland–Eyde process: \(\text{N}_2 + \text{O}_2 \xrightarrow{\text{electric arc}} 2\text{NO} \rightarrow \text{NO}_2 \rightarrow \text{HNO}_3\).)</i></li>
+<li><b>Yellowing on Standing:</b> Pure \(\text{HNO}_3\) is colourless, but turns yellow on exposure to light due to photodecomposition into \(\text{NO}_2\):
+  \[ 4\text{HNO}_3 \xrightarrow{h\nu} 2\text{H}_2\text{O} + 4\text{NO}_2\uparrow \text{ (brown)} + \text{O}_2\uparrow \]</li>
+<li><b>Passivity:</b> \(\text{Be}, \text{Al}, \text{Fe}, \text{Cr}, \text{Ni}\) do not react with concentrated \(\text{HNO}_3\) due to formation of a thin, inert protective oxide film on their surface.</li>
+<li><b>Oxidising Behaviour of \(\text{HNO}_3\) with Metals &amp; Non-Metals:</b></li>
+</ul>
+
+<table class="compare">
+<tr><th>Reactant Type</th><th>Conc. \(\text{HNO}_3\)</th><th>Dilute \(\text{HNO}_3\)</th><th>Very Dilute \(\text{HNO}_3\)</th></tr>
+<tr><td><b>Active Metals (\(\text{SRP} = -\text{ve}\), e.g., \(\text{Zn}, \text{Fe}, \text{Sn}\))</b></td><td>Metal nitrate + \(\text{NO}_2\uparrow\)</td><td>Metal nitrate + \(\text{N}_2\text{O}\uparrow\) (for \(\text{Zn, Fe}\))<br>or \(\text{NH}_4\text{NO}_3\) (for \(\text{Sn}\))</td><td>Metal nitrate + \(\text{NH}_4\text{NO}_3\)<br><b>Exception (\(\text{Mg}\) &amp; \(\text{Mn}\)):</b> Liberate <b>\(\text{H}_2\uparrow\)</b>!<br><i>Mnemonic: "मन, मांगे hydrogen" (\(\text{Mn, Mg}\))</i></td></tr>
+<tr><td><b>Less Reactive Metals (\(\text{SRP} = +\text{ve}\) &amp; \(\text{Pb}\): \(\text{Cu}, \text{Ag}, \text{Hg}, \text{Pb}\))</b></td><td>Metal nitrate + \(\text{NO}_2\uparrow\)</td><td>Metal nitrate + \(\text{NO}\uparrow\)</td><td>No reaction</td></tr>
+<tr><td><b>Non-metals &amp; Metalloids (\(\text{C}, \text{S}_8, \text{P}_4, \text{I}_2, \text{As}, \text{Sb}\))</b></td><td>Oxyacid (\(\text{CO}_2, \text{H}_2\text{SO}_4, \text{H}_3\text{PO}_4, \text{HIO}_3\)) + \(\text{NO}_2\uparrow\)</td><td>No reaction (generally)</td><td>No reaction</td></tr>
+</table>
+
+<ul>
+<li><b>Reaction of Lead &amp; Lead Oxides with \(\text{HNO}_3\):</b>
+  <ul>
+    <li>\(\text{Pb} + 4\text{HNO}_3 \text{ (conc.)} \longrightarrow \text{Pb(NO}_3)_2 + 2\text{NO}_2\uparrow + 2\text{H}_2\text{O}\); \(\quad 3\text{Pb} + 8\text{HNO}_3 \text{ (dil.)} \longrightarrow 3\text{Pb(NO}_3)_2 + 2\text{NO}\uparrow + 4\text{H}_2\text{O}\).</li>
+    <li>\(\text{PbO} \text{ (basic)} + 2\text{HNO}_3 \longrightarrow \text{Pb(NO}_3)_2 + \text{H}_2\text{O}\) (acid–base neutralisation, no redox).</li>
+    <li>\(\text{PbO}_2 + \text{HNO}_3 \longrightarrow\) <b>No reaction</b> (because \(\text{PbO}_2\) is a stronger oxidising agent than \(\text{HNO}_3\), and \(\text{Pb(NO}_3)_4\) is unstable).</li>
+    <li>\(\text{Pb}_3\text{O}_4 \text{ (mixed oxide: } 2\text{PbO}\cdot\text{PbO}_2\text{)} + 4\text{HNO}_3 \longrightarrow 2\text{Pb(NO}_3)_2 + \text{PbO}_2\downarrow \text{ (brown ppt)} + 2\text{H}_2\text{O}\) (no redox change!).</li>
+  </ul>
+</li>
+</ul>
+
+<h3 id="reagent-naoh-cl2">3. Caustic Soda (\(\text{NaOH}\)) &amp; Halogens (\(\text{X}_2/\text{H}_2\text{O}\))</h3>
+<ul>
+<li><b>Manufacture of \(\text{NaOH}\) (Electrolysis of Aqueous Brine, \(\text{NaCl}_{(aq)}\)):</b>
+  <ul>
+    <li><b>Nelson Diaphragm Cell:</b> Anode: \(2\text{Cl}^- \rightarrow \text{Cl}_2\uparrow + 2e^-\); Cathode: \(2\text{H}_2\text{O} + 2e^- \rightarrow \text{H}_2\uparrow + 2\text{OH}^-\).</li>
+    <li><b>Castner–Kellner Cell (Mercury Cathode):</b> \(\text{Na}^+ + e^- \xrightarrow{\text{Hg}} \text{Na–Hg}\) (amalgam) \(\xrightarrow{+\text{H}_2\text{O}} \text{NaOH} + \text{Hg} + \tfrac{1}{2}\text{H}_2\uparrow\).</li>
+  </ul>
+</li>
+<li><b>Reactions of \(\text{NaOH}\):</b>
+  <ul>
+    <li><b>With Acidic &amp; Mixed Oxides:</b> \(\text{SO}_2 \rightarrow \text{Na}_2\text{SO}_3\); \(\text{SO}_3 \rightarrow \text{Na}_2\text{SO}_4\); \(\text{CO}_2 \rightarrow \text{Na}_2\text{CO}_3\); \(\text{CrO}_3 \rightarrow \text{Na}_2\text{CrO}_4\); \(\text{Mn}_2\text{O}_7 \rightarrow \text{NaMnO}_4\); \(\text{NO}_2 \text{ (mixed anhydride)} \rightarrow \text{NaNO}_3 + \text{NaNO}_2 + \text{H}_2\text{O}\).</li>
+    <li><b>With Amphoteric Metals (\(\text{Zn}, \text{Sn}, \text{Pb}, \text{Al}, \text{Be}\)) &amp; Their Oxides/Hydroxides:</b>
+      <br>Amphoteric Metal + \(\text{NaOH} \longrightarrow \text{Salt} + \mathbf{\text{H}_2\uparrow}\) (redox); Amphoteric Oxide + \(\text{NaOH} \longrightarrow \text{Salt} + \mathbf{\text{H}_2\text{O}}\) (no redox):
+      <br>\(\text{Zn} + 2\text{NaOH} \rightarrow \text{Na}_2\text{ZnO}_2 + \text{H}_2\uparrow\); \(\text{Sn} + 2\text{NaOH} + \text{H}_2\text{O} \rightarrow \text{Na}_2\text{SnO}_3 + 2\text{H}_2\uparrow\) (\(\text{SnO} \rightarrow \text{Na}_2\text{SnO}_2\)); \(\text{Pb} + 2\text{NaOH} \rightarrow \text{Na}_2\text{PbO}_2 + \text{H}_2\uparrow\); \(2\text{Al} + 2\text{NaOH} + 2\text{H}_2\text{O} \rightarrow 2\text{NaAlO}_2 + 3\text{H}_2\uparrow\) (or \(\text{Na}[\text{Al(OH)}_4]\)); \(\text{Be} + 2\text{NaOH} \rightarrow \text{Na}_2\text{BeO}_2 + \text{H}_2\uparrow\).</li>
+    <li><b>With Ammonium &amp; Phosphonium Salts:</b> \(\text{NH}_4\text{Cl} + \text{NaOH} \rightarrow \text{NaCl} + \text{NH}_3\uparrow + \text{H}_2\text{O}\); \(\text{PH}_4\text{I} + \text{NaOH} \rightarrow \text{NaI} + \text{PH}_3\uparrow + \text{H}_2\text{O}\).</li>
+    <li><b>With Non-Metals (Disproportionation):</b>
+      <ul>
+        <li>\(\text{P}_4 + 3\text{NaOH} + 3\text{H}_2\text{O} \longrightarrow \text{PH}_3\uparrow \text{ (chemiluminescence)} + 3\text{NaH}_2\text{PO}_2\)</li>
+        <li>\(4\text{S} + 6\text{NaOH} \longrightarrow 2\text{Na}_2\text{S} + \text{Na}_2\text{S}_2\text{O}_3 + 3\text{H}_2\text{O}\)</li>
+        <li>\(\text{X}_2 \text{ (Cl}_2, \text{Br}_2, \text{I}_2\text{)} + \text{NaOH}\) (cold &amp; dil.) \(\longrightarrow \text{NaX} + \text{NaOX} + \text{H}_2\text{O}\)</li>
+        <li>\(3\text{X}_2 + 6\text{NaOH}\) (hot &amp; conc.) \(\longrightarrow 5\text{NaX} + \text{NaXO}_3 + 3\text{H}_2\text{O}\)</li>
+        <li><b>Exception (\(\text{F}_2\)):</b> \(2\text{F}_2 + 2\text{NaOH} \text{ (cold dil.)} \rightarrow 2\text{NaF} + \text{OF}_2\uparrow + \text{H}_2\text{O}\); \(2\text{F}_2 + 4\text{NaOH} \text{ (hot conc.)} \rightarrow 4\text{NaF} + \text{O}_2\uparrow + 2\text{H}_2\text{O}\) (with water: \(2\text{F}_2 + 2\text{H}_2\text{O} \rightarrow 4\text{HF} + \text{O}_2\uparrow\)).</li>
+      </ul>
+    </li>
+  </ul>
+</li>
+<li><b>Halogens in Water &amp; Bleaching Powder:</b>
+  <ul>
+    <li>\(\text{Cl}_2 + \text{H}_2\text{O} \rightarrow \text{HCl} + \text{HOCl}\); \(\text{HOCl} \rightarrow \text{HCl} + [\text{O}]\) (nascent oxygen causes permanent bleaching &amp; kills bacteria).</li>
+    <li><b>Bleaching Powder:</b> \(\text{Cl}_2 + \text{Ca(OH)}_2 \text{ (dry slaked lime)} \longrightarrow \text{Ca(OCl)Cl} + \text{H}_2\text{O}\). Actual composition: \(\text{Ca(OCl)}_2\cdot\text{CaCl}_2\cdot\text{Ca(OH)}_2\cdot 2\text{H}_2\text{O}\).</li>
+  </ul>
+</li>
+</ul>
+
+<h3 id="function-group-reagents">4. Function of Common Precipitation &amp; Complexing Reagents (\(\text{OH}^-, \text{NH}_4\text{OH}, \text{KCN}, \text{KI}\))</h3>
+<table class="compare">
+<tr><th>Reagent</th><th>General Action on \(\text{M}^{n+}_{(aq)}\)</th><th>Soluble in Excess Reagent</th><th>Insoluble in Excess / Special Exceptions</th></tr>
+<tr><td><b>\(\text{NaOH}\) (\(\text{OH}^-\))</b></td><td>Forms \(\text{M(OH)}_x\downarrow\)<br>(No ppt with \(1\text{A}, \text{NH}_4^+, \text{Ca}^{2+}, \text{Sr}^{2+}, \text{Ba}^{2+}\))</td><td>Amphoteric hydroxides dissolve:<br>\(\text{Zn(OH)}_2 \rightarrow [\text{Zn(OH)}_4]^{2-}\)<br>\(\text{Al(OH)}_3 \rightarrow [\text{Al(OH)}_4]^-\)<br>\(\text{Pb(OH)}_2 \rightarrow [\text{Pb(OH)}_4]^{2-}\)<br>\(\text{Sn(OH)}_2, \text{Be(OH)}_2, \text{Cr(OH)}_3\)</td><td>\(\text{Ag}^+, \text{Hg}_2^{2+}, \text{Hg}^{2+}\) form oxides instead of hydroxides: \(\text{Ag}_2\text{O}\) (brown), \(\text{HgO}\) (yellow/red), \(\text{Hg}_2\text{O}\) (black).<br>\(\text{Cu(OH)}_2, \text{Fe(OH)}_3, \text{Ni(OH)}_2, \text{Co(OH)}_2, \text{Mn(OH)}_2\) are insoluble in excess \(\text{NaOH}\).</td></tr>
+<tr><td><b>\(\text{NH}_4\text{OH}\) (\(\text{NH}_3\))</b></td><td>Forms \(\text{M(OH)}_x\downarrow\)</td><td>\(d\)-block ammine complexes dissolve:<br>\(\text{Ag}^+ \rightarrow [\text{Ag(NH}_3)_2]^+\) (colourless)<br>\(\text{Cu}^{2+} \rightarrow [\text{Cu(NH}_3)_4]^{2+}\) (deep blue)<br>\(\text{Zn}^{2+} \rightarrow [\text{Zn(NH}_3)_4]^{2+}\) (colourless)<br>\(\text{Cd}^{2+} \rightarrow [\text{Cd(NH}_3)_4]^{2+}\) (colourless)<br>\(\text{Ni}^{2+} \rightarrow [\text{Ni(NH}_3)_6]^{2+}\) (blue)<br>\(\text{Co}^{2+} \rightarrow [\text{Co(NH}_3)_6]^{2+}\)</td><td>\(p\)-block hydroxides (\(\text{Al(OH)}_3, \text{Pb(OH)}_2, \text{Bi(OH)}_3\)) do NOT dissolve.<br>\(\text{Fe}^{2+}, \text{Fe}^{3+}, \text{Cr}^{3+}, \text{Mn}^{2+}\) do NOT dissolve due to very low \(K_{sp}\).</td></tr>
+<tr><td><b>\(\text{KCN}\) (\(\text{CN}^-\))</b></td><td>Forms \(\text{M(CN)}_x\downarrow\)<br>(No ppt with \(1\text{A}, 2\text{A}, \text{NH}_4^+, \text{Hg}^{2+}\))</td><td>\(d\)-block cyano complexes dissolve:<br>\(\text{Ni}^{2+} \rightarrow [\text{Ni(CN)}_4]^{2-}\)<br>\(\text{Co}^{2+} \rightarrow [\text{Co(CN)}_6]^{4-}\)<br>\(\text{Ag}^+ \rightarrow [\text{Ag(CN)}_2]^-\)<br>\(\text{Cu}^{2+} \rightarrow \text{CuCN} \rightarrow [\text{Cu(CN)}_4]^{3-}\)<br>\(\text{Fe}^{2+} \rightarrow [\text{Fe(CN)}_6]^{4-}\); \(\text{Fe}^{3+} \rightarrow [\text{Fe(CN)}_6]^{3-}\)</td><td>\(p\)-block cyanides (\(\text{Pb(CN)}_2\) white, \(\text{Bi(CN)}_3\)) do NOT dissolve in excess \(\text{KCN}\).</td></tr>
+<tr><td><b>\(\text{KI}\) (\(\text{I}^-\))</b></td><td>Only \(\text{Ag}^+, \text{Bi}^{3+}, \text{Pb}^{2+}, \text{Cu}^{2+}, \text{Hg}^{2+}, \text{Hg}_2^{2+}\) give ppt</td><td>\(\text{PbI}_2 \text{ (yellow)} \rightarrow [\text{PbI}_4]^{2-}\)<br>\(\text{HgI}_2 \text{ (red)} \rightarrow [\text{HgI}_4]^{2-}\) (Nessler's)<br>\(\text{BiI}_3 \text{ (black)} \rightarrow [\text{BiI}_4]^-\) (yellow-orange; <b>only coloured iodo complex!</b>)</td><td>\(\text{AgI}\) (dark yellow) is insoluble in excess \(\text{KI}\).<br>\(\text{Cu}^{2+} + \text{I}^- \rightarrow \text{Cu}_2\text{I}_2\downarrow \text{ (white)} + \text{I}_2\).</td></tr>
+</table>
+</section>
+
+<!-- ===================== COLOUR OF INSOLUBLE COMPOUNDS ===================== -->
+<section class="topic">
+<h2 id="colour-of-compounds">Colour of Insoluble Compounds &amp; Gas Properties</h2>
+<div class="def-box"><span class="box-label">Fajan's Rule &amp; Origin of Colour in Insoluble Salts</span>
+<p>In insoluble ionic/covalent salts, greater <b>polarisation</b> (high polarising power of \(18\text{e}^-\) / \((18+2)\text{e}^-\) cations like \(\text{Ag}^+, \text{Cu}^+, \text{Hg}^{2+}, \text{Pb}^{2+}, \text{Bi}^{3+}\) + high polarisability of large anions \(\text{P}^{3-} &gt; \text{S}^{2-} &gt; \text{O}^{2-} &gt; \text{I}^- &gt; \text{Br}^- &gt; \text{Cl}^- &gt; \text{F}^-\)) decreases the HOMO–LUMO energy gap into the visible region, imparting colour.</p></div>
+
+<ul>
+<li><b>General Rules:</b>
+  <ul>
+    <li>\(s\)-block, \(p\)-block (except \(\text{Pb}^{2+}, \text{Bi}^{3+}\)), and \(\text{Zn}^{2+}\) (\(3d^{10}\)) + colourless monoatomic/polyatomic anions \(\implies\) <b>Generally White / Colourless</b>.</li>
+    <li>\(d\)-block cations (\(d^1\text{–}d^9\)) \(\implies\) <b>Coloured</b> (same colour as hydrated ion for \(\text{OH}^-\), \(\text{CO}_3^{2-}\), etc.).</li>
+  </ul>
+</li>
+<li><b>Colours of Halides:</b> \(\text{AgCl}\) (white), \(\text{AgBr}\) (pale yellow), \(\text{AgI}\) (dark yellow); \(\text{PbCl}_2\) (white), \(\text{PbBr}_2\) (white), \(\text{PbI}_2\) (yellow); \(\text{Hg}_2\text{Cl}_2\) (white), \(\text{Hg}_2\text{Br}_2\) (pale yellow), \(\text{Hg}_2\text{I}_2\) (green); \(\text{HgI}_2\) (scarlet red); \(\text{BiI}_3\) (black); \(\text{Cu}_2\text{I}_2\) (white).</li>
+<li><b>Colours of Sulphides (\(\text{S}^{2-}\)):</b> \(s\)-block sulphides are water-soluble. All insoluble \(d\)-block sulphides + \(\text{PbS}, \text{Bi}_2\text{S}_3, \text{Ag}_2\text{S}, \text{HgS}, \text{CuS}, \text{FeS}, \text{CoS}, \text{NiS}\) are <b>Black</b>, <i>except</i>:
+  <br><b>\(\text{ZnS}\) (white)</b>, <b>\(\text{MnS}\) (pink / buff)</b>, <b>\(\text{CdS}, \text{As}_2\text{S}_3, \text{As}_2\text{S}_5, \text{SnS}_2\) (yellow)</b>, <b>\(\text{Sb}_2\text{S}_3, \text{Sb}_2\text{S}_5\) (orange)</b>, and <b>\(\text{SnS}\) (brown)</b>.</li>
+<li><b>Colours of Oxides:</b> Black oxides: \(\text{MnO}_2, \text{FeO}, \text{CuO}, \text{Co}_3\text{O}_4, \text{Ni}_2\text{O}_3, \text{Fe}_3\text{O}_4, \text{Ag}_2\text{O}\) (black-brown). Red oxides: \(\text{Pb}_3\text{O}_4, \text{Cu}_2\text{O}\). Yellow oxide: \(\text{Bi}_2\text{O}_3\).</li>
+<li><b>Colours of Polyatomic Anions:</b> \(\text{CrO}_4^{2-}\) (yellow), \(\text{Cr}_2\text{O}_7^{2-}\) (orange), \(\text{MnO}_4^-\) (purple), \(\text{MnO}_4^{2-}\) (green). Note: \(\text{Ag}_3\text{PO}_4\) &amp; \(\text{Ag}_3\text{AsO}_3\) (yellow), \(\text{Ag}_3\text{AsO}_4\) (reddish-brown), \(\text{Ag}_2\text{CrO}_4\) (brick red).</li>
+<li><b>Physical Heating Observations:</b>
+  <ul>
+    <li><b>Swell up on heating:</b> Alum, Borax, Borates, Phosphates.</li>
+    <li><b>Crackling noise (decrepitation) on heating:</b> \(\text{NaCl}, \text{KI}, \text{Pb(NO}_3)_2, \text{Ba(NO}_3)_2\).</li>
+  </ul>
+</li>
+</ul>
+</section>
+<!-- ===================== ANION ANALYSIS ===================== -->
+<section class="topic">
+<h2 id="anion-analysis-overview">Anion Analysis (Acid Radical Analysis)</h2>
+
+<figure class="fig">
+<svg viewBox="0 0 680 230" role="img" aria-label="Classification of Anions into Class A and Class B">
+  <rect x="255" y="10" width="170" height="32" class="s-box-hi"/>
+  <text x="292" y="30" class="s-txt" font-weight="bold">ANION ANALYSIS</text>
+  <path d="M340 42 V62 M175 62 H505 M175 62 V78 M505 62 V78" class="s-line"/>
+
+  <!-- Class A -->
+  <rect x="55" y="78" width="240" height="34" class="s-box"/>
+  <text x="72" y="99" class="s-txt" font-weight="bold">Class A (Identified using Acid)</text>
+  <path d="M175 112 V126 M90 126 H260 M90 126 V140 M260 126 V140" class="s-line"/>
+  <rect x="15" y="140" width="150" height="80" class="s-box"/>
+  <text x="25" y="158" class="s-sm" font-weight="bold">Subgroup I (dil. H₂SO₄/HCl)</text>
+  <text x="25" y="175" class="s-sm">CO₃²⁻, HCO₃⁻ → CO₂↑</text>
+  <text x="25" y="191" class="s-sm">SO₃²⁻, HSO₃⁻ → SO₂↑</text>
+  <text x="25" y="207" class="s-sm">S₂O₃²⁻ → SO₂↑ + S↓; S²⁻ → H₂S↑; NO₂⁻</text>
+
+  <rect x="185" y="140" width="150" height="80" class="s-box"/>
+  <text x="195" y="158" class="s-sm" font-weight="bold">Subgroup II (conc. H₂SO₄)</text>
+  <text x="195" y="175" class="s-sm">F⁻ → HF; Cl⁻ → HCl</text>
+  <text x="195" y="191" class="s-sm">Br⁻ → Br₂↑; I⁻ → I₂↑</text>
+  <text x="195" y="207" class="s-sm">NO₃⁻ → NO₂↑; C₂O₄²⁻; CH₃COO⁻</text>
+
+  <!-- Class B -->
+  <rect x="385" y="78" width="240" height="34" class="s-box"/>
+  <text x="398" y="99" class="s-txt" font-weight="bold">Class B (Not identified by Acid)</text>
+  <path d="M505 112 V126 M430 126 H585 M430 126 V140 M585 126 V140" class="s-line"/>
+  <rect x="355" y="140" width="150" height="80" class="s-box"/>
+  <text x="365" y="158" class="s-sm" font-weight="bold">Subgroup I (Precipitation)</text>
+  <text x="365" y="176" class="s-sm">SO₄²⁻, PO₄³⁻, BO₃³⁻</text>
+  <text x="365" y="193" class="s-sm">CrO₄²⁻, AsO₄³⁻, AsO₃³⁻</text>
+
+  <rect x="520" y="140" width="150" height="80" class="s-box"/>
+  <text x="530" y="158" class="s-sm" font-weight="bold">Subgroup II (Redox)</text>
+  <text x="530" y="176" class="s-sm">MnO₄⁻, Cr₂O₇²⁻</text>
+  <text x="530" y="193" class="s-sm">(Strong oxidising anions)</text>
+</svg>
+<figcaption>Classification of anions into Class A (volatile gas with acid) and Class B (wet precipitation / redox tests).</figcaption>
+</figure>
+
+<h3 id="anion-carbonate">1. Carbonate (\(\text{CO}_3^{2-}\)) and Bicarbonate (\(\text{HCO}_3^-\))</h3>
+<p><b>General Solubility Rules:</b></p>
+<ul>
+<li><b>Carbonates (\(\text{CO}_3^{2-}\)):</b> Only \(1\text{A}\) (\(\text{Na}^+, \text{K}^+, \text{Rb}^+, \text{Cs}^+\)) and \(\text{NH}_4^+\) carbonates are water-soluble; all other carbonates are water-insoluble (all insoluble carbonates dissolve in dil. \(\text{HCl}\), dil. \(\text{H}_2\text{SO}_4\), or dil. \(\text{HNO}_3\)).</li>
+<li><b>Bicarbonates (\(\text{HCO}_3^-\)):</b> All bicarbonates are water-soluble except \(\text{NaHCO}_3\) (sparingly soluble).</li>
+<li><b>All salts of \(\text{NO}_3^-, \text{NH}_4^+, \text{HCO}_3^-, \text{HSO}_3^-, \text{MnO}_4^-, \text{Na}^+, \text{K}^+, \text{Rb}^+, \text{Cs}^+\) are water-soluble</b> (except \(\text{KClO}_4\) and \(\text{NaHCO}_3\)).</li>
+</ul>
+
+<figure class="fig">
+<svg viewBox="0 0 680 330" role="img" aria-label="Flowchart for Carbonate and Bicarbonate analysis">
+  <!-- Central Source -->
+  <rect x="245" y="135" width="150" height="36" class="s-box-hi"/>
+  <text x="262" y="157" class="s-txt" font-weight="bold">CO₃²⁻(aq) / HCO₃⁻(aq)</text>
+
+  <!-- Branch 1: Step 1 Precipitation (Down & Right) -->
+  <path d="M320 171 V200" class="s-line ar"/>
+  <text x="328" y="190" class="s-sm" font-weight="bold">Step 1: Precipitation (for CO₃²⁻)</text>
+  <rect x="40" y="205" width="600" height="115" class="s-box"/>
+  <text x="55" y="226" class="s-sm">• <b>+ BaCl₂:</b> BaCO₃↓ (white) → + dil. HCl gives soluble BaCl₂; + dil. H₂SO₄ gives BaSO₄↓ (white ppt) [distinguishes BaCO₃ &amp; CaCO₃]</text>
+  <text x="55" y="246" class="s-sm">• <b>+ CaCl₂:</b> CaCO₃↓ (white) → + HCl gives soluble CaCl₂; + H₂SO₄ gives CaSO₄ (water-soluble)</text>
+  <text x="55" y="266" class="s-sm">• <b>+ Pb(OAc)₂:</b> PbCO₃·Pb(OH)₂↓ (white basic lead carbonate) → dissolves in excess NaOH to form Na₂[Pb(OH)₄]</text>
+  <text x="55" y="286" class="s-sm">• <b>+ AgNO₃:</b> Ag₂CO₃↓ (white/yellow) → dissolves in excess NH₄OH to form [Ag(NH₃)₂]⁺ (on boiling gives brown Ag₂O)</text>
+  <text x="55" y="306" class="s-sm"><i>Note:</i> Insoluble salts of Pb dissolve in excess NaOH (except PbS); insoluble salts of Ag dissolve in excess NH₃ (except AgI, Ag₂S).</text>
+
+  <!-- Branch 2: Step 2 Gas Identification (Up) -->
+  <path d="M320 135 V96" class="s-line ar"/>
+  <text x="328" y="120" class="s-sm" font-weight="bold">+ dil. HCl / H₂SO₄ (warm)</text>
+  <rect x="275" y="64" width="90" height="30" class="s-box-ppt"/>
+  <text x="303" y="83" class="s-txt" font-weight="bold">CO₂↑</text>
+
+  <!-- CO2 properties & Lime water -->
+  <path d="M365 79 H415" class="s-line ar"/>
+  <rect x="415" y="10" width="255" height="115" class="s-box"/>
+  <text x="425" y="28" class="s-sm" font-weight="bold">Step 2: Identification of CO₂ Gas</text>
+  <text x="425" y="45" class="s-sm">• + Ca(OH)₂ (lime water) → CaCO₃↓ (white turbidity)</text>
+  <text x="425" y="62" class="s-sm">• + excess CO₂ + H₂O → Ca(HCO₃)₂ (clear soln) → Δ → CaCO₃↓</text>
+  <text x="425" y="79" class="s-sm">• + Ba(OH)₂ (baryta water) → BaCO₃↓ → + CO₂+H₂O → Ba(HCO₃)₂ → Δ → BaCO₃↓</text>
+  <text x="425" y="96" class="s-sm">• <b>Obs:</b> Colourless, odourless, acidic, diamagnetic, non-polar,</text>
+  <text x="425" y="111" class="s-sm">brisk effervescence, insoluble in soda water (CO₂+H₂O).</text>
+
+  <!-- Branch 3: Step 3 Redox Reaction (Left) -->
+  <path d="M275 79 H215" class="s-line ar"/>
+  <rect x="15" y="25" width="200" height="95" class="s-box"/>
+  <text x="25" y="44" class="s-sm" font-weight="bold">Step 3: Redox Reaction of CO₂</text>
+  <text x="25" y="62" class="s-sm">• + MnO₄⁻/H⁺ → No colour change</text>
+  <text x="25" y="79" class="s-sm">• + Cr₂O₇²⁻/H⁺ → No colour change</text>
+  <text x="25" y="96" class="s-sm">• + I₂/H₂O → No colour change</text>
+  <text x="25" y="112" class="s-sm"><i>(CO₂ does NOT react with OA)</i></text>
+</svg>
+<figcaption>Complete three-branch analytical flowchart for Carbonate and Bicarbonate ions.</figcaption>
+</figure>
+
+<p><b>Distinguishing \(\text{CO}_3^{2-}\) and \(\text{HCO}_3^-\) (JEE Advanced):</b></p>
+<ul>
+<li><b>With \(\text{BaCl}_2\) or \(\text{CaCl}_2\) (in cold):</b> \(\text{CO}_3^{2-}\) gives immediate white ppt (\(\text{BaCO}_3\downarrow\) or \(\text{CaCO}_3\downarrow\)); \(\text{HCO}_3^-\) gives <b>no ppt in cold</b> (forms soluble \(\text{Ba(HCO}_3)_2 / \text{Ca(HCO}_3)_2\), which precipitates only on heating \(\Delta\)).</li>
+<li><b>With Phenolphthalein (\(\text{HPh}\), pH range \(8.2\text{–}10\)):</b> \(\text{CO}_3^{2-}\) (more basic: \(\text{CO}_3^{2-} &gt; \text{HCO}_3^-\)) turns <b>Pink</b>; \(\text{HCO}_3^-\) (\(\text{pH} \approx 8\)) remains <b>Colourless</b>.</li>
+<li><i>Caution:</i> Same lime-water milkiness reaction is shown by \(\text{SO}_2\) (\(\text{CaSO}_3\downarrow \rightarrow \text{Ca(HSO}_3)_2\)), so \(\text{SO}_3^{2-}\) must be oxidised first before testing \(\text{CO}_3^{2-}\). Also, if \(\text{CO}_3^{2-}\) is added in the 2nd step to \(\text{Ca(HCO}_3)_2\), both \(\text{CaCO}_3\) and \(\text{CaSO}_3\) can precipitate depending on \(K_{sp}\).</li>
+</ul>
+
+<table class="compare">
+<tr><th>Silver Salt</th><th>Colour</th><th>\(\text{NH}_3(aq)\)</th><th>\(\text{Na}_2\text{S}_2\text{O}_3\) (Hypo)</th><th>\(\text{NaCN}\)</th><th>Dilute \(\text{HNO}_3\)</th></tr>
+<tr><td>\(\text{AgCl}\)</td><td>White</td><td>Soluble (dil. &amp; conc.)</td><td>Soluble (\([\text{Ag(S}_2\text{O}_3)_2]^{3-}\))</td><td>Soluble (\([\text{Ag(CN)}_2]^-\))</td><td>Insoluble (\(\times\))</td></tr>
+<tr><td>\(\text{AgBr}\)</td><td>Pale Yellow</td><td>Insoluble in dil. (\(\times\)), Soluble in conc. (\(\checkmark\))</td><td>Soluble</td><td>Soluble</td><td>Insoluble (\(\times\))</td></tr>
+<tr><td>\(\text{AgI}\)</td><td>Dark Yellow</td><td>Insoluble (\(\times\))</td><td>Soluble</td><td>Soluble</td><td>Insoluble (\(\times\))</td></tr>
+<tr><td>\(\text{Ag}_2\text{S}\)</td><td>Black</td><td>Insoluble (\(\times\))</td><td>Insoluble (\(\times\))</td><td>Partially soluble (soluble in presence of \(\text{O}_2\))</td><td>Soluble (\(\checkmark\), gives \(\text{AgNO}_3 + \text{NO} + \text{S}\downarrow\))</td></tr>
+</table>
+
+<h3 id="anion-sulphide">2. Sulphide (\(\text{S}^{2-}\))</h3>
+<p>Only \(s\)-block and \(\text{NH}_4^+\) sulphides are water-soluble; all other sulphides are water-insoluble. (Insoluble \(\text{FeS}\) dissolves in dil. \(\text{HCl}\) to give \(\text{H}_2\text{S}\)).</p>
+<ul>
+<li><b>Step 1 (Precipitation from Soda Extract):</b>
+  <ul>
+    <li>\(+ \text{AgNO}_3 \longrightarrow \text{Ag}_2\text{S}\downarrow\) (black ppt; soluble in hot dil. \(\text{HNO}_3\): \(\text{Ag}_2\text{S} + \text{HNO}_3 \rightarrow \text{AgNO}_3 + \text{NO} + \text{S}\downarrow\)).</li>
+    <li>\(+ \text{Pb(OAc)}_2 \longrightarrow \text{PbS}\downarrow\) (black ppt; turns lead acetate paper black).</li>
+    <li>\(+ \text{Cd(OAc)}_2 \longrightarrow \text{CdS}\downarrow\) (yellow ppt; turns cadmium acetate paper yellow).</li>
+  </ul>
+</li>
+<li><b>Step 2 (Gas Identification — \(\text{S}^{2-} + \text{dil. HCl} \xrightarrow{\text{warm}} \text{H}_2\text{S}\uparrow\)):</b>
+  <ul>
+    <li><b>Observations of \(\text{H}_2\text{S}\):</b> Rotten-egg-like smell, weak acid, polar, poisonous gas; turns lead acetate paper black (\(\text{PbS}\)) and cadmium acetate paper yellow (\(\text{CdS}\)).</li>
+    <li><b>Removal of black stain from old lead paintings:</b> \(\text{PbS} \text{ (black)} + 4\text{H}_2\text{O}_2 \text{ (or }\text{O}_3\text{)} \longrightarrow \text{PbSO}_4 \text{ (white)} + 4\text{H}_2\text{O}\).</li>
+  </ul>
+</li>
+<li><b>Step 3 (Redox Changes of \(\text{H}_2\text{S}\) — Strong Reducing Agent):</b>
+  <ul>
+    <li>\(+ \text{MnO}_4^-/\text{H}^+ \longrightarrow \text{Mn}^{2+} \text{ (colourless)} + \text{S}\downarrow \text{ (milky turbidity)}\)</li>
+    <li>\(+ \text{Cr}_2\text{O}_7^{2-}/\text{H}^+ \longrightarrow \text{Cr}^{3+} \text{ (green)} + \text{S}\downarrow\)</li>
+    <li>\(+ \text{Fe}^{3+} \longrightarrow \text{Fe}^{2+} + \text{S}\downarrow\) (forms black \(\text{FeS}\) in alkaline medium).</li>
+  </ul>
+</li>
+<li><b>Specific Confirmatory Tests for \(\text{S}^{2-}\):</b>
+  <ol>
+    <li><b>Sodium Nitroprusside Test (Alkaline Medium):</b>
+      \[ \text{Na}_2\text{S} + \text{Na}_2[\text{Fe}^{\text{II}}(\text{CN})_5(\text{NO}^+)] \longrightarrow \text{Na}_4[\text{Fe}^{\text{II}}(\text{CN})_5(\text{NOS})^-] \quad (\text{Purple / Violet colouration}) \]
+      <i>Why alkaline medium?</i> This test requires a high concentration of \(\text{S}^{2-}\) ions; \(\text{H}_2\text{S}\) is a weak acid and ionises appreciably only in alkaline medium (not neutral or acidic).</li>
+    <li><b>Methylene Blue Test:</b> \(\text{S}^{2-} + \text{N,N-dimethyl-p-phenylenediamine} + \text{FeCl}_3/\text{HCl} \longrightarrow \text{Methylene Blue colouration}\).</li>
+  </ol>
+</li>
+</ul>
+
+<h3 id="anion-sulphite">3. Sulphite (\(\text{SO}_3^{2-}\))</h3>
+<p>Only \(1\text{A}\) and \(\text{NH}_4^+\) sulphites are water-soluble; all other sulphites are water-insoluble.</p>
+<ul>
+<li><b>Step 1 (Precipitation from Soda Extract):</b>
+  <ul>
+    <li>\(+ \text{BaCl}_2 \text{ (or }\text{CaCl}_2\text{)} \longrightarrow \text{BaSO}_3\downarrow \text{ (or }\text{CaSO}_3\downarrow\text{, white ppt)}\) — soluble in dil. \(\text{HCl}\)!</li>
+    <li>\(+ \text{Pb(OAc)}_2 \longrightarrow \text{PbSO}_3\downarrow\) (white ppt) — soluble in \(\text{NaOH}\) (\(\text{Na}_2[\text{Pb(OH)}_4]\)) and \(\text{HNO}_3\).</li>
+    <li>\(+ \text{AgNO}_3\) (drop by drop) \(\longrightarrow \text{Ag}_2\text{SO}_3\downarrow\) (white ppt) — dissolves in excess \(\text{SO}_3^{2-}\) to form \([\text{Ag(SO}_3)_2]^{3-}\), and dissolves in \(\text{NH}_4\text{OH}\) to form \([\text{Ag(NH}_3)_2]^+\).</li>
+  </ul>
+</li>
+<li><b>Step 2 (Gas Identification — \(\text{SO}_3^{2-} + \text{dil. H}_2\text{SO}_4 / \text{HCl} \xrightarrow{\text{warm}} \text{SO}_2\uparrow\)):</b>
+  <ul>
+    <li><b>Observations of \(\text{SO}_2\):</b> Colourless, burning-sulphur-like suffocating smell, acidic, polar, water-soluble gas; acts as good RA and weak OA; turns lime water &amp; baryta water milky (\(\text{CaSO}_3\downarrow / \text{BaSO}_3\downarrow\)).</li>
+  </ul>
+</li>
+<li><b>Step 3 (Redox Changes of \(\text{SO}_2\)):</b>
+  <ul>
+    <li>Decolourises pink/purple acidified \(\text{KMnO}_4\): \(\text{SO}_2 + \text{MnO}_4^-/\text{H}^+ \longrightarrow \text{Mn}^{2+} \text{ (colourless)} + \text{SO}_4^{2-}\).</li>
+    <li>Turns orange acidified \(\text{K}_2\text{Cr}_2\text{O}_7\) green: \(\text{SO}_2 + \text{Cr}_2\text{O}_7^{2-}/\text{H}^+ \longrightarrow \text{Cr}^{3+} \text{ (green)} + \text{SO}_4^{2-}\) (also turns \(\text{KIO}_3 + \text{starch}\) blue by liberating \(\text{I}_2\)).</li>
+  </ul>
+</li>
+</ul>
+
+<h3 id="anion-thiosulphate">4. Thiosulphate (\(\text{S}_2\text{O}_3^{2-}\))</h3>
+<p>All thiosulphates of \(s\)-block are water-soluble <b>except \(\text{BaS}_2\text{O}_3\downarrow\) (white)</b>. (Used to distinguish \(\text{Ba}^{2+}\) from \(\text{Sr}^{2+}\) and \(\text{Ca}^{2+}\)!)</p>
+<ul>
+<li><b>Step 1 (Precipitation from Soda Extract):</b>
+  <ul>
+    <li>\(+ \text{BaCl}_2 \longrightarrow \text{BaS}_2\text{O}_3\downarrow\) (white ppt); \(+ \text{CaCl}_2 \longrightarrow\) <b>No ppt</b>.</li>
+    <li>\(+ \text{Pb(OAc)}_2 \longrightarrow \text{PbS}_2\text{O}_3\downarrow\) (white ppt; dissolves in excess \(\text{S}_2\text{O}_3^{2-}\) to form \([\text{Pb(S}_2\text{O}_3)_2]^{2-}\); on boiling turns black \(\text{PbS}\downarrow\)).</li>
+    <li>\(+ \text{AgNO}_3\) (drop by drop) \(\longrightarrow \text{Ag}_2\text{S}_2\text{O}_3\downarrow\) (white ppt; dissolves in excess \(\text{S}_2\text{O}_3^{2-}\) as \([\text{Ag(S}_2\text{O}_3)_2]^{3-}\); on standing/warming changes colour: <b>White \(\rightarrow\) Yellow \(\rightarrow\) Orange \(\rightarrow\) Brown \(\rightarrow\) Black (\(\text{Ag}_2\text{S}\downarrow\))</b>!). Same black \(\text{HgS}\) on heating with \(\text{Hg(NO}_3)_2\).</li>
+  </ul>
+</li>
+<li><b>Step 2 (Reaction with Dilute Acid — \(\text{S}_2\text{O}_3^{2-} + 2\text{H}^+ \xrightarrow{\text{warm}} \text{SO}_2\uparrow + \text{S}\downarrow \text{ (white/yellow turbidity)} + \text{H}_2\text{O}\)):</b>
+  <br><i>(Unlike \(\text{SO}_3^{2-}\), \(\text{S}_2\text{O}_3^{2-}\) gives both \(\text{SO}_2\uparrow\) AND colloidal sulphur \(\text{S}\downarrow\)!).</i></li>
+<li><b>Step 3 (Redox Reactions of \(\text{S}_2\text{O}_3^{2-}\)):</b>
+  <ul>
+    <li>With \(\text{I}_2\), \(\text{Fe}^{3+}\), \(\text{Cu}^{2+}\): Oxidised to tetrathionate \(\text{S}_4\text{O}_6^{2-}\) (with \(\text{Fe}^{3+}\) forms transient dark violet complex \([\text{Fe(S}_2\text{O}_3)_2]^-\) which fades to colourless \(\text{Fe}^{2+} + \text{S}_4\text{O}_6^{2-}\); with \(\text{Cu}^{2+}\) forms \(\text{Cu}_2\text{S}_2\text{O}_3 \rightarrow \text{Na}_4[\text{Cu}_6(\text{S}_2\text{O}_3)_5]\)).</li>
+    <li>With strong OA (\(\text{Cl}_2/\text{H}_2\text{O}\), \(\text{Br}_2/\text{H}_2\text{O}\), \(\text{MnO}_4^-\)): Oxidised to \(\text{SO}_4^{2-}\) (and \(\text{S}\downarrow\)). Thus hypo acts as an <b>antichlor</b> to remove excess \(\text{Cl}_2\) during cotton fabric bleaching: \(\text{Na}_2\text{S}_2\text{O}_3 + 4\text{Cl}_2 + 5\text{H}_2\text{O} \rightarrow 2\text{NaHSO}_4 + 8\text{HCl}\).</li>
+  </ul>
+</li>
+<li><b>Specific Test for \(\text{S}_2\text{O}_3^{2-}\):</b>
+  \[ \text{CN}^- + \text{S}_2\text{O}_3^{2-} \xrightarrow{\text{boil}} \text{SCN}^- + \text{SO}_3^{2-} \xrightarrow{+\text{Fe}^{3+}} [\text{Fe(SCN)}]^{2+} \quad (\text{Blood Red colouration}) \]</li>
+<li><b>Permanent vs Temporary Bleaching:</b>
+  <ul>
+    <li><b>Permanent Bleaching (by oxidation, nascent \([\text{O}]\)):</b> \(\text{H}_2\text{O}_2, \text{O}_3, \text{Cl}_2, \text{CaOCl}_2, \text{ClO}_2\).</li>
+    <li><b>Temporary Bleaching (by reduction, nascent \([\text{H}]\)):</b> \(\text{SO}_2, \text{S}_2\text{O}_3^{2-}\) (\(\text{SO}_2 + 2\text{H}_2\text{O} \rightarrow \text{H}_2\text{SO}_4 + 2[\text{H}]\); atmospheric \(\text{O}_2\) re-oxidises the bleached material back to its original colour).</li>
+  </ul>
+</li>
+</ul>
+
+<h3 id="anion-nitrite-nitrate">5. Nitrite (\(\text{NO}_2^-\)) and Nitrate (\(\text{NO}_3^-\))</h3>
+<p>All \(\text{NO}_3^-\) salts are water-soluble. All \(\text{NO}_2^-\) salts are water-soluble except \(\text{AgNO}_2\) (sparingly soluble white ppt, soluble in hot/boiling water), \(\text{Hg}_2(\text{NO}_2)_2\), and \(\text{Cu(NO}_2)_2\).</p>
+
+<ul>
+<li><b>Nitrite (\(\text{NO}_2^-\)) Reactions:</b>
+  <ul>
+    <li>\(+ \text{dil. H}_2\text{SO}_4 / \text{HCl} \longrightarrow \text{HNO}_2 \longrightarrow \text{NO}\uparrow \xrightarrow{+\text{O}_2\text{ (air)}} \mathbf{\text{NO}_2\uparrow \text{ (reddish-brown gas)}}\) (polar, acidic, mixed anhydride, paramagnetic, disproportionates in water to \(\text{HNO}_2 + \text{HNO}_3\)).</li>
+    <li>\(+ \text{KI} + \text{Starch} + \text{CH}_3\text{COOH} \longrightarrow \text{I}_2 \longrightarrow\) <b>Deep Blue colouration</b> (\(2\text{NO}_2^- + 2\text{I}^- + 4\text{H}^+ \rightarrow 2\text{NO} + \text{I}_2 + 2\text{H}_2\text{O}\)).</li>
+    <li>\(+ \text{FeSO}_4 + \text{dil. CH}_3\text{COOH} / \text{dil. H}_2\text{SO}_4 \longrightarrow\) <b>Brown Ring Complex \([\text{Fe(H}_2\text{O)}_5(\text{NO})]\text{SO}_4\)</b> directly with dilute acid!</li>
+    <li>\(+ \text{MnO}_4^-/\text{H}^+ \longrightarrow \text{Mn}^{2+} \text{ (colourless)} + \text{NO}_3^-\); \(\quad + \text{Cr}_2\text{O}_7^{2-}/\text{H}^+ \longrightarrow \text{Cr}^{3+} \text{ (green)} + \text{NO}_3^-\).</li>
+  </ul>
+</li>
+<li><b>Nitrate (\(\text{NO}_3^-\)) Reactions:</b>
+  <ul>
+    <li>\(+ \text{conc. H}_2\text{SO}_4 \xrightarrow{\Delta} \text{HNO}_3 \longrightarrow \mathbf{\text{NO}_2\uparrow \text{ (brown fumes)}} + \text{O}_2\uparrow\) (intensifies on adding copper turnings: \(\text{Cu} + 4\text{HNO}_3 \rightarrow \text{Cu(NO}_3)_2 + 2\text{NO}_2\uparrow + 2\text{H}_2\text{O}\)).</li>
+    <li>\(+ \text{Zn/Al (Devarda's alloy)} + \text{NaOH} \xrightarrow{\Delta} \text{NH}_3\uparrow\) (\(8\text{e}^-\) reduction of \(\text{NO}_3^-\) to \(\text{NH}_3\)).</li>
+    <li><b>Brown Ring Test (Confirmatory for \(\text{NO}_3^-\)):</b>
+      <br>Add freshly prepared \(\text{FeSO}_4\) solution to \(\text{NO}_3^-\) solution, then slowly pour <b>conc. \(\text{H}_2\text{SO}_4\)</b> along the side of the test tube \(\implies\) a <b>brown ring of \([\text{Fe(H}_2\text{O)}_5(\text{NO})]\text{SO}_4\)</b> forms at the junction of the two liquids:
+      \[ \text{NO}_3^- + 3\text{Fe}^{2+} + 4\text{H}^+ \longrightarrow \text{NO} + 3\text{Fe}^{3+} + 2\text{H}_2\text{O}, \qquad [\text{Fe(H}_2\text{O)}_6]^{2+} + \text{NO} \longrightarrow [\text{Fe(H}_2\text{O)}_5(\text{NO})]^{2+} \text{ (brown)} + \text{H}_2\text{O} \]</li>
+  </ul>
+</li>
+<li><b>Nitrite Killers (Testing \(\text{NO}_3^-\) in the Presence of \(\text{NO}_2^-\)):</b>
+  <br>Because \(\text{NO}_2^-\) also gives the brown ring test, \(\text{NO}_2^-\) is selectively decomposed first using <b>Nitrite Killers</b> (which convert \(\text{NO}_2^-\) to \(\text{N}_2\uparrow\) without affecting \(\text{NO}_3^-\)):
+  <ol>
+    <li><b>Urea:</b> \(\text{CO(NH}_2)_2 + 2\text{HNO}_2 \longrightarrow \text{CO}_2\uparrow + 2\text{N}_2\uparrow + 3\text{H}_2\text{O}\)</li>
+    <li><b>Thiourea:</b> \(\text{CS(NH}_2)_2 + \text{HNO}_2 \longrightarrow \text{HSCN} + \text{N}_2\uparrow + 2\text{H}_2\text{O}\) (gives blood-red colour on adding \(\text{FeCl}_3\)!)</li>
+    <li><b>Sulphamic acid:</b> \(\text{HOSO}_2\text{NH}_2 + \text{HNO}_2 \longrightarrow \text{H}_2\text{SO}_4 + \text{N}_2\uparrow + \text{H}_2\text{O}\)</li>
+    <li><b>Ammonium chloride (\(\text{NH}_4\text{Cl}\)):</b> \(\text{NH}_4\text{Cl} + \text{NaNO}_2 \xrightarrow{\Delta} \text{NaCl} + \text{N}_2\uparrow + 2\text{H}_2\text{O}\).</li>
+  </ol>
+</li>
+</ul>
+
+<h3 id="anion-halides">6. Halides (\(\text{Cl}^-, \text{Br}^-, \text{I}^-\)) and Organic Layer Test</h3>
+<ul>
+<li><b>Insoluble Halides:</b> \(\text{Ag}^+, \text{Cu}^+, \text{Hg}_2^{2+}, \text{Pb}^{2+}\) (and \(\text{BiI}_3, \text{HgI}_2\)). Note: \(\text{PbCl}_2, \text{PbBr}_2, \text{PbI}_2\) are insoluble in cold water, moderately soluble in hot water, and very soluble in boiling water.</li>
+<li><b>Action of Conc. \(\text{H}_2\text{SO}_4\):</b>
+  <ul>
+    <li>\(\text{Cl}^- \longrightarrow \text{HCl}\uparrow\) (pungent gas; gives dense white fumes of \(\text{NH}_4\text{Cl}\) with glass rod dipped in \(\text{NH}_4\text{OH}\)).</li>
+    <li>\(\text{Br}^- \longrightarrow \text{Br}_2\uparrow\) (reddish-brown fumes, diamagnetic, soluble in water as well as \(\text{CCl}_4\)) \(+ \text{HBr} + \text{SO}_2\).</li>
+    <li>\(\text{I}^- \longrightarrow \text{I}_2\uparrow\) (violet vapours, diamagnetic, insoluble in water, soluble in \(\text{CCl}_4/\text{CS}_2\)) \(+ \text{HI} + \text{H}_2\text{S} + \text{S}\downarrow + \text{SO}_2\).</li>
+  </ul>
+</li>
+<li><b>Specific Tests:</b>
+  <ul>
+    <li><b>For \(\text{Cl}^-\):</b> Chromyl Chloride Test (\(\text{K}_2\text{Cr}_2\text{O}_7 + \text{conc. H}_2\text{SO}_4 \rightarrow \text{CrO}_2\text{Cl}_2\uparrow\) orange-red vapours).</li>
+    <li><b>For \(\text{Br}^-\) &amp; \(\text{I}^-\) — Organic Layer Test:</b> Add \(\text{Cl}_2\) water dropwise to aqueous halide solution in presence of \(2\text{–}3\text{ mL}\) organic solvent (\(\text{CCl}_4\) or \(\text{CS}_2\)) and shake well:
+      <ul>
+        <li>\(2\text{Br}^-_{(aq)} + \text{Cl}_2 \text{ water} \longrightarrow \text{Br}_2 + 2\text{Cl}^-_{(aq)} \implies\) Organic layer turns <b>Reddish-Brown</b>.</li>
+        <li>\(2\text{I}^-_{(aq)} + \text{Cl}_2 \text{ water} \longrightarrow \text{I}_2 + 2\text{Cl}^-_{(aq)} \implies\) Organic layer turns <b>Violet</b>.</li>
+        <li><i>Precaution:</i> Excess \(\text{Cl}_2\) water is avoided, otherwise \(\text{I}_2\) is oxidised to colourless \(\text{HIO}_3\) (or interhalogen \(\text{ICl}\)) and the violet colour disappears!</li>
+      </ul>
+    </li>
+  </ul>
+</li>
+</ul>
+
+<figure class="fig">
+<svg viewBox="0 0 560 185" role="img" aria-label="Organic Layer Test for Bromide and Iodide ions">
+  <!-- Flask 1: Br- -->
+  <text x="60" y="22" class="s-txt" font-weight="bold">1. Br⁻(aq) + Cl₂ water (dropwise)</text>
+  <polygon points="120,42 140,42 185,145 75,145" class="s-line"/>
+  <polygon points="90,112 170,112 185,145 75,145" style="fill:#c95b3c;opacity:.85"/>
+  <line x1="90" y1="112" x2="170" y2="112" class="s-thin"/>
+  <text x="195" y="96" class="s-sm">Cl⁻(aq) (clear upper layer)</text>
+  <text x="195" y="132" class="s-sm" font-weight="bold" fill="var(--c-pos)">Organic layer (CCl₄/CS₂) + Br₂</text>
+  <text x="195" y="147" class="s-sm" font-weight="bold" fill="var(--c-pos)">(Reddish-Brown lower layer)</text>
+
+  <!-- Flask 2: I- -->
+  <text x="355" y="22" class="s-txt" font-weight="bold">2. I⁻(aq) + Cl₂ water (dropwise)</text>
+  <polygon points="415,42 435,42 480,145 370,145" class="s-line"/>
+  <polygon points="385,112 465,112 480,145 370,145" style="fill:#7a52c7;opacity:.85"/>
+  <line x1="385" y1="112" x2="465" y2="112" class="s-thin"/>
+  <text x="490" y="96" class="s-sm">Cl⁻(aq) (clear)</text>
+  <text x="490" y="132" class="s-sm" font-weight="bold" fill="#7a52c7">Organic layer + I₂</text>
+  <text x="490" y="147" class="s-sm" font-weight="bold" fill="#7a52c7">(Violet lower layer)</text>
+  <text x="115" y="175" class="s-sm">Note: Excess Cl₂ water is NOT used, otherwise colourless HIO₃ / interhalogen compound is obtained.</text>
+</svg>
+<figcaption>Organic layer test distinguishing Br⁻ (reddish-brown layer) and I⁻ (violet layer).</figcaption>
+</figure>
+
+<h3 id="anion-oxalate">7. Oxalate Ion (\(\text{C}_2\text{O}_4^{2-}\))</h3>
+<p>Only \(1\text{A}\) and \(\text{NH}_4^+\) oxalates are water-soluble. Among Group 2 oxalates, \(\text{BeC}_2\text{O}_4\) is water-soluble, and solubility of \(\text{MgC}_2\text{O}_4 &lt; \text{CaC}_2\text{O}_4 &lt; \text{SrC}_2\text{O}_4 &lt; \text{BaC}_2\text{O}_4\) increases down the group (except Be).</p>
+<ul>
+<li><b>Reaction with Conc. \(\text{H}_2\text{SO}_4\):</b> Evolves colourless gases \(\text{CO}_2\uparrow + \text{CO}\uparrow + \text{H}_2\text{O}\); \(\text{CO}\) is inflammable and burns with a <b>blue flame</b>. (With dil. \(\text{H}_2\text{SO}_4\) warm \(\rightarrow \text{H}_2\text{C}_2\text{O}_4\)).</li>
+<li><b>Precipitation Reactions:</b>
+  <ul>
+    <li>\(+ \text{CaCl}_2 \text{ (or }\text{BaCl}_2\text{)} \longrightarrow \text{CaC}_2\text{O}_4\downarrow \text{ (or }\text{BaC}_2\text{O}_4\downarrow\text{, white ppt)}\) — insoluble in \(\text{CH}_3\text{COOH}\), soluble in dil. \(\text{HCl}\) and \(\text{HNO}_3\).</li>
+    <li>\(+ \text{Pb(OAc)}_2 \longrightarrow \text{PbC}_2\text{O}_4\downarrow\) (white ppt) — soluble in \(\text{HNO}_3\) and \(\text{NaOH}\) (\(\text{Na}_2[\text{Pb(OH)}_4]\)).</li>
+    <li>\(+ \text{AgNO}_3 \longrightarrow \text{Ag}_2\text{C}_2\text{O}_4\downarrow\) (white ppt) — soluble in dil. \(\text{HNO}_3\), excess \(\text{NH}_4\text{OH}\), \(\text{NaCN}\), and hypo.</li>
+  </ul>
+</li>
+<li><b>Reducing Property:</b> Decolourises warm acidified \(\text{KMnO}_4\) (\(\text{Mn}^{2+} + \text{CO}_2\uparrow\), \(\text{MnSO}_4\) acts as auto-catalyst), turns \(\text{K}_2\text{Cr}_2\text{O}_7/\text{H}^+\) green (\(\text{Cr}^{3+} + \text{CO}_2\uparrow\)), and reduces \(\text{MnO}_2 + \text{dil. H}_2\text{SO}_4 \rightarrow \text{CO}_2\uparrow + \text{MnSO}_4\).</li>
+</ul>
+
+<h3 id="anion-sulphate">8. Sulphate Ion (\(\text{SO}_4^{2-}\))</h3>
+<p>All \(\text{SO}_4^{2-}\) salts are water-soluble <b>except \(\text{BaSO}_4, \text{SrSO}_4, \text{PbSO}_4\) (white) and \(\text{Hg}_2\text{SO}_4\) (yellow)</b>. Solubility down Group 2: \(\text{BeSO}_4 &gt; \text{MgSO}_4 &gt; \text{CaSO}_4 &gt; \text{SrSO}_4 &gt; \text{BaSO}_4\downarrow\). Insoluble sulphates dissolve in excess conc. \(\text{H}_2\text{SO}_4\) due to formation of soluble bisulphate (\(\text{HSO}_4^-\)).</p>
+<ul>
+<li><b>Precipitation from Soda Extract:</b>
+  <ul>
+    <li>\(+ \text{Pb(OAc)}_2 \longrightarrow \text{PbSO}_4\downarrow\) (white ppt) — soluble in excess \(\text{NaOH}\) (forming \(\text{Na}_2[\text{Pb(OH)}_4]\) sodium plumbite) and ammonium acetate; sparingly soluble in conc. \(\text{H}_2\text{SO}_4\).</li>
+    <li>\(+ \text{Hg(NO}_3)_2 \longrightarrow 2\text{HgO}\cdot\text{HgSO}_4\downarrow\) (yellow ppt of basic mercuric sulphate — due to hydrolysis/oxide).</li>
+  </ul>
+</li>
+<li><b>Specific Confirmatory Test:</b>
+  <br>\(\text{SO}_4^{2-} + \text{BaCl}_2(aq) \longrightarrow \mathbf{\text{BaSO}_4\downarrow \text{ (white ppt)}}\) — very low \(K_{sp}\), <b>insoluble in dil. \(\text{HCl}\) and \(\text{HNO}_3\)</b>! Dissolves in conc. \(\text{H}_2\text{SO}_4\) to form \(\text{Ba(HSO}_4)_2\).</li>
+<li><b>Match Stick Test:</b> Apply a paste of \(\text{BaSO}_4 + \text{Na}_2\text{CO}_3 + \text{C}\) (charcoal) on the end of a wooden matchstick and heat in the reducing flame:
+  \[ \text{BaSO}_4 + \text{Na}_2\text{CO}_3 + 4\text{C} \longrightarrow \text{BaCO}_3\downarrow + \text{Na}_2\text{S} + 4\text{CO}\uparrow \]
+  Extract with water and add alkaline <b>Sodium Nitroprusside</b> \(\implies\) <b>Violet / Purple colouration</b> confirms \(\text{S}^{2-}\) (and hence \(\text{SO}_4^{2-}\)).</li>
+</ul>
+
+<h3 id="anion-acetate-phosphate">9. Acetate (\(\text{CH}_3\text{COO}^-\)) and Phosphate (\(\text{PO}_4^{3-}\))</h3>
+<ul>
+<li><b>Acetate Ion (\(\text{CH}_3\text{COO}^-\)):</b> All acetates are water-soluble except \(\text{CH}_3\text{COOAg}\) (sparingly soluble white ppt, soluble in dil. \(\text{HNO}_3\) and \(\text{NH}_4\text{OH}\)). Gives <b>no ppt</b> with \(\text{BaCl}_2, \text{CaCl}_2,\) or \(\text{Pb(OAc)}_2\).
+  <ul>
+    <li>\(+ \text{dil. HCl / H}_2\text{SO}_4 \longrightarrow \text{CH}_3\text{COOH}\uparrow\) (vinegar-like smell).</li>
+    <li><b>Esterification Test:</b> \(\text{CH}_3\text{COOH} + \text{C}_2\text{H}_5\text{OH} \xrightarrow{\text{conc. H}_2\text{SO}_4} \text{CH}_3\text{COOC}_2\text{H}_5\) (fruity smell).</li>
+    <li><b>Neutral \(\text{FeCl}_3\) Test (Specific):</b> Add neutral \(\text{FeCl}_3\) (prepared by adding \(\text{NH}_4\text{OH}\) until slight turbidity appears, then filtering) \(\implies\) initially gives a <b>blood-red colouration</b> \([\text{Fe}_3(\text{OH})_2(\text{CH}_3\text{COO})_6]^+\), which on boiling forms a <b>brownish-red precipitate of basic ferric acetate</b> \(\text{Fe(OH)}_2(\text{CH}_3\text{COO})\downarrow\). <i>(Note: \(\text{FeCl}_3\) must be neutral; in alkaline medium \(\text{Fe}^{3+}\) hydrolyses to red-brown \(\text{Fe(OH)}_3\downarrow\), causing confusion!)</i></li>
+  </ul>
+</li>
+<li><b>Phosphate Ion (\(\text{PO}_4^{3-}\)):</b> Solubility is similar to \(\text{CO}_3^{2-}\) (only \(1\text{A}\) and \(\text{NH}_4^+\) phosphates are water-soluble; all insoluble phosphates dissolve in dil. \(\text{HNO}_3\)).
+  <ul>
+    <li>\(+ \text{AgNO}_3 \longrightarrow \text{Ag}_3\text{PO}_4\downarrow\) (yellow ppt; soluble in dil. \(\text{HNO}_3\) and \(\text{NH}_4\text{OH}\)).</li>
+    <li>\(+ \text{BaCl}_2 \longrightarrow \text{Ba}_3(\text{PO}_4)_2\downarrow\) (white ppt).</li>
+    <li><b>Specific Test 1 (Ammonium Molybdate Test):</b> Warm with excess conc. \(\text{HNO}_3\) and ammonium molybdate \((\text{NH}_4)_2\text{MoO}_4\):
+      \[ \text{PO}_4^{3-} + 12(\text{NH}_4)_2\text{MoO}_4 + 24\text{H}^+ \longrightarrow \mathbf{(\text{NH}_4)_3[\text{PMo}_{12}\text{O}_{40}]\downarrow \text{ (Canary Yellow ppt of ammonium phosphomolybdate)}} + 21\text{NH}_4^+ + 12\text{H}_2\text{O} \]</li>
+    <li><b>Specific Test 2 (Magnesia Mixture Test):</b> Magnesia mixture is \(\text{Mg(NO}_3)_2 \text{ [or MgCl}_2\text{]} + \text{NH}_4\text{NO}_3 \text{ [or NH}_4\text{Cl]} + \text{NH}_4\text{OH}\) (basic buffer):
+      \[ \text{Mg}^{2+} + \text{NH}_4^+ + \text{PO}_4^{3-} \longrightarrow \mathbf{\text{Mg(NH}_4)\text{PO}_4\downarrow \text{ (White crystalline ppt)}} \xrightarrow{\Delta} \text{Mg}_2\text{P}_2\text{O}_7 \text{ (magnesium pyrophosphate)} + 2\text{NH}_3\uparrow + \text{H}_2\text{O} \]</li>
+  </ul>
+</li>
+</ul>
+</section>
+<!-- ===================== CATION ANALYSIS ===================== -->
+<section class="topic">
+<h2 id="cation-analysis-overview">Cation Analysis (Basic Radical Analysis)</h2>
+
+<table class="compare">
+<tr><th>Group</th><th>Cations &amp; Hindi Mnemonic</th><th>Group Reagent</th><th>Precipitate &amp; Colour</th><th>Key Notes &amp; Precautions</th></tr>
+<tr><td><b>Group 0</b></td><td>\(\text{NH}_4^+\)</td><td>\(\text{NaOH}\) (heat) / Nessler's reagent</td><td>\(\text{NH}_3\uparrow\) (gas) / Brown ppt</td><td>Tested first from original solid/solution before adding any \(\text{NH}_4^+\) reagents.</td></tr>
+<tr><td><b>Group 1</b></td><td>\(\text{Ag}^+, \text{Pb}^{2+}, \text{Hg}_2^{2+}\)<br><i>"आज होगी पार्टी"</i></td><td>Dilute \(\text{HCl}\)</td><td>\(\text{AgCl}\downarrow\) (white)<br>\(\text{PbCl}_2\downarrow\) (white)<br>\(\text{Hg}_2\text{Cl}_2\downarrow\) (white)</td><td>\(\text{PbCl}_2\) is slightly soluble in cold water, so \(\text{Pb}^{2+}\) also passes into Group 2.</td></tr>
+<tr><td><b>Group 2</b></td><td><b>2A:</b> \(\text{Hg}^{2+}, \text{Pb}^{2+}, \text{Bi}^{3+}, \text{Cu}^{2+}, \text{Cd}^{2+}\)<br><b>2B:</b> \(\text{As}^{3+}, \text{Sb}^{3+}, \text{Sn}^{2+}/\text{Sn}^{4+}\)</td><td>\(\text{H}_2\text{S}\) gas in presence of dil. \(\text{HCl}\)</td><td><b>Black:</b> \(\text{HgS}, \text{PbS}, \text{Bi}_2\text{S}_3, \text{CuS}\)<br><b>Yellow:</b> \(\text{CdS}, \text{As}_2\text{S}_3, \text{SnS}_2\)<br><b>Orange:</b> \(\text{Sb}_2\text{S}_3\); <b>Brown:</b> \(\text{SnS}\)</td><td>Common ion effect of \(\text{HCl}\) suppresses \([\text{S}^{2-}]\) so only low-\(K_{sp}\) sulphides precipitate.</td></tr>
+<tr><td><b>Group 3</b></td><td>\(\text{Fe}^{3+}, \text{Cr}^{3+}, \text{Al}^{3+}\)<br><i>"फिर कल आना"</i></td><td>\(\text{NH}_4\text{OH}\) in presence of excess \(\text{NH}_4\text{Cl}\)</td><td>\(\text{Fe(OH)}_3\downarrow\) (reddish-brown)<br>\(\text{Cr(OH)}_3\downarrow\) (dirty green)<br>\(\text{Al(OH)}_3\downarrow\) (gelatinous white)</td><td>Before Group 3, boil off \(\text{H}_2\text{S}\) and add conc. \(\text{HNO}_3\) to oxidise \(\text{Fe}^{2+} \rightarrow \text{Fe}^{3+}\). Use \(\text{NH}_4\text{Cl}\) (not \((\text{NH}_4)_2\text{SO}_4\) or \(\text{NH}_4\text{NO}_3\)) so Group 5 cations don't precipitate as \(\text{BaSO}_4\) and \(\text{Mn}^{2+}\) doesn't oxidise.</td></tr>
+<tr><td><b>Group 4</b></td><td>\(\text{Co}^{2+}, \text{Ni}^{2+}, \text{Mn}^{2+}, \text{Zn}^{2+}\)<br><i>"को नील मंजन"</i></td><td>\(\text{H}_2\text{S}\) gas in presence of \(\text{NH}_4\text{OH} + \text{NH}_4\text{Cl}\)</td><td>\(\text{CoS}\downarrow\) (black), \(\text{NiS}\downarrow\) (black)<br>\(\text{MnS}\downarrow\) (pink / buff)<br>\(\text{ZnS}\downarrow\) (dirty white)</td><td>Basic medium increases \([\text{S}^{2-}]\) to exceed higher \(K_{sp}\) of Group 4 sulphides.</td></tr>
+<tr><td><b>Group 5</b></td><td>\(\text{Ba}^{2+}, \text{Sr}^{2+}, \text{Ca}^{2+}\)</td><td>\((\text{NH}_4)_2\text{CO}_3\) in presence of \(\text{NH}_4\text{OH} + \text{NH}_4\text{Cl}\)</td><td>\(\text{BaCO}_3\downarrow\) (white)<br>\(\text{SrCO}_3\downarrow\) (white)<br>\(\text{CaCO}_3\downarrow\) (white)</td><td>\(\text{NH}_4\text{Cl}\) suppresses \([\text{CO}_3^{2-}]\) so \(\text{MgCO}_3\) does not precipitate here.</td></tr>
+<tr><td><b>Group 6</b></td><td>\(\text{Mg}^{2+}\) (and \(\text{Na}^+, \text{K}^+\) via flame test)</td><td>\(\text{Na}_2\text{HPO}_4 + \text{NH}_4\text{OH}\)</td><td>\(\text{Mg(NH}_4)\text{PO}_4\downarrow\) (white)</td><td>Tested from Group 5 filtrate.</td></tr>
+</table>
+
+<h3 id="dry-tests">1. Dry Tests (Borax Bead, Microcosmic Bead, Charcoal Cavity &amp; Cobalt Nitrate)</h3>
+
+<p><b>(A) Borax Bead Test:</b></p>
+<ul>
+<li><b>Formula &amp; Structure of Borax:</b> \(\text{Na}_2\text{B}_4\text{O}_7\cdot 10\text{H}_2\text{O}\) or \(\text{Na}_2[\text{B}_4\text{O}_5(\text{OH})_4]\cdot 8\text{H}_2\text{O}\). The tetraborate anion \([\text{B}_4\text{O}_5(\text{OH})_4]^{2-}\) is non-planar, contains <b>two \(sp^2\)</b> and <b>two \(sp^3\) Boron atoms</b>, and has <b>5 \(\text{B–O–B}\) linkages</b>.</li>
+<li><b>Uses of Borax:</b> Soldering of metals, flux in metallurgy, gold purification, cosmetics, and antifungal agent. Aqueous solution of borax is an alkaline buffer (\(\text{H}_3\text{BO}_3 + \text{NaBO}_2\)).</li>
+<li><b>Chemistry of Bead Formation:</b>
+  \[ \text{Na}_2\text{B}_4\text{O}_7\cdot 10\text{H}_2\text{O} \xrightarrow{\Delta,\ -10\text{H}_2\text{O}} \text{Na}_2\text{B}_4\text{O}_7 \text{ (swells up)} \xrightarrow{\Delta} \underbrace{2\text{NaBO}_2 + \text{B}_2\text{O}_3}_{\text{Transparent glassy bead}} \]
+  \[ \text{MO (coloured metal oxide)} + \text{B}_2\text{O}_3 \xrightarrow{\Delta} \text{M(BO}_2)_2 \quad (\text{Coloured metal metaborate}) \]
+  Example: \(\text{CuO} + \text{B}_2\text{O}_3 \rightarrow \text{Cu(BO}_2)_2\) (blue in oxidising flame; reduced by carbon/flame to red \(\text{Cu}\) in reducing flame).</li>
+<li><b>(B) Microcosmic Salt (Phosphoric) Bead Test:</b> Alternate method for Borax Bead Test giving the <b>same colours</b>:
+  \[ \text{Na(NH}_4)\text{HPO}_4\cdot 4\text{H}_2\text{O} \xrightarrow{\Delta} \text{NaPO}_3 \text{ (sodium metaphosphate transparent bead)} + \text{NH}_3\uparrow + 5\text{H}_2\text{O}\uparrow \]
+  \[ \text{NaPO}_3 + \text{CuO} \longrightarrow \text{NaCuPO}_4 \text{ (blue)} \]</li>
+</ul>
+
+<table class="compare">
+<tr><th>Metal Ion</th><th>Oxidising Flame (Cold)</th><th>Reducing Flame (Cold)</th></tr>
+<tr><td><b>\(\text{Cu}^{2+}\)</b></td><td>Blue</td><td>Reddish / Opaque Red (\(\text{Cu}\))</td></tr>
+<tr><td><b>\(\text{Fe}^{2+} / \text{Fe}^{3+}\)</b></td><td>Yellow / Brown</td><td>Bottle Green (\(\text{Fe}^{2+}\))</td></tr>
+<tr><td><b>\(\text{Co}^{2+}\)</b></td><td>Deep Blue</td><td>Deep Blue</td></tr>
+<tr><td><b>\(\text{Ni}^{2+}\)</b></td><td>Reddish-Brown</td><td>Grey (\(\text{Ni}\))</td></tr>
+<tr><td><b>\(\text{Mn}^{2+}\)</b></td><td>Pink / Violet (\(\text{Mn}^{3+}\))</td><td>Colourless (\(\text{Mn}^{2+}\))</td></tr>
+<tr><td><b>\(\text{Cr}^{3+}\)</b></td><td>Green</td><td>Green</td></tr>
+</table>
+
+<p><b>(C) Charcoal Cavity Test &amp; (D) Cobalt Nitrate Test:</b></p>
+<ul>
+<li><b>Charcoal Cavity Test:</b> Mix salt + \(\text{Na}_2\text{CO}_3\) in \(1:2\) mass ratio in a small cavity scooped on a soft charcoal block and heat in the reducing flame using a blowpipe:
+  <ul>
+    <li>\(\text{ZnSO}_4 + \text{Na}_2\text{CO}_3 \rightarrow \text{ZnCO}_3 + \text{Na}_2\text{SO}_4\); \(\text{ZnCO}_3 \xrightarrow{\Delta} \text{ZnO} \text{ (yellow when hot, white when cold)} + \text{CO}_2\uparrow\) (\(\text{ZnO} + \text{C} \rightarrow \text{Zn} + \text{CO}\uparrow\)).</li>
+    <li>\(\text{CuSO}_4 + \text{Na}_2\text{CO}_3 \rightarrow \text{CuCO}_3 + \text{Na}_2\text{SO}_4 \xrightarrow{\Delta} \text{CuO} \xrightarrow{+\text{C}} \text{Cu} \text{ (red residue)} + \text{CO}\uparrow\).</li>
+  </ul>
+</li>
+<li><b>Cobalt Nitrate Test (When a White Residue is Obtained in Charcoal Cavity):</b> Add \(2\text{–}3\) drops of \(\text{Co(NO}_3)_2\) (\(2\text{Co(NO}_3)_2 \xrightarrow{\Delta} 2\text{CoO} + 4\text{NO}_2\uparrow + \text{O}_2\uparrow\)) and reheat:
+  <ul>
+    <li>\(\text{CoO} + \text{Al}_2\text{O}_3 \longrightarrow \mathbf{\text{CoO}\cdot\text{Al}_2\text{O}_3 \text{ (or }\text{CoAl}_2\text{O}_4\text{)}}\) \(\implies\) <b>Thenard's Blue</b></li>
+    <li>\(\text{CoO} + \text{ZnO} \longrightarrow \mathbf{\text{CoO}\cdot\text{ZnO} \text{ (or }\text{CoZnO}_2\text{)}}\) \(\implies\) <b>Rinmann's Green</b></li>
+    <li>\(\text{CoO} + \text{MgO} \longrightarrow \mathbf{\text{CoO}\cdot\text{MgO}}\) \(\implies\) <b>Pale Pink</b></li>
+    <li>\(\text{CoO} + \text{SnO}_2 \longrightarrow \mathbf{\text{CoO}\cdot\text{SnO}_2}\) \(\implies\) <b>Bluish-Green</b></li>
+  </ul>
+</li>
+</ul>
+
+<figure class="fig">
+<svg viewBox="0 0 540 190" role="img" aria-label="Charcoal Cavity Test setup with blowpipe and flame">
+  <!-- Charcoal block -->
+  <polygon points="90,95 210,75 290,105 170,130" style="fill:#d9dde6;stroke:var(--c-text);stroke-width:1.5"/>
+  <polygon points="90,95 170,130 170,168 90,132" style="fill:#b8becb;stroke:var(--c-text);stroke-width:1.5"/>
+  <polygon points="170,130 290,105 290,142 170,168" style="fill:#9ea6b8;stroke:var(--c-text);stroke-width:1.5"/>
+  <!-- Cavity -->
+  <ellipse cx="190" cy="102" rx="22" ry="9" style="fill:#5b6475;stroke:var(--c-text);stroke-width:1.2"/>
+  <text x="15" y="65" class="s-sm" font-weight="bold">Salt + Na₂CO₃</text>
+  <text x="15" y="80" class="s-sm">(1 : 2 mass ratio)</text>
+  <path d="M98 76 L176 98" class="s-thin ar"/>
+  <text x="145" y="182" class="s-txt" font-weight="bold">Charcoal Soft Block</text>
+
+  <!-- Burner & Flame -->
+  <rect x="335" y="110" width="14" height="60" class="s-box"/>
+  <path d="M342 110 C 325 75, 325 45, 342 25 C 359 45, 359 75, 342 110" style="fill:#fff7e8;stroke:#d98a00;stroke-width:1.5"/>
+  <!-- Directed reducing flame -->
+  <path d="M335 65 Q 260 65 198 98" class="s-curve"/>
+  <path d="M335 76 Q 265 78 202 102" class="s-thin"/>
+  <text x="358" y="88" class="s-txt">Flame</text>
+
+  <!-- Blowpipe -->
+  <polygon points="348,58 465,32 468,42 348,66" class="s-box-hi"/>
+  <text x="415" y="25" class="s-txt" font-weight="bold">Blowpipe</text>
+</svg>
+<figcaption>Apparatus setup for the Charcoal Cavity Test using a blowpipe and reducing flame.</figcaption>
+</figure>
+
+<h3 id="cation-group-1">2. Group 1 Cations (\(\text{Ag}^+, \text{Pb}^{2+}, \text{Hg}_2^{2+}\))</h3>
+<figure class="fig">
+<svg viewBox="0 0 680 235" role="img" aria-label="Separation flowchart for Group 1 Cations">
+  <rect x="210" y="8" width="260" height="30" class="s-box-hi"/>
+  <text x="232" y="27" class="s-txt" font-weight="bold">Group 1 White Ppt: AgCl, PbCl₂, Hg₂Cl₂</text>
+  <path d="M340 38 V56" class="s-line ar"/>
+  <text x="348" y="51" class="s-sm" font-weight="bold">+ Hot Water (boil &amp; filter)</text>
+  <path d="M340 56 H130 V74 M340 56 H510 V74" class="s-line"/>
+
+  <!-- Filtrate: PbCl2 -->
+  <rect x="25" y="74" width="210" height="150" class="s-box"/>
+  <text x="35" y="92" class="s-sm" font-weight="bold" fill="var(--c-accent)">Filtrate: PbCl₂ (soluble in hot water)</text>
+  <text x="35" y="110" class="s-sm">• + K₂CrO₄ → <b>PbCrO₄↓ (Yellow)</b></text>
+  <text x="35" y="126" class="s-sm">  [soluble in excess NaOH → Na₂[Pb(OH)₄]]</text>
+  <text x="35" y="142" class="s-sm">• + KI → <b>PbI₂↓ (Yellow)</b> [golden spangles</text>
+  <text x="35" y="156" class="s-sm">  on cooling; + excess KI → [PbI₄]²⁻]</text>
+  <text x="35" y="172" class="s-sm">• + dil. H₂SO₄ → <b>PbSO₄↓ (White)</b></text>
+  <text x="35" y="188" class="s-sm">• + H₂S → <b>PbS↓ (Black)</b></text>
+  <text x="35" y="204" class="s-sm">• + KCN → Pb(CN)₂↓ (White, insol. excess)</text>
+
+  <!-- Residue: AgCl + Hg2Cl2 -->
+  <rect x="380" y="74" width="260" height="32" class="s-box-ppt"/>
+  <text x="415" y="94" class="s-sm" font-weight="bold">Residue: AgCl + Hg₂Cl₂</text>
+  <path d="M510 106 V122" class="s-line ar"/>
+  <text x="518" y="118" class="s-sm" font-weight="bold">+ NH₄OH (excess)</text>
+  <path d="M510 122 H375 V138 M510 122 H600 V138" class="s-line"/>
+
+  <!-- Ag(NH3)2+ -->
+  <rect x="255" y="138" width="235" height="86" class="s-box"/>
+  <text x="265" y="156" class="s-sm" font-weight="bold" fill="var(--c-accent)">Filtrate: [Ag(NH₃)₂]⁺ (soluble)</text>
+  <text x="265" y="173" class="s-sm">• + dil. HNO₃ → <b>AgCl↓ (White reappears)</b></text>
+  <text x="265" y="189" class="s-sm">• + KI → <b>AgI↓ (Dark Yellow)</b></text>
+  <text x="265" y="205" class="s-sm">• + K₂CrO₄ → <b>Ag₂CrO₄↓ (Brick Red)</b></text>
+
+  <!-- Hg + Hg(NH2)Cl -->
+  <rect x="505" y="138" width="165" height="86" class="s-box"/>
+  <text x="515" y="156" class="s-sm" font-weight="bold" fill="var(--c-pos)">Residue: Black Ppt</text>
+  <text x="515" y="173" class="s-sm"><b>Hg↓ (black) + Hg(NH₂)Cl↓</b></text>
+  <text x="515" y="189" class="s-sm">• Dissolves in Aqua Regia</text>
+  <text x="515" y="205" class="s-sm">• + SnCl₂ → Hg₂Cl₂↓ (white) → Hg↓ (black)</text>
+</svg>
+<figcaption>Complete Group 1 separation and confirmatory test flowchart.</figcaption>
+</figure>
+
+<p><b>Additional Key Reactions of Group 1 Ions:</b></p>
+<ul>
+<li><b>\(\text{Ag}^+\):</b> \(+ \text{NaOH} \rightarrow \text{Ag}_2\text{O}\downarrow\) (brown); \(+ \text{KCN} \rightarrow \text{AgCN}\downarrow \xrightarrow{\text{excess}} [\text{Ag(CN)}_2]^-\); \(+ \text{Na}_2\text{S}_2\text{O}_3 \rightarrow \text{Ag}_2\text{S}_2\text{O}_3\downarrow \xrightarrow{\text{excess}} [\text{Ag(S}_2\text{O}_3)_2]^{3-}\); \(+ \text{K}_4[\text{Fe(CN)}_6] \rightarrow \text{Ag}_4[\text{Fe(CN)}_6]\downarrow\) (white); \(+ \text{K}_3[\text{Fe(CN)}_6] \rightarrow \text{Ag}_3[\text{Fe(CN)}_6]\downarrow\) (orange-red); \(+ \text{Na}_3\text{AsO}_3 \rightarrow \text{Ag}_3\text{AsO}_3\downarrow\) (yellow); \(+ \text{Na}_3\text{AsO}_4 \rightarrow \text{Ag}_3\text{AsO}_4\downarrow\) (reddish-brown); \(+ \text{Na}_2\text{HPO}_4 \rightarrow \text{Ag}_3\text{PO}_4\downarrow\) (yellow).</li>
+<li><b>\(\text{Hg}_2^{2+}\) (Mercurous):</b> \(+ \text{NaOH} \rightarrow \text{Hg}_2\text{O}\downarrow\) (black); \(+ \text{KCN} \rightarrow \text{Hg(CN)}_2 + \text{Hg}\downarrow\) (black, disproportionation); \(+ \text{KI} \rightarrow \text{Hg}_2\text{I}_2\downarrow\) (green) \(\xrightarrow{\text{excess KI}} \text{K}_2[\text{HgI}_4] + \text{Hg}\downarrow\) (black); \(+ \text{K}_2\text{CrO}_4 \rightarrow \text{Hg}_2\text{CrO}_4\downarrow\) (red).</li>
+</ul>
+
+<h3 id="cation-group-2">3. Group 2 Cations (Group 2A &amp; Group 2B)</h3>
+<figure class="fig">
+<svg viewBox="0 0 680 285" role="img" aria-label="Separation flowchart for Group 2A and Group 2B Cations">
+  <rect x="195" y="8" width="290" height="30" class="s-box-hi"/>
+  <text x="210" y="27" class="s-txt" font-weight="bold">Group 2 Sulphide Ppt (2A + 2B)</text>
+  <path d="M340 38 V56" class="s-line ar"/>
+  <text x="348" y="51" class="s-sm" font-weight="bold">+ Yellow Ammonium Sulphide (NH₄)₂Sₓ</text>
+  <path d="M340 56 H135 V74 M340 56 H490 V74" class="s-line"/>
+
+  <!-- Group 2B -->
+  <rect x="15" y="74" width="240" height="80" class="s-box"/>
+  <text x="25" y="92" class="s-sm" font-weight="bold" fill="var(--c-accent)">Soluble Filtrate: Group 2B (Thiosalts)</text>
+  <text x="25" y="109" class="s-sm">[AsS₄]³⁻, [SbS₄]³⁻, [SnS₃]²⁻</text>
+  <text x="25" y="125" class="s-sm"><i>(SnS first oxidises to SnS₂ by (NH₄)₂Sₓ)</i></text>
+  <text x="25" y="141" class="s-sm">+ dil. HCl → As₂S₅↓(Y), Sb₂S₅↓(O), SnS₂↓(Y)</text>
+
+  <!-- Group 2A -->
+  <rect x="330" y="74" width="320" height="30" class="s-box-ppt"/>
+  <text x="345" y="93" class="s-sm" font-weight="bold">Insoluble Residue: Group 2A (HgS, PbS, Bi₂S₃, CuS, CdS)</text>
+  <path d="M490 104 V120" class="s-line ar"/>
+  <text x="498" y="116" class="s-sm" font-weight="bold">+ 50% dil. HNO₃ (boil)</text>
+  <path d="M490 120 H340 V136 M490 120 H575 V136" class="s-line"/>
+
+  <!-- HgS -->
+  <rect x="270" y="136" width="140" height="65" class="s-box"/>
+  <text x="280" y="153" class="s-sm" font-weight="bold" fill="var(--c-pos)">Residue: HgS↓ (Black)</text>
+  <text x="280" y="169" class="s-sm">Insoluble in dil. HNO₃;</text>
+  <text x="280" y="185" class="s-sm">dissolves in Aqua Regia</text>
+
+  <!-- Filtrate of 2A -->
+  <rect x="425" y="136" width="245" height="30" class="s-box"/>
+  <text x="435" y="155" class="s-sm">Filtrate: Pb²⁺, Bi³⁺, Cu²⁺, Cd²⁺ + dil. H₂SO₄</text>
+  <path d="M545 166 V182 M460 182 H615 M460 182 V196 M615 182 V196" class="s-line"/>
+
+  <rect x="405" y="196" width="110" height="42" class="s-box-ppt"/>
+  <text x="415" y="214" class="s-sm" font-weight="bold">PbSO₄↓ (White)</text>
+  <text x="415" y="230" class="s-sm">Sol. in NH₄OAc</text>
+
+  <rect x="525" y="196" width="145" height="80" class="s-box"/>
+  <text x="533" y="213" class="s-sm" font-weight="bold">+ excess NH₄OH:</text>
+  <text x="533" y="229" class="s-sm">• <b>Bi(OH)₃↓ (White ppt)</b></text>
+  <text x="533" y="245" class="s-sm">• <b>[Cu(NH₃)₄]²⁺ (Deep Blue)</b></text>
+  <text x="533" y="261" class="s-sm">• <b>[Cd(NH₃)₄]²⁺ (Colourless)</b></text>
+</svg>
+<figcaption>Separation of Group 2A and Group 2B cations.</figcaption>
+</figure>
+
+<ul>
+<li><b>Confirmatory Tests for Group 2A Cations:</b>
+  <ul>
+    <li><b>\(\text{Hg}^{2+}\):</b> \(+ \text{NaOH} \rightarrow \text{HgO}\downarrow\) (yellow/red); \(+ \text{KI} \rightarrow \text{HgI}_2\downarrow\) (scarlet red) \(\xrightarrow{\text{excess KI}} \text{K}_2[\text{HgI}_4]\) (colourless); \(+ \text{SnCl}_2 \rightarrow \text{Hg}_2\text{Cl}_2\downarrow\) (white) \(\xrightarrow{\text{excess}} \text{Hg}\downarrow\) (black); \(+ \text{Co(SCN)}_2 \rightarrow \text{Co[Hg(SCN)}_4]\downarrow\) (deep blue crystalline ppt).</li>
+    <li><b>\(\text{Bi}^{3+}\):</b> \(\text{Bi(OH)}_3\downarrow + \text{Na}_2[\text{Sn(OH)}_4]\) (sodium stannite) \(\longrightarrow \mathbf{2\text{Bi}\downarrow \text{ (jet black ppt)}} + \text{Na}_2[\text{Sn(OH)}_6]\). Also, \(\text{BiCl}_3 + \text{H}_2\text{O} \rightleftharpoons \text{BiOCl}\downarrow\) (white turbidity, bismuth oxychloride, soluble in conc. \(\text{HCl}\)); \(+ \text{KI} \rightarrow \text{BiI}_3\downarrow\) (black) \(\xrightarrow{\text{excess KI}} [\text{BiI}_4]^-\) (yellow-orange).</li>
+    <li><b>\(\text{Cu}^{2+}\) vs \(\text{Cd}^{2+}\) Separation (Cyanide Method):</b>
+      <br>\([\text{Cu(NH}_3)_4]^{2+} \text{ (blue)} + \text{excess KCN} \longrightarrow \text{K}_3[\text{Cu(CN)}_4] \text{ (colourless, perfect complex)} \xrightarrow{\text{H}_2\text{S}} \mathbf{\text{No ppt}}\).
+      <br>\([\text{Cd(NH}_3)_4]^{2+} + \text{excess KCN} \longrightarrow \text{K}_2[\text{Cd(CN)}_4] \text{ (colourless, imperfect complex)} \xrightarrow{\text{H}_2\text{S}} \mathbf{\text{CdS}\downarrow \text{ (Yellow ppt)}}\).
+      <br>Also: \(\text{Cu}^{2+} + \text{K}_4[\text{Fe(CN)}_6] \rightarrow \text{Cu}_2[\text{Fe(CN)}_6]\downarrow\) (chocolate brown ppt); \(\text{Cd}^{2+} + \text{K}_4[\text{Fe(CN)}_6] \rightarrow \text{Cd}_2[\text{Fe(CN)}_6]\downarrow\) (bluish-white ppt).</li>
+  </ul>
+</li>
+</ul>
+
+<h3 id="cation-group-3">4. Group 3 Cations (\(\text{Fe}^{3+}, \text{Cr}^{3+}, \text{Al}^{3+}\))</h3>
+<ul>
+<li><b>Separation of Group 3 Precipitate (\(\text{Fe(OH)}_3\) reddish-brown, \(\text{Cr(OH)}_3\) dirty green, \(\text{Al(OH)}_3\) gelatinous white):</b>
+  <br>Boil the precipitate with <b>\(\text{NaOH} + \text{H}_2\text{O}_2\)</b> (or \(\text{Na}_2\text{O}_2\) / bromine water):
+  <ul>
+    <li><b>Insoluble Residue: \(\text{Fe(OH)}_3\downarrow\) (reddish-brown)</b> \(\xrightarrow{\text{dil. HCl}} \text{FeCl}_3\):
+      <ul>
+        <li>\(+ \text{K}_4[\text{Fe(CN)}_6] \rightarrow \text{Fe}_4[\text{Fe(CN)}_6]_3\downarrow\) (<b>Prussian Blue</b>)</li>
+        <li>\(+ \text{KSCN} \text{ (or }\text{NH}_4\text{SCN}\text{)} \rightarrow [\text{Fe(SCN)}]^{2+}\) (<b>Blood-Red colouration</b>)</li>
+        <li>\(+ \text{CH}_3\text{COONa} \xrightarrow{\text{boil}} \text{Fe(OH)}_2(\text{CH}_3\text{COO})\downarrow\) (blood-red ppt).</li>
+      </ul>
+    </li>
+    <li><b>Soluble Filtrate: \(\text{Na}_2\text{CrO}_4\) (yellow) + \(\text{Na}[\text{Al(OH)}_4]\) (colourless):</b>
+      <ul>
+        <li><b>For \(\text{Cr}^{3+}\) (\(\text{CrO}_4^{2-}\)):</b> Acidify with \(\text{CH}_3\text{COOH} + \text{Pb(OAc)}_2 \rightarrow \mathbf{\text{PbCrO}_4\downarrow \text{ (Yellow ppt)}}\); or \(\text{H}_2\text{SO}_4 + \text{H}_2\text{O}_2 + \text{ether} \rightarrow \mathbf{\text{CrO}_5 \text{ (Deep Blue)}}\) in ether layer.</li>
+        <li><b>For \(\text{Al}^{3+}\) (\([\text{Al(OH)}_4]^-\)):</b> Boil with \(\text{NH}_4\text{Cl}\) (or pass \(\text{CO}_2\)) \(\rightarrow \mathbf{\text{Al(OH)}_3\downarrow \text{ (Gelatinous White ppt)}}\). Confirmed by <b>Cobalt Nitrate Test \(\rightarrow\) Thenard's Blue (\(\text{CoAl}_2\text{O}_4\))</b>, or Aluminon reagent (red lake).</li>
+      </ul>
+    </li>
+  </ul>
+</li>
+</ul>
+
+<h3 id="cation-group-4">5. Group 4 Cations (\(\text{Co}^{2+}, \text{Ni}^{2+}, \text{Mn}^{2+}, \text{Zn}^{2+}\))</h3>
+<ul>
+<li><b>Separation of Group 4 Sulphide Precipitate (\(\text{CoS}\) black, \(\text{NiS}\) black, \(\text{MnS}\) pink, \(\text{ZnS}\) dirty white):</b>
+  <br>Treat the precipitate with <b>cold dilute \(\text{HCl}\)</b>:
+  <ol>
+    <li><b>Soluble Part (\(\text{MnCl}_2 + \text{ZnCl}_2\)):</b> Boil off \(\text{H}_2\text{S}\) and add <b>excess \(\text{NaOH}\)</b>:
+      <ul>
+        <li><b>Precipitate: \(\text{Mn(OH)}_2\downarrow\) (white, rapidly turns brown \(\text{MnO(OH)}_2\) in air)</b>:
+          <br>Dissolve in conc. \(\text{HNO}_3 + \text{PbO}_2 \text{ (or }\text{Pb}_3\text{O}_4, \text{NaBiO}_3, (\text{NH}_4)_2\text{S}_2\text{O}_8\text{)} \xrightarrow{\text{boil}} \mathbf{\text{HMnO}_4 \text{ (Purple / Pink permanganate colour)}}\).</li>
+        <li><b>Filtrate: \(\text{Na}_2[\text{Zn(OH)}_4]\) (soluble sodium zincate)</b>:
+          <ul>
+            <li>\(+ \text{H}_2\text{S} \rightarrow \mathbf{\text{ZnS}\downarrow \text{ (White ppt)}}\)</li>
+            <li>\(+ \text{K}_4[\text{Fe(CN)}_6] \rightarrow \mathbf{\text{K}_2\text{Zn}_3[\text{Fe(CN)}_6]_2\downarrow \text{ (Bluish-white ppt)}}\)</li>
+            <li>Cobalt nitrate test \(\rightarrow\) <b>Rinmann's Green (\(\text{CoZnO}_2\))</b>.</li>
+          </ul>
+        </li>
+      </ul>
+    </li>
+    <li><b>Insoluble Black Residue (\(\text{CoS} + \text{NiS}\)):</b> Dissolve in <b>Aqua Regia</b>, evaporate to dryness, and dissolve in water (\(\text{CoCl}_2 + \text{NiCl}_2\)). <i>(Note: \([\text{CoCl}_4]^{2-}\) is blue when dry/anhydrous and pink \([\text{Co(H}_2\text{O)}_6]^{2+}\) when hydrated — used for writing <b>secret / invisible ink!</b>)</i>
+      <ul>
+        <li><b>Test for \(\text{Ni}^{2+}\):</b> Add \(\text{NH}_4\text{OH} + \text{DMG}\) (dimethylglyoxime) \(\longrightarrow \mathbf{[\text{Ni(dmg)}_2]\downarrow \text{ (Rosy / Cherry Red ppt)}}\).</li>
+        <li><b>Test for \(\text{Co}^{2+}\):</b>
+          <ul>
+            <li>\(+ \text{KNO}_2 + \text{CH}_3\text{COOH} \longrightarrow \mathbf{\text{K}_3[\text{Co(NO}_2)_6]\downarrow \text{ (Yellow ppt of Fischer's salt)}}\)</li>
+            <li>\(+ \text{NH}_4\text{SCN} + \text{amyl alcohol / ether} \longrightarrow \mathbf{(\text{NH}_4)_2[\text{Co(SCN)}_4] \text{ (Blue organic layer)}}\).</li>
+          </ul>
+        </li>
+      </ul>
+    </li>
+  </ol>
+</li>
+</ul>
+
+<h3 id="cation-group-5-6-0">6. Groups 5, 6 &amp; Group Zero (\(\text{Ba}^{2+}, \text{Sr}^{2+}, \text{Ca}^{2+}, \text{Mg}^{2+}, \text{NH}_4^+\))</h3>
+<ul>
+<li><b>Group 5 Separation (\(\text{BaCO}_3, \text{SrCO}_3, \text{CaCO}_3\) dissolved in hot dil. \(\text{CH}_3\text{COOH}\)):</b>
+  <ol>
+    <li><b>Test for \(\text{Ba}^{2+}\):</b> Add \(\text{K}_2\text{CrO}_4\) in \(\text{CH}_3\text{COOH}\) medium \(\longrightarrow \mathbf{\text{BaCrO}_4\downarrow \text{ (Yellow ppt)}}\) (\(\text{SrCrO}_4\) and \(\text{CaCrO}_4\) are soluble in \(\text{CH}_3\text{COOH}\)). Flame colour: <b>Apple Green</b>.</li>
+    <li><b>Test for \(\text{Sr}^{2+}\):</b> To filtrate (or separate portion), add \((\text{NH}_4)_2\text{SO}_4\) and warm \(\longrightarrow \mathbf{\text{SrSO}_4\downarrow \text{ (White ppt)}}\). Flame colour: <b>Crimson Red</b>.</li>
+    <li><b>Test for \(\text{Ca}^{2+}\):</b> To filtrate, add \((\text{NH}_4)_2\text{C}_2\text{O}_4\) (ammonium oxalate) \(\longrightarrow \mathbf{\text{CaC}_2\text{O}_4\downarrow \text{ (White ppt)}}\). Flame colour: <b>Brick Red</b>.</li>
+  </ol>
+</li>
+<li><b>Group 6 (\(\text{Mg}^{2+}\)):</b> To Group 5 filtrate, add \(\text{NH}_4\text{Cl} + \text{NH}_4\text{OH} + \text{Na}_2\text{HPO}_4\) (disodium hydrogen phosphate):
+  \[ \text{Mg}^{2+} + \text{NH}_4^+ + \text{HPO}_4^{2-} \longrightarrow \mathbf{\text{Mg(NH}_4)\text{PO}_4\downarrow \text{ (White crystalline ppt)}} \xrightarrow{\Delta} \text{Mg}_2\text{P}_2\text{O}_7 \text{ (magnesium pyrophosphate)} \]</li>
+<li><b>Group Zero (\(\text{NH}_4^+\) — Ammonium Ion):</b>
+  <ul>
+    <li><b>With \(\text{NaOH}\) (heat):</b> \(\text{NH}_4\text{Cl} + \text{NaOH} \xrightarrow{\Delta} \text{NaCl} + \text{NH}_3\uparrow + \text{H}_2\text{O}\). \(\text{NH}_3\) turns moist red litmus blue, gives dense white fumes of \(\text{NH}_4\text{Cl}\) with a glass rod dipped in conc. \(\text{HCl}\), turns \(\text{CuSO}_4\) solution deep blue \([\text{Cu(NH}_3)_4]^{2+}\), and turns \(\text{NiCl}_2\) solution blue \([\text{Ni(NH}_3)_6]^{2+}\).</li>
+    <li><b>Nessler's Reagent Test (Specific Confirmatory Test):</b> Alkaline solution of \(\text{K}_2[\text{HgI}_4]\) (potassium tetraiodidomercurate(II) + \(\text{KOH}/\text{NaOH}\)) gives a <b>brown precipitate / colouration of Iodide of Millon's base</b>:
+      \[ 2\text{K}_2[\text{HgI}_4] + \text{NH}_3 + 3\text{KOH} \longrightarrow \mathbf{\text{H}_2\text{N–Hg–O–Hg–I}\downarrow \text{ (Brown ppt — Iodide of Millon's base)}} + 7\text{KI} + 2\text{H}_2\text{O} \]</li>
+    <li>Other precipitates of \(\text{NH}_4^+\): \(+ \text{H}_2[\text{PtCl}_6] \rightarrow (\text{NH}_4)_2[\text{PtCl}_6]\downarrow\) (yellow); \(+ \text{Na}_3[\text{Co(NO}_2)_6] \rightarrow (\text{NH}_4)_3[\text{Co(NO}_2)_6]\downarrow\) (yellow).</li>
+  </ul>
+</li>
+</ul>
+</section>
+
+<!-- ===================== p-BLOCK ELEMENTS (INTRO) ===================== -->
+<section class="topic">
+<h2 id="p-block-intro">p-Block Elements: Inert Pair Effect &amp; Oxidation State Stability</h2>
+<div class="def-box"><span class="box-label">Inert Pair Effect</span>
+<p>In heavier \(p\)-block elements (especially Groups 13, 14, and 15 of the \(6^{\text{th}}\) period: \(\text{Tl}, \text{Pb}, \text{Bi}\)), the poor shielding of nuclear charge by intervening \((n-2)f^{14}\) and \((n-1)d^{10}\) electrons causes a strong increase in \(Z_{\text{eff}}\) and relativistic contraction of the outer \(ns\) subshell. Consequently, the two \(ns^2\) electrons remain tightly held and reluctant to participate in bond formation—this phenomenon is called the <b>Inert Pair Effect</b>.</p></div>
+
+<ul>
+<li>Because of the inert pair effect, as we move down a \(p\)-block group, the stability of the <b>\((\text{Group OS} - 2)\) oxidation state increases</b>, while the stability of the <b>Group oxidation state decreases</b>.</li>
+</ul>
+
+<table class="compare">
+<tr><th>Group</th><th>Elements</th><th>Group OS vs \((\text{Group OS} - 2)\)</th><th>Stability Order &amp; Redox Consequences</th></tr>
+<tr><td><b>Group 13</b><br>(Boron family)</td><td>\(\text{B, Al, Ga, In, Tl}\)</td><td>\(+3\) vs \(+1\)</td><td>\(\text{B}^{3+}, \text{Al}^{3+}\) show \(+3\) only.<br>\(\text{Ga}^{3+} &gt; \text{Ga}^+\); \(\text{In}^{3+} &gt; \text{In}^+\); <b>\(\text{Tl}^+ &gt; \text{Tl}^{3+}\)</b>.<br>\(\text{Tl}^{3+}\) acts as a strong <b>oxidising agent</b> (\(\text{TlI}_3\) is actually \(\text{Tl}^+(\text{I}_3^-)\), thallium(I) triiodide!).</td></tr>
+<tr><td><b>Group 14</b><br>(Carbon family)</td><td>\(\text{C, Si, Ge, Sn, Pb}\)</td><td>\(+4\) vs \(+2\)</td><td>\(\text{Ge}^{4+} &gt; \text{Ge}^{2+}\); \(\text{Sn}^{4+} &gt; \text{Sn}^{2+}\); <b>\(\text{Pb}^{2+} &gt; \text{Pb}^{4+}\)</b>.<br>\(\text{Sn}^{2+}\) is a strong <b>reducing agent</b> (\(\text{Sn}^{2+} \rightarrow \text{Sn}^{4+}\)); \(\text{Pb}^{4+}\) (\(\text{PbO}_2, \text{PbCl}_4\)) is a strong <b>oxidising agent</b> (\(\text{Pb}^{4+} \rightarrow \text{Pb}^{2+}\)).</td></tr>
+<tr><td><b>Group 15</b><br>(Nitrogen family)</td><td>\(\text{N, P, As, Sb, Bi}\)</td><td>\(+5\) vs \(+3\)</td><td>\(\text{As}^{5+} &gt; \text{As}^{3+}\); \(\text{Sb}^{5+} &gt; \text{Sb}^{3+}\); <b>\(\text{Bi}^{3+} &gt; \text{Bi}^{5+}\)</b>.<br>\(\text{Bi}^{5+}\) (e.g. \(\text{NaBiO}_3\), sodium bismuthate, and \(\text{BiF}_5\)) is an extremely powerful <b>oxidising agent</b>.</td></tr>
+</table>
+</section>
+
+</main>
+</div>
+
+<script>
+(function () {
+  var toc = document.getElementById('toc');
+  var toggle = document.querySelector('.toc-toggle');
+  var links = [].slice.call(toc.querySelectorAll('a[href^="#"]'));
+  var byId = {};
+  links.forEach(function (a) { byId[a.getAttribute('href').slice(1)] = a; });
+  var heads = [].slice.call(document.querySelectorAll('main [id]')).filter(function (el) { return byId[el.id]; });
+  var current = null;
+
+  function setActive(id) {
+    if (current === id) return;
+    current = id;
+    links.forEach(function (a) { a.classList.remove('active'); });
+    var a = byId[id];
+    if (!a) return;
+    a.classList.add('active');
+    var box = toc.getBoundingClientRect(), r = a.getBoundingClientRect();
+    if (r.top < box.top + 60 || r.bottom > box.bottom - 20) {
+      toc.scrollTop += r.top - box.top - box.height / 2;
+    }
+  }
+
+  function onScroll() {
+    var y = 120, best = heads[0];
+    for (var i = 0; i < heads.length; i++) {
+      if (heads[i].getBoundingClientRect().top - y <= 0) best = heads[i]; else break;
+    }
+    if (best) setActive(best.id);
+  }
+
+  var ticking = false;
+  window.addEventListener('scroll', function () {
+    if (!ticking) {
+      ticking = true;
+      window.requestAnimationFrame(function () { onScroll(); ticking = false; });
+    }
+  }, { passive: true });
+  window.addEventListener('resize', onScroll);
+  window.addEventListener('load', onScroll);
+
+  toggle.addEventListener('click', function () {
+    var open = toc.classList.toggle('is-open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  links.forEach(function (a) {
+    a.addEventListener('click', function () {
+      toc.classList.remove('is-open');
+      toggle.setAttribute('aria-expanded', 'false');
+    });
+  });
+  onScroll();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,890 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>p-Block Elements – JEE Chemistry Notes</title>
+<link rel="stylesheet" href="/css/notes-content.css">
+<link rel="stylesheet" href="p-block-elements.css">
+<script>
+window.MathJax = { tex: { inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']] }, svg: { fontCache: 'global' } };
+</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<marker id="arw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" style="fill:var(--c-text)"/></marker>
+<marker id="arwr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" style="fill:var(--c-pos)"/></marker>
+<marker id="arwb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" style="fill:var(--c-accent)"/></marker>
+<symbol id="qp" viewBox="-10 -10 20 20"><circle r="9" class="s-pos"/><text y="4.5" class="s-mid">+</text></symbol>
+<symbol id="qn" viewBox="-10 -10 20 20"><circle r="9" class="s-neg"/><text y="4.5" class="s-mid">−</text></symbol>
+</defs>
+</svg>
+
+<header class="notes-header">
+  <button class="toc-toggle" type="button" aria-controls="toc" aria-expanded="false">☰ Contents</button>
+  <div>
+    <h1 class="notes-title">p-Block Elements</h1>
+    <p class="notes-sub">JEE Chemistry · Groups 13 to 18 · Chapter Notes</p>
+  </div>
+</header>
+
+<div class="notes-layout">
+
+<nav class="toc" id="toc" aria-label="Table of contents">
+  <p class="toc-title">Contents</p>
+  <ul>
+    <li><a href="#inert-pair-oxidation-states">Inert Pair Effect &amp; Oxidation States</a>
+      <ul>
+        <li><a href="#inert-pair-mechanism">Mechanism of Inert Pair Effect</a></li>
+        <li><a href="#group-13-14-15-os">Stability in Groups 13, 14 &amp; 15</a></li>
+      </ul>
+    </li>
+    <li><a href="#oxyacids">Oxyacids: Naming, Structure &amp; Heating</a>
+      <ul>
+        <li><a href="#oxyacid-rules-naming">Basicity, Acidic Strength &amp; Naming Rules</a></li>
+        <li><a href="#oxyacids-phosphorus">Oxyacids of Phosphorus</a></li>
+        <li><a href="#oxyacids-sulphur-nitrogen">Oxyacids of Sulphur &amp; Nitrogen</a></li>
+        <li><a href="#heating-ous-ic-acids">Heating Effect of -ous &amp; -ic Acids</a></li>
+      </ul>
+    </li>
+    <li><a href="#silicates-silicones">\(\text{SiO}_2\), Silicates &amp; Silicones</a>
+      <ul>
+        <li><a href="#silica-glass">Silica (\(\text{SiO}_2\)) &amp; Glass Etching</a></li>
+        <li><a href="#silicates-classification">Classification &amp; Formula of Silicates</a></li>
+        <li><a href="#silicones-polymers">Silicones: Preparation &amp; Cross-Linking</a></li>
+      </ul>
+    </li>
+    <li><a href="#hydrolysis-reactions">Hydrolysis of Halides, Oxides &amp; Noble Gases</a>
+      <ul>
+        <li><a href="#hydrolysis-covalent-halides">Covalent Halides &amp; Special HF Cases</a></li>
+        <li><a href="#hydrolysis-oxides-interhalogens">Oxides, Carbides &amp; Interhalogens</a></li>
+        <li><a href="#hydrolysis-xenon">Hydrolysis of Noble Gas Compounds</a></li>
+      </ul>
+    </li>
+    <li><a href="#allotropes-hydrides">Allotropes &amp; Group Hydride Trends</a>
+      <ul>
+        <li><a href="#allotropes-c-p-s-o-sn">Allotropes of C, P, S, O &amp; Sn</a></li>
+        <li><a href="#hydride-trends-15-16-17">Hydrides of Groups 15, 16 &amp; 17</a></li>
+      </ul>
+    </li>
+    <li><a href="#group-13-boron">Group 13: Boron Family</a>
+      <ul>
+        <li><a href="#borax-boron">Borax, Elemental Boron &amp; Boron Nitride</a></li>
+        <li><a href="#boric-acid-peroxoborate">Boric Acid (\(\text{H}_3\text{BO}_3\)) &amp; Peroxoborate</a></li>
+        <li><a href="#diborane-borazine">Diborane (\(\text{B}_2\text{H}_6\)) &amp; Borazine (\(\text{B}_3\text{N}_3\text{H}_6\))</a></li>
+      </ul>
+    </li>
+    <li><a href="#group-14-carbon">Group 14: Carbon &amp; Tin Compounds</a></li>
+    <li><a href="#group-15-nitrogen">Group 15: Nitrogen &amp; Phosphorus</a>
+      <ul>
+        <li><a href="#dinitrogen-ammonia-phosphine">\(\text{N}_2\), \(\text{NH}_3\) &amp; Phosphine (\(\text{PH}_3\))</a></li>
+        <li><a href="#phosphorus-oxides-halides">Oxides &amp; Halides of Phosphorus</a></li>
+      </ul>
+    </li>
+    <li><a href="#group-16-17-18">Groups 16, 17 &amp; 18: Halogens &amp; Xenon</a>
+      <ul>
+        <li><a href="#oxygen-halogen-compounds">Monohalides, Moissan Process, \(\text{OF}_2/\text{O}_2\text{F}_2\) &amp; Lux–Flood</a></li>
+        <li><a href="#halogen-oxides-deacon">Halogen Oxides, Deacon's Process &amp; Poisonous Gases</a></li>
+        <li><a href="#xenon-fluorides">Xenon Fluorides &amp; Oxyfluorides</a></li>
+      </ul>
+    </li>
+  </ul>
+</nav>
+
+<main class="notes-main">
+
+<!-- ===================== INERT PAIR EFFECT & OXIDATION STATES ===================== -->
+<section class="topic">
+<h2 id="inert-pair-oxidation-states">Inert Pair Effect &amp; Oxidation State Stability</h2>
+
+<h3 id="inert-pair-mechanism">1. Mechanism of Inert Pair Effect</h3>
+<div class="def-box"><span class="box-label">Definition</span>
+<p>In heavier \(p\)-block elements (especially \(6^{\text{th}}\) period elements \(\text{Tl}, \text{Pb}, \text{Bi}\)), the reluctance of the outermost \(ns^2\) electron pair to unpair and participate in covalent bond formation is called the <b>Inert Pair Effect</b>.</p></div>
+
+<ul>
+<li><b>Why it occurs:</b> Due to poor shielding of nuclear charge by intervening \((n-2)f^{14}\) and \((n-1)d^{10}\) electrons, the effective nuclear charge (\(Z_{\text{eff}}\)) increases sharply. This causes a strong contraction of the outer \(ns\) subshell, pulling the \(ns^2\) electrons tightly toward the nucleus so they remain inert.</li>
+<li><b>Note:</b> Only \((n-2)f\) and \((n-1)d\) electrons cause this contraction on \(ns\) electrons; there is no significant contraction effect on outer \(d\)-electrons.</li>
+</ul>
+
+<h3 id="group-13-14-15-os">2. Relative Stability of Oxidation States in Groups 13, 14 &amp; 15</h3>
+<table class="compare">
+<tr><th>Group</th><th>Group OS</th><th>\((\text{Group OS} - 2)\)</th><th>Element-by-Element Stability &amp; Redox Consequences</th></tr>
+<tr><td><b>Group 13</b><br>(\(ns^2 np^1\))</td><td>\(+3\)</td><td>\(+1\)</td><td>
+  <ul>
+    <li>\(\text{B}, \text{Al}\): show \(+3\) only.</li>
+    <li>\(\text{Ga}^{3+} &gt; \text{Ga}^+\); \(\text{In}^{3+} &gt; \text{In}^+\); <b>\(\text{Tl}^{3+} &lt; \text{Tl}^+\)</b>.</li>
+    <li>\(\text{Ga}^+, \text{In}^+\) act as <b>Reducing Agents</b>; \(\text{Tl}^{3+}\) acts as a strong <b>Oxidising Agent</b>.</li>
+    <li><b>\(\text{TlI}_3\) structure:</b> Exists not as \(\text{Tl}^{3+}(\text{I}^-)_3\), but as <b>\(\text{Tl}^+(\text{I}_3^-)\)</b> (thallium(I) triiodide; \(\text{Tl}^{3+}\) oxidises \(\text{I}^-\) to \(\text{I}_3^-\)).</li>
+    <li>\(\text{Tl} + \text{O}_2 \rightarrow \text{Tl}_2\text{O}\) (major) \(+ \text{Tl}_2\text{O}_3\); \(\text{Tl}_2\text{O} &gt; \text{Tl}_2\text{O}_3\) and \(\text{TlF} &gt; \text{TlF}_3\) in thermal stability.</li>
+  </ul>
+</td></tr>
+<tr><td><b>Group 14</b><br>(\(ns^2 np^2\))</td><td>\(+4\)</td><td>\(+2\)</td><td>
+  <ul>
+    <li>\(\text{C}, \text{Si}, \text{Ge}, \text{Sn}\): \(+4 &gt; +2\) (\(\text{Sn}^{2+}\) is a good <b>Reducing Agent</b>: \(\text{Sn}^{2+} \rightarrow \text{Sn}^{4+}\)).</li>
+    <li><b>Lead (\(\text{Pb}\)):</b> <b>\(\text{Pb}^{2+} &gt; \text{Pb}^{4+}\)</b> (\(\text{Pb}^{4+}\) is a strong <b>Oxidising Agent</b>: \(\text{Pb}^{4+} \rightarrow \text{Pb}^{2+}\)).</li>
+    <li><b>Lead(IV) compounds:</b> \(\text{PbF}_4\) &amp; \(\text{PbO}_2\) are stable at RT (\(\text{PbO}_2 \xrightarrow{\Delta} \text{PbO} + \tfrac{1}{2}\text{O}_2\)); \(\text{PbCl}_4 \xrightarrow{\Delta} \text{PbCl}_2 + \text{Cl}_2\); \(\text{PbBr}_4 \xrightarrow{\text{warm}} \text{PbBr}_2 + \text{Br}_2\); <b>\(\text{PbI}_4\) does not exist</b>.</li>
+    <li>Stability: \(\text{PbO} &gt; \text{PbO}_2\) and \(\text{PbF}_2 &gt; \text{PbF}_4\).</li>
+  </ul>
+</td></tr>
+<tr><td><b>Group 15</b><br>(\(ns^2 np^3\))</td><td>\(+5\)</td><td>\(+3\)</td><td>
+  <ul>
+    <li>\(\text{N}, \text{P}, \text{As}, \text{Sb}\): \(+5 &gt; +3\).</li>
+    <li><b>Bismuth (\(\text{Bi}\)):</b> <b>\(\text{Bi}^{3+} &gt; \text{Bi}^{5+}\)</b> (\(\text{Bi}^{5+}\) is an extremely strong <b>Oxidising Agent</b>).</li>
+    <li>Only well-known \(\text{Bi(V)}\) compounds are <b>\(\text{BiF}_5\)</b> (inert/covalent) and <b>\(\text{Bi}_2\text{O}_5\)</b> (unstable).</li>
+  </ul>
+</td></tr>
+</table>
+
+<div class="result-box"><span class="box-label">Summary of Group Trends (Groups 13 to 15)</span>
+<ul class="std-list">
+<li><b>Stability of Group Oxidation State (GOS)</b> decreases down the group; <b>stability of \((\text{GOS} - 2)\)</b> increases down the group.</li>
+<li>For the <b>last element</b> (\(\text{Tl}, \text{Pb}, \text{Bi}\)): \((\text{GOS} - 2) &gt; \text{GOS}\). For all other elements: \((\text{GOS} - 2) &lt; \text{GOS}\).</li>
+<li><b>Oxidising power</b> of the higher oxidation state increases down the group (\(\text{Tl}^{3+}, \text{Pb}^{4+}, \text{Bi}^{5+}\) are strong OAs); <b>reducing power</b> of the lower oxidation state decreases down the group.</li>
+<li>Because \(\text{Tl}^{3+}, \text{Pb}^{4+}, \text{Bi}^{5+}\) are strong OAs, they form stable compounds only with highly electronegative/oxidising elements like <b>\(\text{F}\) and \(\text{O}\)</b>.</li>
+</ul></div>
+</section>
+
+<!-- ===================== OXYACIDS ===================== -->
+<section class="topic">
+<h2 id="oxyacids">Oxyacids: Naming, Structure, Bonding &amp; Heating</h2>
+
+<h3 id="oxyacid-rules-naming">1. Basicity, Acidic Strength &amp; Naming Rules</h3>
+<div class="def-box"><span class="box-label">Definition &amp; Basicity</span>
+<p><b>Oxyacids</b> are ternary compounds of <b>Non-metal / Metalloid / Metal + Oxygen + Hydrogen</b> containing at least one <b>\(-\text{O–H}\) linkage</b>.</p>
+<ul>
+<li><b>Basicity of an oxyacid</b> = Number of replaceable hydrogen atoms attached directly to oxygen (\(-\text{OH}\) groups).
+  <br><i>Important Exceptions (where Basicity \(\ne\) Total H atoms):</i>
+  <ul>
+    <li>\(\text{H}_3\text{PO}_3\) (orthophosphorous acid) \(\rightarrow\) <b>Dibasic</b> (basicity = 2; has one \(\text{P–H}\) bond)</li>
+    <li>\(\text{H}_3\text{PO}_2\) (hypophosphorous acid) \(\rightarrow\) <b>Monobasic</b> (basicity = 1; has two \(\text{P–H}\) bonds)</li>
+    <li>\(\text{H}_4\text{P}_2\text{O}_5\) (pyrophosphorous acid) \(\rightarrow\) <b>Dibasic</b> (basicity = 2; has two \(\text{P–H}\) bonds)</li>
+    <li>\(\text{B(OH)}_3\) (orthoboric acid) \(\rightarrow\) <b>Monobasic Lewis acid</b> (accepts \(\text{OH}^-\) from water).</li>
+  </ul>
+</li>
+<li><b>Acidic Strength Trends:</b>
+  <ul>
+    <li>Acidic strength \(\propto \text{Electronegativity (EN)}\) of central atom (for same OS, e.g., \(\text{HClO} &gt; \text{HBrO} &gt; \text{HIO}\)).</li>
+    <li>Acidic strength \(\propto \text{Oxidation State (OS)}\) of central atom (e.g., \(\text{HClO}_4 &gt; \text{HClO}_3 &gt; \text{HClO}_2 &gt; \text{HClO}\); \(\text{H}_2\text{SO}_4 &gt; \text{H}_2\text{SO}_3\); \(\text{HNO}_3 &gt; \text{HNO}_2\)).</li>
+    <li><b>Famous Exception:</b> <b>\(\text{H}_3\text{PO}_2 \ge \text{H}_3\text{PO}_3 \ge \text{H}_3\text{PO}_4\)</b> (hypophosphorous is slightly stronger than phosphoric due to inductive/hydration effects).</li>
+  </ul>
+</li>
+</ul></div>
+
+<table class="compare">
+<tr><th>Number of Different OS</th><th>Examples</th><th>Acid Naming Prefixes &amp; Suffixes</th><th>Corresponding Anion Suffix</th></tr>
+<tr><td><b>Single OS</b></td><td>\(\text{B}^{3+}, \text{C}^{4+}, \text{Si}^{4+}\)</td><td><b>-ic acid</b> (e.g., boric, carbonic, silicic)</td><td><b>-ate</b> (borate, carbonate, silicate)</td></tr>
+<tr><td><b>Two different OS</b></td><td>\(\text{S}^{4+}/\text{S}^{6+}, \text{Se}^{4+}/\text{Se}^{6+}\)</td><td>Higher OS: <b>-ic acid</b>; Lower OS: <b>-ous acid</b></td><td>Higher: <b>-ate</b>; Lower: <b>-ite</b></td></tr>
+<tr><td><b>Three different OS</b></td><td>\(\text{N}\) (\(+5,+3,+1\)), \(\text{P}\) (\(+5,+3,+1\))</td><td><b>-ic acid</b> \(\rightarrow\) <b>-ous acid</b> \(\rightarrow\) <b>hypo- -ous acid</b></td><td><b>-ate</b> \(\rightarrow\) <b>-ite</b> \(\rightarrow\) <b>hypo- -ite</b></td></tr>
+<tr><td><b>Four different OS</b></td><td>\(\text{Cl, Br, I}\) (\(+7,+5,+3,+1\))</td><td><b>per- -ic</b> \(\rightarrow\) <b>-ic</b> \(\rightarrow\) <b>-ous</b> \(\rightarrow\) <b>hypo- -ous</b></td><td><b>per- -ate</b> \(\rightarrow\) <b>-ate</b> \(\rightarrow\) <b>-ite</b> \(\rightarrow\) <b>hypo- -ite</b></td></tr>
+</table>
+
+<div class="formula-box"><span class="box-label">Oxyacid Derivation &amp; Linkage Rules</span>
+<ul>
+<li><b>Parent <i>-ic acid</i> \(-\ \text{H}_2\text{O} \longrightarrow\) <i>meta- -ic acid</i></b> (e.g., \(\text{H}_3\text{PO}_4 - \text{H}_2\text{O} \rightarrow \text{HPO}_3\); \(\text{H}_3\text{BO}_3 - \text{H}_2\text{O} \rightarrow \text{HBO}_2\)).</li>
+<li><b>\(2 \times \text{<i>-ic acid</i>} - \text{H}_2\text{O} \longrightarrow\) <i>pyro- -ic / di- -ic acid</i></b> (contains <b>\(\text{X–O–X}\)</b> linkage, e.g., \(\text{H}_4\text{P}_2\text{O}_7, \text{H}_2\text{S}_2\text{O}_7\)).</li>
+<li><b><i>-ic acid</i> \(+\ \text{O} \longrightarrow\) <i>peroxomono- -ic acid</i></b> (contains <b>\(-\text{O–O–H}\)</b> linkage, e.g., \(\text{H}_2\text{SO}_5, \text{H}_3\text{PO}_5\)).</li>
+<li><b>\(2 \times \text{<i>-ic acid</i>} + \text{O} - \text{H}_2\text{O} \longrightarrow\) <i>peroxodi- -ic acid</i></b> (contains <b>\(-\text{O–O}-\)</b> linkage, e.g., \(\text{H}_2\text{S}_2\text{O}_8, \text{H}_4\text{P}_2\text{O}_8\)).</li>
+<li><b><i>-ic acid</i> \(-\ \text{O} \longrightarrow\) <i>-ous acid</i></b>; \(\quad\) <b><i>-ous acid</i> \(-\ \text{O} \longrightarrow\) <i>hypo- -ous acid</i></b>.</li>
+<li><b>\(2 \times \text{<i>-ous acid</i>} - \text{O} \longrightarrow\) <i>hypo- -ic acid</i></b> (contains direct <b>\(\text{X–X}\)</b> bond, e.g., \(\text{H}_4\text{P}_2\text{O}_6, \text{H}_2\text{S}_2\text{O}_6\)).</li>
+<li><b>\(2 \times \text{<i>-ous acid</i>} - \text{H}_2\text{O} \longrightarrow\) <i>pyro- -ous acid</i></b> (contains <b>\(\text{X–O–X}\)</b> linkage, e.g., \(\text{H}_4\text{P}_2\text{O}_5, \text{H}_2\text{S}_2\text{O}_5\)).</li>
+</ul></div>
+
+<h3 id="oxyacids-phosphorus">2. Oxyacids of Phosphorus</h3>
+<p>In all oxyacids of Phosphorus, P is <b>\(sp^3\) hybridised (tetrahedral)</b> and has at least one \(\text{P=O}\) and one \(\text{P–OH}\) bond. Reducing power \(\propto\) number of \(\text{P–H}\) bonds (\(\text{H}_3\text{PO}_2 &gt; \text{H}_3\text{PO}_3\)).</p>
+
+<table class="compare">
+<tr><th>Formula</th><th>Name</th><th>OS of P</th><th>Basicity</th><th>Characteristic Bonds &amp; Notes</th></tr>
+<tr><td>\(\text{H}_3\text{PO}_4\)</td><td>Orthophosphoric acid</td><td>\(+5\)</td><td>\(3\) (tribasic)</td><td>\(1\,\text{P=O}, 3\,\text{P–OH}, 0\,\text{P–H}\) (non-reducing)</td></tr>
+<tr><td>\(\text{HPO}_3\) / \((\text{HPO}_3)_3\)</td><td>Metaphosphoric acid</td><td>\(+5\)</td><td>\(1\) (monobasic)</td><td>Exists as <b>cyclic trimer \((\text{HPO}_3)_3\)</b> (cyclotrimetaphosphoric acid) with \(3\,\text{P–O–P}\) linkages</td></tr>
+<tr><td>\(\text{H}_4\text{P}_2\text{O}_7\)</td><td>Pyrophosphoric acid</td><td>\(+5\)</td><td>\(4\) (tetrabasic)</td><td>\(1\,\text{P–O–P}, 2\,\text{P=O}, 4\,\text{P–OH}\)</td></tr>
+<tr><td>\(\text{H}_3\text{PO}_5\)</td><td>Peroxomonophosphoric acid</td><td>\(+5\)</td><td>\(3\) (tribasic)</td><td>\(1\,\text{P–O–O–H}, 1\,\text{P=O}, 2\,\text{P–OH}\)</td></tr>
+<tr><td>\(\text{H}_4\text{P}_2\text{O}_8\)</td><td>Peroxodiphosphoric acid</td><td>\(+5\)</td><td>\(4\) (tetrabasic)</td><td>\(1\,\text{P–O–O–P}, 2\,\text{P=O}, 4\,\text{P–OH}\)</td></tr>
+<tr><td>\(\text{H}_4\text{P}_2\text{O}_6\)</td><td>Hypophosphoric acid</td><td>\(+4\)</td><td>\(4\) (tetrabasic)</td><td>\(1\,\text{P–P}\) bond, \(2\,\text{P=O}, 4\,\text{P–OH}\)</td></tr>
+<tr><td>\(\text{H}_3\text{PO}_3\)</td><td>Orthophosphorous (Phosphonic) acid</td><td>\(+3\)</td><td>\(2\) (dibasic)</td><td>\(1\,\text{P=O}, 2\,\text{P–OH}, 1\,\text{P–H}\) (reducing)</td></tr>
+<tr><td>\(\text{HPO}_2\)</td><td>Metaphosphorous acid</td><td>\(+3\)</td><td>\(1\) (monobasic)</td><td>\(1\,\text{P=O}, 1\,\text{P–OH}, 1\,\text{P–H}\)</td></tr>
+<tr><td>\(\text{H}_4\text{P}_2\text{O}_5\)</td><td>Pyrophosphorous acid</td><td>\(+3\)</td><td>\(2\) (dibasic)</td><td>\(1\,\text{P–O–P}, 2\,\text{P=O}, 2\,\text{P–OH}, 2\,\text{P–H}\)</td></tr>
+<tr><td>\(\text{H}_3\text{PO}_2\)</td><td>Hypophosphorous (Phosphinic) acid</td><td>\(+1\)</td><td>\(1\) (monobasic)</td><td>\(1\,\text{P=O}, 1\,\text{P–OH}, 2\,\text{P–H}\) (strongest reducing agent!)</td></tr>
+</table>
+
+<p><b>Heating of Sodium Phosphate Salts (Condensation Dehydration):</b></p>
+<ul>
+<li>\(\text{NaH}_2\text{PO}_4 \xrightarrow{\Delta} \text{NaPO}_3 + \text{H}_2\text{O}\); \(\quad 2\text{Na}_2\text{HPO}_4 \xrightarrow{\Delta} \text{Na}_4\text{P}_2\text{O}_7 + \text{H}_2\text{O}\); \(\quad \text{Na}_3\text{PO}_4 \xrightarrow{\Delta}\) Melts without decomposition.</li>
+</ul>
+
+<h3 id="oxyacids-sulphur-nitrogen">3. Oxyacids of Sulphur &amp; Nitrogen</h3>
+<table class="compare">
+<tr><th>Formula</th><th>Name</th><th>OS</th><th>Characteristic Linkages</th></tr>
+<tr><td>\(\text{H}_2\text{SO}_4\)</td><td>Sulphuric acid</td><td>\(+6\)</td><td>\(2\,\text{S=O}, 2\,\text{S–OH}\) (dibasic)</td></tr>
+<tr><td>\(\text{H}_2\text{S}_2\text{O}_7\)</td><td>Pyrosulphuric acid (Oleum)</td><td>\(+6\)</td><td>\(1\,\text{S–O–S}, 4\,\text{S=O}, 2\,\text{S–OH}\)</td></tr>
+<tr><td>\(\text{H}_2\text{SO}_5\)</td><td>Peroxomonosulphuric acid (Caro's acid)</td><td>\(+6\)</td><td>\(1\,\text{S–O–O–H}, 2\,\text{S=O}, 1\,\text{S–OH}\)</td></tr>
+<tr><td>\(\text{H}_2\text{S}_2\text{O}_8\)</td><td>Peroxodisulphuric acid (Marshall's acid)</td><td>\(+6\)</td><td>\(1\,\text{S–O–O–S}, 4\,\text{S=O}, 2\,\text{S–OH}\)</td></tr>
+<tr><td>\(\text{H}_2\text{S}_2\text{O}_6\)</td><td>Dithionic acid (Hyposulphuric acid)</td><td>\(+5\)</td><td>\(1\,\text{S–S}\) bond, \(4\,\text{S=O}, 2\,\text{S–OH}\) (thionic series \(\text{H}_2\text{S}_n\text{O}_6\))</td></tr>
+<tr><td>\(\text{H}_2\text{SO}_3\)</td><td>Sulphurous acid</td><td>\(+4\)</td><td>\(1\,\text{S=O}, 2\,\text{S–OH}, 1\,\text{lone pair}\)</td></tr>
+<tr><td>\(\text{H}_2\text{S}_2\text{O}_5\)</td><td>Pyrosulphurous acid</td><td>\(+5, +3\)</td><td>Direct \(\text{S–S}\) bond (unsymmetrical)</td></tr>
+<tr><td>\(\text{H}_2\text{S}_2\text{O}_4\)</td><td>Dithionous acid (Hyposulphurous acid)</td><td>\(+3\)</td><td>\(1\,\text{S–S}\) bond, \(2\,\text{S=O}, 2\,\text{S–OH}\)</td></tr>
+<tr><td>\(\text{H}_2\text{S}_2\text{O}_3\)</td><td>Thiosulphuric acid</td><td>\(+6, -2\)</td><td>\(1\,\text{S=S}\) bond, \(1\,\text{S=O}, 2\,\text{S–OH}\)</td></tr>
+<tr><td>\(\text{HNO}_3\) / \(\text{HNO}_2\)</td><td>Nitric acid (\(+5\)) / Nitrous acid (\(+3\))</td><td>\(+5 / +3\)</td><td>\(\text{HNO}_3 &gt; \text{HNO}_2\) in acidic strength; \(\text{HNO}_4\) is pernitric acid</td></tr>
+<tr><td>\(\text{H}_2\text{N}_2\text{O}_2\)</td><td>Hyponitrous acid</td><td>\(+1\)</td><td>\(\text{HO–N=N–OH}\) (dibasic; exhibits tautomerism with nitramide \(\text{H}_2\text{N–NO}_2\))</td></tr>
+</table>
+
+<h3 id="heating-ous-ic-acids">4. Heating Effect of <i>-ous</i> and <i>-ic</i> Acids</h3>
+<ul>
+<li><b>Heating of <i>-ous</i> Acids (Disproportionation \(\rightarrow\) <i>-ic</i> acid + lowest-OS hydride):</b>
+  <ul>
+    <li>\(4\text{H}_3\text{PO}_3 \xrightarrow{\Delta} 3\text{H}_3\text{PO}_4 + \text{PH}_3\uparrow\); \(\quad 2\text{H}_3\text{PO}_2 \xrightarrow{\Delta} \text{H}_3\text{PO}_4 + \text{PH}_3\uparrow\)</li>
+    <li>\(3\text{HClO}_2 \xrightarrow{\Delta} 2\text{HClO}_3 + \text{HCl}\); \(\quad 3\text{HClO} \xrightarrow{\Delta} \text{HClO}_3 + 2\text{HCl}\)</li>
+    <li>\(3\text{HNO}_2 \xrightarrow{\Delta} \text{HNO}_3 + 2\text{NO}\uparrow + \text{H}_2\text{O}\).</li>
+  </ul>
+</li>
+<li><b>Heating of <i>-ic</i> Acids (Dehydration to anhydride / decomposition with \(\text{O}_2\)):</b>
+  <ul>
+    <li>\(\text{H}_2\text{SO}_4 \xrightarrow{\Delta} \text{H}_2\text{O} + \text{SO}_2\uparrow + \tfrac{1}{2}\text{O}_2\uparrow\); \(\quad 4\text{HNO}_3 \xrightarrow{\Delta} 2\text{H}_2\text{O} + 4\text{NO}_2\uparrow + \text{O}_2\uparrow\)</li>
+    <li>\(4\text{HClO}_3 \xrightarrow{\Delta} 4\text{HClO}_4 + 2\text{Cl}_2 + 3\text{O}_2\) (or \(\text{ClO}_2\))</li>
+    <li>\(\text{H}_3\text{BO}_3 \xrightarrow{100^\circ\text{C}} \text{HBO}_2 \text{ (metaboric)} \xrightarrow{160^\circ\text{C}} \text{H}_2\text{B}_4\text{O}_7 \text{ (tetraboric)} \xrightarrow{\text{red hot}} \text{B}_2\text{O}_3 \text{ (boric anhydride)}\)</li>
+    <li>\(\text{H}_3\text{PO}_4 \xrightarrow{220^\circ\text{C}} \text{H}_4\text{P}_2\text{O}_7 \xrightarrow{320^\circ\text{C}} (\text{HPO}_3)_n\).</li>
+  </ul>
+</li>
+</ul>
+</section>
+<!-- ===================== SiO2, SILICATES & SILICONES ===================== -->
+<section class="topic">
+<h2 id="silicates-silicones">\(\text{SiO}_2\), Silicates &amp; Silicones</h2>
+
+<h3 id="silica-glass">1. Silica (\(\text{SiO}_2\)) &amp; Glass Etching</h3>
+<ul>
+<li><b>Quartz vs Glass:</b>
+  <ul>
+    <li><b>Quartz:</b> Crystalline, 3D covalent network solid of \(\text{SiO}_4\) tetrahedra; exhibits a <b>piezoelectric structure</b> (used in clocks and transducers).</li>
+    <li><b>Glass:</b> Amorphous solid / supercooled liquid.</li>
+  </ul>
+</li>
+<li><b>Chemical Reactivity of \(\text{SiO}_2\):</b>
+  <ul>
+    <li><b>Acidic nature:</b> \(\text{SiO}_2 + 2\text{NaOH} \longrightarrow \text{Na}_2\text{SiO}_3 \text{ (sodium silicate / water glass)} + \text{H}_2\text{O}\).</li>
+    <li><b>Etching of Glass (Reaction with \(\text{HF}\)):</b>
+      \[ \text{SiO}_2 + 4\text{HF} \longrightarrow \text{SiF}_4\uparrow \text{ (gas)} + 2\text{H}_2\text{O}, \qquad \text{SiF}_4 + 2\text{HF} \longrightarrow \text{H}_2[\text{SiF}_6] \text{ (hexafluorosilicic acid)} \]
+      Overall: \(\text{SiO}_2 + 6\text{HF} \longrightarrow \text{H}_2[\text{SiF}_6] + 2\text{H}_2\text{O}\) (hence \(\text{HF}\) is stored in wax/Teflon/Monel bottles, never in glass).</li>
+    <li>With Carbon at high temp: \(\text{SiO}_2 + 2\text{C} \xrightarrow{2000\text{–}2500^\circ\text{C}} \text{Si} + 2\text{CO}\uparrow\) (excess C gives \(\text{SiC}\)).</li>
+  </ul>
+</li>
+</ul>
+
+<h3 id="silicates-classification">2. Classification &amp; General Formula of Silicates</h3>
+<div class="formula-box"><span class="box-label">General Formula Shortcut &amp; Mnemonic ("O P S 2 3 D")</span>
+<p>The basic structural unit of all silicates is the tetrahedral <b>\(\text{SiO}_4^{4-}\)</b> unit (\(sp^3\) hybridised Si). If \(x\) = number of monovalent terminal oxygens (\(\text{O}^-\)) and \(y\) = number of divalent shared corner oxygens (\(x + y = 4\)):</p>
+\[ \text{Silicate Unit Formula} = \text{SiO}_4^{-(x + y/2)} \]
+<p><i>Sequence Mnemonic:</i> <b>O</b> (Ortho) \(\rightarrow\) <b>P</b> (Pyro) \(\rightarrow\) <b>S</b> (Single Chain / Cyclic) \(\rightarrow\) <b>2</b> (2D Sheet) \(\rightarrow\) <b>3</b> (3D Network), plus <b>D</b> (Double Chain / Amphibole).</p></div>
+
+<table class="compare">
+<tr><th>Type of Silicate</th><th>Corners Shared (\(y\))</th><th>Repeating Unit Formula</th><th>Mineral Examples</th></tr>
+<tr><td><b>1. Orthosilicate</b></td><td>\(0\)</td><td>\(\text{SiO}_4^{4-}\)</td><td><b>Olivine</b> (\(\text{Mg}_2\text{SiO}_4\)), Phenacite (\(\text{Be}_2\text{SiO}_4\)), Zircon (\(\text{ZrSiO}_4\))</td></tr>
+<tr><td><b>2. Pyrosilicate (Sorosilicate)</b></td><td>\(1\)</td><td>\(\text{Si}_2\text{O}_7^{6-}\)</td><td><b>Hemimorphite</b> (\(\text{Zn}_4(\text{OH})_2\text{Si}_2\text{O}_7\cdot\text{H}_2\text{O}\)), Thortveitite (\(\text{Sc}_2\text{Si}_2\text{O}_7\))</td></tr>
+<tr><td><b>3. Single Chain Silicate (Pyroxene)</b></td><td>\(2\)</td><td>\((\text{SiO}_3)_n^{2n-}\)</td><td>Spodumene (\(\text{LiAl(SiO}_3)_2\)), Enstatite (\(\text{MgSiO}_3\))</td></tr>
+<tr><td><b>4. Cyclic (Ring) Silicate</b></td><td>\(2\)</td><td>\((\text{SiO}_3)_n^{2n-}\) (\(n=3, 6\))</td><td>Benitoite (\(\text{BaTiSi}_3\text{O}_9\)), <b>Beryl</b> (\(\text{Be}_3\text{Al}_2\text{Si}_6\text{O}_{18}\), contains \([\text{Si}_6\text{O}_{18}]^{12-}\))</td></tr>
+<tr><td><b>5. Double Chain Silicate (Amphibole)</b></td><td>\(2\) and \(3\) alternately</td><td>\((\text{Si}_4\text{O}_{11})_n^{6n-}\)</td><td><b>Asbestos</b> (\(\text{Ca}_2\text{Mg}_5(\text{Si}_4\text{O}_{11})_2(\text{OH})_2\)), Tremolite</td></tr>
+<tr><td><b>6. Sheet Silicate (2D Phyllosilicate)</b></td><td>\(3\)</td><td>\((\text{Si}_2\text{O}_5)_n^{2n-}\)</td><td><b>Talc</b> (\(\text{Mg}_3(\text{Si}_2\text{O}_5)_2(\text{OH})_2\)), Mica, Kaolinite</td></tr>
+<tr><td><b>7. 3D Tectosilicate</b></td><td>\(4\)</td><td>\((\text{SiO}_2)_n\) (neutral)</td><td>Quartz, Cristobalite, Feldspar, Zeolites</td></tr>
+</table>
+
+<figure class="fig">
+<svg viewBox="0 0 640 165" role="img" aria-label="Silicate tetrahedral linkages: Ortho, Pyro, and Cyclic trimer">
+  <!-- Ortho -->
+  <polygon points="85,35 45,105 125,105" class="s-box-hi"/>
+  <circle cx="85" cy="82" r="4" class="s-fill"/>
+  <circle cx="85" cy="35" r="4" class="s-pos"/>
+  <circle cx="45" cy="105" r="4" class="s-pos"/>
+  <circle cx="125" cy="105" r="4" class="s-pos"/>
+  <circle cx="85" cy="82" r="7" class="s-thin"/>
+  <text x="35" y="135" class="s-sm" font-weight="bold">Ortho: SiO₄⁴⁻ (0 shared)</text>
+
+  <!-- Pyro -->
+  <polygon points="245,45 210,105 280,105" class="s-box-hi"/>
+  <polygon points="315,45 280,105 350,105" class="s-box-hi"/>
+  <circle cx="280" cy="105" r="5" class="s-pos"/>
+  <text x="272" y="122" class="s-sm" fill="var(--c-pos)">shared O</text>
+  <text x="215" y="142" class="s-sm" font-weight="bold">Pyro: Si₂O₇⁶⁻ (1 shared O)</text>
+
+  <!-- Cyclic Si3O9 6- -->
+  <polygon points="510,25 475,80 545,80" class="s-box-hi"/>
+  <polygon points="475,80 440,135 510,135" class="s-box-hi"/>
+  <polygon points="545,80 510,135 580,135" class="s-box-hi"/>
+  <circle cx="475" cy="80" r="4.5" class="s-pos"/>
+  <circle cx="545" cy="80" r="4.5" class="s-pos"/>
+  <circle cx="510" cy="135" r="4.5" class="s-pos"/>
+  <text x="430" y="155" class="s-sm" font-weight="bold">Cyclic: Si₃O₉⁶⁻ (2 shared O / Si)</text>
+</svg>
+<figcaption>Corner-sharing of SiO₄ tetrahedra (black dot = Si; red dot = shared bridging oxygen).</figcaption>
+</figure>
+
+<h3 id="silicones-polymers">3. Silicones: Organosilicon Polymers</h3>
+<p><b>Silicones</b> are synthetic organometallic polymers having the repeating unit <b>\((\text{R}_2\text{SiO})_n\)</b> (where \(\text{R} =\) alkyl or aryl group). They are prepared by <b>hydrolysis of alkyl/aryl chlorosilanes</b> followed by <b>condensation polymerisation</b>:</p>
+\[ \text{R}_2\text{SiCl}_2 + 2\text{H}_2\text{O} \longrightarrow \text{R}_2\text{Si(OH)}_2 + 2\text{HCl}, \qquad n\,\text{R}_2\text{Si(OH)}_2 \xrightarrow{\text{condensation } (-n\text{H}_2\text{O})} -\!\left[\text{O–Si(R)}_2\right]_n\!- \]
+
+<ul>
+<li><b>Role of Different Chlorosilane Monomers (Chain-Controlled Polymerisation):</b>
+  <ul>
+    <li><b>\(\text{R}_2\text{SiCl}_2\)</b> (dialkyldichlorosilane) \(\rightarrow\) gives \(\text{R}_2\text{Si(OH)}_2\) \(\implies\) forms <b>Linear Chain Silicone</b>.</li>
+    <li><b>\(\text{R}_3\text{SiCl}\)</b> (trialkylchlorosilane) \(\rightarrow\) gives \(\text{R}_3\text{SiOH}\) \(\implies\) acts as a <b>Chain-Terminating Unit</b> (two molecules condense to form a dimer \(\text{R}_3\text{Si–O–SiR}_3\)).</li>
+    <li><b>\(\text{RSiCl}_3\)</b> (alkyltrichlorosilane) \(\rightarrow\) gives \(\text{RSi(OH)}_3\) \(\implies\) forms <b>Cross-Linked (3D) Silicone</b>.</li>
+    <li><b>\(\text{SiCl}_4\)</b> \(\rightarrow\) gives \(\text{Si(OH)}_4\) (silicic acid) \(\implies\) \(\text{SiO}_2\).</li>
+  </ul>
+</li>
+<li><b>Properties &amp; Uses:</b> Water-repellent (hydrophobic due to alkyl groups surrounding the \(\text{Si–O–Si}\) backbone), thermally stable (strong \(\text{Si–O}\) bond), resistant to oxidation and chemicals, good electrical insulators, biocompatible (used in surgical/cosmetic implants, waterproof fabrics, greases, and sealants).</li>
+</ul>
+</section>
+
+<!-- ===================== HYDROLYSIS REACTIONS ===================== -->
+<section class="topic">
+<h2 id="hydrolysis-reactions">Hydrolysis of Halides, Oxides, Interhalogens &amp; Noble Gases</h2>
+
+<h3 id="hydrolysis-covalent-halides">1. Mechanism of Covalent Halide Hydrolysis &amp; Special HF Cases</h3>
+<ul>
+<li><b>Mechanism:</b> Mostly proceeds via <b>\(S_N2\)</b> attack of lone pair of \(\text{H}_2\text{O}\) into a vacant \(d\)-orbital of the central atom (forming a TBP \(\text{CN}=5\) intermediate, e.g., \(\text{SiCl}_4 + \text{H}_2\text{O} \rightarrow \text{Si(OH)}_4 + 4\text{HCl}\)). Rarely \(S_N1\) under drastic conditions (e.g., \(\text{CCl}_4 + \text{steam} \xrightarrow{\Delta} \text{COCl}_2 \text{ (phosgene)} + 2\text{HCl}\); at RT, \(\text{CCl}_4\) does not hydrolyse due to absence of vacant \(d\)-orbitals and is used as a fire extinguisher under the name <i>Pyrene</i>).</li>
+<li><b>Favourable Factors for Hydrolysis:</b> Availability of vacant orbitals, absence of steric crowding, high polarising power of central atom, and better leaving group.</li>
+<li><b>Rate of Hydrolysis Orders:</b>
+  <ul>
+    <li>\(\text{BF}_3 &lt; \text{BCl}_3 &lt; \text{BBr}_3 &lt; \text{BI}_3\) (decreasing \(p\pi\text{–}p\pi\) back bonding &amp; weaker \(\text{B–X}\) bond).</li>
+    <li>\(\text{BeF}_2 &lt; \text{BeCl}_2 &lt; \text{BeBr}_2 &lt; \text{BeI}_2\).</li>
+    <li>\(\text{SF}_6 \text{ (inert due to steric crowding; used in high-tension wires)} &lt; \text{SeF}_6 &lt; \text{TeF}_6\) (\(\text{TeF}_6 + 6\text{H}_2\text{O} \rightarrow \text{H}_6\text{TeO}_6 + 6\text{HF}\)).</li>
+  </ul>
+</li>
+<li><b>Special Partial/Complex Hydrolysis Cases (When \(\text{HF}\) is Formed):</b>
+  <ul>
+    <li>\(4\text{BF}_3 + 3\text{H}_2\text{O} \longrightarrow 3\text{H}[\text{BF}_4] \text{ (fluoroboric acid)} + \text{B(OH)}_3\) (with excess \(\text{H}_2\text{O}\): \(\text{BF}_3 + 3\text{H}_2\text{O} \rightarrow \text{B(OH)}_3 + 3\text{HF}\)).</li>
+    <li>\(3\text{SiF}_4 + 4\text{H}_2\text{O} \longrightarrow 2\text{H}_2[\text{SiF}_6] \text{ (fluorosilicic acid)} + \text{Si(OH)}_4\).</li>
+  </ul>
+</li>
+<li><b>Species That Do NOT Hydrolyse:</b> \(\text{CCl}_4, \text{CHCl}_3, \text{NF}_3, \text{SF}_6,\) and alkali metal sulphides (\(\text{Na}_2\text{S}\) is water-soluble without irreversible decomposition).</li>
+</ul>
+
+<table class="compare">
+<tr><th>Compound</th><th>Hydrolysis Products</th><th>Compound</th><th>Hydrolysis Products</th></tr>
+<tr><td>\(\text{NCl}_3\)</td><td>\(\text{NH}_3 + 3\text{HOCl}\) (because \(\text{EN}_{\text{N}} &gt; \text{EN}_{\text{Cl}}\))</td><td>\(\text{PCl}_3\)</td><td>\(\text{H}_3\text{PO}_3 + 3\text{HCl}\) (because \(\text{EN}_{\text{Cl}} &gt; \text{EN}_{\text{P}}\))</td></tr>
+<tr><td>\(\text{PCl}_5\)</td><td>\(\text{POCl}_3 + 2\text{HCl} \xrightarrow{+\text{H}_2\text{O}} \text{H}_3\text{PO}_4 + 5\text{HCl}\)</td><td>\(\text{AsCl}_3\)</td><td>\(\text{As(OH)}_3 \text{ [H}_3\text{AsO}_3\text{]} + 3\text{HCl}\)</td></tr>
+<tr><td>\(\text{SbCl}_3\)</td><td>\(\text{SbOCl}\downarrow \text{ (antimonyl chloride)} + 2\text{HCl}\)</td><td>\(\text{BiCl}_3\)</td><td>\(\text{BiOCl}\downarrow \text{ (bismuthyl chloride)} + 2\text{HCl}\)</td></tr>
+<tr><td>\(\text{SF}_4\)</td><td>\(\text{SO}_2 + 4\text{HF}\) (or \(\text{H}_2\text{SO}_3 + 4\text{HF}\))</td><td>\(\text{SOCl}_2\) / \(\text{SO}_2\text{Cl}_2\)</td><td>\(\text{H}_2\text{SO}_3 + 2\text{HCl}\) / \(\text{H}_2\text{SO}_4 + 2\text{HCl}\)</td></tr>
+<tr><td>\(\text{COCl}_2\)</td><td>\(\text{CO}_2 + 2\text{HCl}\)</td><td>\(\text{BCl}_3\) / \(\text{AlCl}_3\)</td><td>\(\text{B(OH)}_3 + 3\text{HCl}\) / \(\text{Al(OH)}_3 + 3\text{HCl}\)</td></tr>
+</table>
+
+<h3 id="hydrolysis-oxides-interhalogens">2. Hydrolysis of Oxides, Carbides &amp; Interhalogen Compounds</h3>
+<ul>
+<li><b>Phosphorus Oxides Hydrolysis (Each O added converts one \(\text{H}_3\text{PO}_3\) unit into \(\text{H}_3\text{PO}_4\)):</b>
+  <ul>
+    <li>\(\text{P}_4\text{O}_6 + 6\text{H}_2\text{O} \longrightarrow 4\text{H}_3\text{PO}_3\)</li>
+    <li>\(\text{P}_4\text{O}_7 + 6\text{H}_2\text{O} \longrightarrow \text{H}_3\text{PO}_4 + 3\text{H}_3\text{PO}_3\)</li>
+    <li>\(\text{P}_4\text{O}_8 + 6\text{H}_2\text{O} \longrightarrow 2\text{H}_3\text{PO}_4 + 2\text{H}_3\text{PO}_3\)</li>
+    <li>\(\text{P}_4\text{O}_9 + 6\text{H}_2\text{O} \longrightarrow 3\text{H}_3\text{PO}_4 + \text{H}_3\text{PO}_3\)</li>
+    <li>\(\text{P}_4\text{O}_{10} + 6\text{H}_2\text{O} \longrightarrow 4\text{H}_3\text{PO}_4\).</li>
+  </ul>
+</li>
+<li><b>Mixed Anhydrides &amp; Peroxoacids Hydrolysis:</b>
+  <ul>
+    <li>\(\text{N}_2\text{O}_4 + \text{H}_2\text{O} \rightarrow \text{HNO}_3 + \text{HNO}_2\); \(\quad \text{Cl}_2\text{O}_6 + \text{H}_2\text{O} \rightarrow \text{HClO}_3 + \text{HClO}_4\); \(\quad \text{Cl}_2\text{O}_7 + \text{H}_2\text{O} \rightarrow 2\text{HClO}_4\).</li>
+    <li>\(\text{H}_4\text{P}_2\text{O}_7 + \text{H}_2\text{O} \rightarrow 2\text{H}_3\text{PO}_4\); \(\quad \text{H}_4\text{P}_2\text{O}_6 + \text{H}_2\text{O} \rightarrow \text{H}_4\text{P}_2\text{O}_6 \text{ (or }\text{H}_3\text{PO}_4 + \text{H}_3\text{PO}_3\text{)}\).</li>
+    <li>\(\text{H}_4\text{P}_2\text{O}_8 + \text{H}_2\text{O} \rightarrow \text{H}_3\text{PO}_4 + \text{H}_3\text{PO}_5 \xrightarrow{+\text{H}_2\text{O}} 2\text{H}_3\text{PO}_4 + \text{H}_2\text{O}_2\).</li>
+    <li>\(\text{H}_2\text{S}_2\text{O}_8 + \text{H}_2\text{O} \rightarrow \text{H}_2\text{SO}_4 + \text{H}_2\text{SO}_5 \xrightarrow{+\text{H}_2\text{O}} 2\text{H}_2\text{SO}_4 + \text{H}_2\text{O}_2\).</li>
+  </ul>
+</li>
+<li><b>Binary Metal Compounds Hydrolysis:</b>
+  <ul>
+    <li><b>Metal Oxide \(+ \text{H}_2\text{O} \rightarrow \text{MOH}\); \(\quad\) Metal Peroxide (\(\text{Na}_2\text{O}_2, \text{BaO}_2\)) \(+ \text{H}_2\text{O} \rightarrow \text{MOH} + \text{H}_2\text{O}_2\); \(\quad\) Metal Superoxide (\(\text{KO}_2, \text{RbO}_2, \text{CsO}_2\)) \(+ \text{H}_2\text{O} \rightarrow \text{MOH} + \text{H}_2\text{O}_2 + \text{O}_2\uparrow\).</b></li>
+    <li><b>Metal Nitride (\(\text{Mg}_3\text{N}_2, \text{Ca}_3\text{N}_2, \text{AlN}\)) \(+ \text{H}_2\text{O} \rightarrow \text{M(OH)}_n + \text{NH}_3\uparrow\).</b></li>
+    <li><b>Metal Phosphide (\(\text{Ca}_3\text{P}_2\)) \(+ \text{H}_2\text{O} \rightarrow \text{Ca(OH)}_2 + \text{PH}_3\uparrow\).</b></li>
+    <li><b>Ionic Hydride (\(\text{NaH}, \text{CaH}_2, \text{B}_2\text{H}_6\)) \(+ \text{H}_2\text{O} \rightarrow \text{MOH / B(OH)}_3 + \text{H}_2\uparrow\).</b></li>
+    <li><b>Metal Sulphide (\(\text{MgS}, \text{Al}_2\text{S}_3\)) \(+ \text{H}_2\text{O} \rightarrow \text{M(OH)}_n + \text{H}_2\text{S}\uparrow\).</b></li>
+    <li><b>Metal Carbides Hydrolysis:</b>
+      <ul>
+        <li><b>Methanides (\(\text{C}^{4-}\)):</b> \(\text{Be}_2\text{C} + 4\text{H}_2\text{O} \rightarrow 2\text{Be(OH)}_2 + \mathbf{\text{CH}_4\uparrow}\); \(\quad \text{Al}_4\text{C}_3 + 12\text{H}_2\text{O} \rightarrow 4\text{Al(OH)}_3 + \mathbf{3\text{CH}_4\uparrow}\).</li>
+        <li><b>Acetylides (\(\text{C}_2^{2-}\)):</b> \(\text{CaC}_2 + 2\text{H}_2\text{O} \rightarrow \text{Ca(OH)}_2 + \mathbf{\text{C}_2\text{H}_2\uparrow}\) (acetylene); \(\text{BaC}_2 + 2\text{H}_2\text{O} \rightarrow \text{Ba(OH)}_2 + \mathbf{\text{C}_2\text{H}_2\uparrow}\).</li>
+        <li><b>Allylide (\(\text{C}_3^{4-}\)):</b> \(\text{Mg}_2\text{C}_3 + 4\text{H}_2\text{O} \rightarrow 2\text{Mg(OH)}_2 + \mathbf{\text{C}_3\text{H}_4\uparrow}\) (propyne / methylacetylene).</li>
+      </ul>
+    </li>
+  </ul>
+</li>
+<li><b>Interhalogen Compounds (\(\text{XY}_n\)):</b>
+  <ul>
+    <li>Here \(\text{X}\) is the larger, less electronegative halogen, and \(\text{Y}\) is the smaller, more electronegative halogen (\(n = 1, 3, 5, 7\)):
+      <ul>
+        <li>\(n = 1\) (\(\text{XY}\)): Linear (\(sp^3\)) — \(\text{ClF}, \text{BrF}, \text{IF}, \text{BrCl}, \text{ICl}, \text{IBr}\)</li>
+        <li>\(n = 3\) (\(\text{XY}_3\)): Bent T-shape (\(sp^3d\)) — \(\text{ClF}_3, \text{BrF}_3, \text{IF}_3, \text{ICl}_3\) (dimer \(\text{I}_2\text{Cl}_6\))</li>
+        <li>\(n = 5\) (\(\text{XY}_5\)): Square pyramidal (\(sp^3d^2\)) — \(\text{ClF}_5, \text{BrF}_5, \text{IF}_5\)</li>
+        <li>\(n = 7\) (\(\text{XY}_7\)): Pentagonal bipyramidal (\(sp^3d^3\)) — \(\text{IF}_7\) only.</li>
+      </ul>
+    </li>
+    <li><b>Reactivity:</b> Interhalogen compounds (\(\text{XY}_n\)) are <b>more reactive than homonuclear halogens (\(\text{X}_2\))</b> because the polar \(\text{X–Y}\) bond is weaker than \(\text{X–X}\) (<b>except \(\text{F}_2\)</b>, which has the weakest \(\text{F–F}\) bond due to lone-pair repulsion):
+      \[ \text{F}_2 &gt; \text{Interhalogens } (\text{XY}_n) &gt; \text{Cl}_2 &gt; \text{Br}_2 &gt; \text{I}_2 \]</li>
+    <li><b>Hydrolysis Rule for Interhalogens:</b>
+      \[ \text{XY}_n + \text{H}_2\text{O} \longrightarrow \text{Oxyacid of less EN halogen } (\text{X}) + \text{HX of more EN halogen } (\text{Y}) \]
+      Examples: \(\text{ICl} + \text{H}_2\text{O} \rightarrow \text{HIO} + \text{HCl}\); \(\quad \text{BrF}_5 + 3\text{H}_2\text{O} \rightarrow \text{HBrO}_3 + 5\text{HF}\); \(\quad \text{IF}_7 + 6\text{H}_2\text{O} \rightarrow \text{H}_5\text{IO}_6 \text{ (or }\text{HIO}_4\text{)} + 7\text{HF}\).</li>
+  </ul>
+</li>
+</ul>
+
+<h3 id="hydrolysis-xenon">3. Hydrolysis of Noble Gas Compounds</h3>
+<ul>
+<li><b>Solubility of Noble Gases in Water:</b> Sparingly soluble due to <b>dipole–induced dipole interaction</b>; solubility increases down the group with increasing atomic size and polarisability: <b>\(\text{He} &lt; \text{Ne} &lt; \text{Ar} &lt; \text{Kr} &lt; \text{Xe}\)</b>.</li>
+<li><b>Hydrolysis of Xenon Fluorides:</b>
+  <ul>
+    <li><b>\(\text{XeF}_2\) (Redox hydrolysis — slow in pure water, fast in alkaline medium):</b>
+      \[ 2\text{XeF}_2 + 2\text{H}_2\text{O} \longrightarrow 2\text{Xe}\uparrow + 4\text{HF} + \text{O}_2\uparrow \]</li>
+    <li><b>\(\text{XeF}_4\) (Disproportionation / Redox hydrolysis):</b>
+      \[ 6\text{XeF}_4 + 12\text{H}_2\text{O} \longrightarrow 4\text{Xe}\uparrow + 2\text{XeO}_3 \text{ (explosive solid)} + 24\text{HF} + 3\text{O}_2\uparrow \]</li>
+    <li><b>\(\text{XeF}_6\) (Non-redox hydrolysis — OS of Xe remains \(+6\)):</b>
+      <ul>
+        <li><b>Partial hydrolysis:</b> \(\text{XeF}_6 + \text{H}_2\text{O} \longrightarrow \text{XeOF}_4 + 2\text{HF}\); \(\quad \text{XeF}_6 + 2\text{H}_2\text{O} \longrightarrow \text{XeO}_2\text{F}_2 + 4\text{HF}\)</li>
+        <li><b>Complete hydrolysis:</b> \(\text{XeF}_6 + 3\text{H}_2\text{O} \longrightarrow \text{XeO}_3 + 6\text{HF}\).</li>
+      </ul>
+    </li>
+    <li><b>Alkaline Hydrolysis of \(\text{XeF}_6\) (Disproportionation of Perxenate):</b>
+      \[ \text{XeF}_6 + \text{NaOH} \longrightarrow \text{HXeO}_4^- \text{ (xenate)} \xrightarrow{\text{disproportionation}} \text{XeO}_6^{4-} \text{ (perxenate, }\text{Xe}^{+8}\text{)} + \text{Xe}\uparrow + \text{O}_2\uparrow \]
+      (Note: \(\text{XeO}_6^{4-}\) in \(\text{Na}_4\text{XeO}_6\) is an extremely powerful oxidising agent).</li>
+    <li><b>JEE Note:</b> No gaseous product is obtained in partial hydrolysis of \(\text{XeF}_6\), whereas <b>two gaseous products (\(\text{Xe}\) and \(\text{O}_2\))</b> are always obtained in complete hydrolysis of \(\text{XeF}_2\) and \(\text{XeF}_4\).</li>
+  </ul>
+</li>
+</ul>
+</section>
+<!-- ===================== ALLOTROPES & HYDRIDES ===================== -->
+<section class="topic">
+<h2 id="allotropes-hydrides">Allotropes &amp; Group Hydride Trends</h2>
+
+<h3 id="allotropes-c-p-s-o-sn">1. Allotropes of Carbon, Phosphorus, Sulphur, Oxygen &amp; Tin</h3>
+<p><b>(A) Allotropes of Carbon:</b></p>
+<table class="compare">
+<tr><th>Property</th><th>Diamond</th><th>Graphite</th><th>Fullerene (\(\text{C}_{60}\))</th></tr>
+<tr><td><b>Hybridisation &amp; Bond Length</b></td><td>\(sp^3\) (tetrahedral, \(154\text{ pm}\))</td><td>\(sp^2\) (hexagonal layers / graphene, \(141.5\text{ pm}\); interlayer gap \(340\text{ pm}\) via van der Waals forces)</td><td>\(sp^2\) (soccer-ball cage: <b>12 pentagons + 20 hexagons</b>; \(32\) rings total; aromatic)</td></tr>
+<tr><td><b>Structure &amp; Density</b></td><td>3D rigid covalent network ("adamantane-like"); \(3.5\text{ g/cc}\); \(8\text{ atoms/unit cell}\)</td><td>2D planar sheets; \(2.2\text{ g/cc}\); soft &amp; slippery (used as dry lubricant)</td><td>Purest form of carbon (no dangling bonds!); prepared by heating graphite in electric arc in \(\text{He}/\text{Ar}\)</td></tr>
+<tr><td><b>Conductivity</b></td><td>Electrical insulator (no free \(e^-\)), best thermal conductor</td><td>Good electrical conductor (each graphene layer acts as a 2D conductor)</td><td>Semiconductor / superconductor on doping</td></tr>
+<tr><td><b>Stability &amp; Reactivity</b></td><td>Thermodynamically less stable than graphite (\(\Delta H_f^\circ = +1.9\text{ kJ/mol}\)); hardest natural substance (MP \(\sim 3550^\circ\text{C}\))</td><td><b>Thermodynamically most stable</b> (\(\Delta H_f^\circ = 0\)); oxidised by conc. \(\text{HNO}_3\) to mellitic acid \(\text{C}_6(\text{COOH})_6\)</td><td>Least thermally stable, <b>most chemically reactive</b> (\(\text{Fullerene} &gt; \text{Graphite} &gt; \text{Diamond}\))</td></tr>
+</table>
+<p><i>Note:</i> Surface carbons in diamond and graphite have unsatisfied valencies that bind with atmospheric gases/impurities to form <b>dangling bonds</b> (fullerenes have no dangling bonds). Trapped impurities inside diamond's adamantane-like cavities impart colour (e.g., Boron gives blue diamond).</p>
+
+<p><b>(B) Allotropes of Phosphorus:</b></p>
+<table class="compare">
+<tr><th>Property</th><th>White / Yellow Phosphorus (\(\text{P}_4\))</th><th>Red Phosphorus</th><th>Black Phosphorus (\(\alpha\) &amp; \(\beta\))</th></tr>
+<tr><td><b>Structure &amp; Bonding</b></td><td>Discrete tetrahedral \(\text{P}_4\) molecules (Drago's rule, bond angle \(60^\circ \implies\) high angle strain)</td><td>Polymeric chain of \(\text{P}_4\) tetrahedra linked together</td><td>\(\alpha\)-Black P (rhombohedral, opaque) &amp; \(\beta\)-Black P (layered corrugated sheets)</td></tr>
+<tr><td><b>Preparation</b></td><td>From phosphorite rock + \(\text{SiO}_2 + \text{C}\)</td><td>Heating white P at \(573\text{ K}\) in inert atmosphere</td><td>Heating red P at \(803\text{ K}\) (\(\alpha\)) or white P at \(473\text{ K}\) under high pressure (\(\beta\))</td></tr>
+<tr><td><b>Properties</b></td><td>Translucent waxy solid, <b>poisonous</b>, glows in dark (<b>chemiluminescence</b>), very low ignition temp (\(303\text{ K}\), stored under water), soluble in \(\text{CS}_2\), reacts with \(\text{NaOH} \rightarrow \text{PH}_3\)</td><td>Brittle powder, <b>non-poisonous</b>, does NOT glow in dark, high ignition temp, insoluble in \(\text{H}_2\text{O}\) and \(\text{CS}_2\), does not react with \(\text{NaOH}\)</td><td><b>Conducts electricity</b> (\(\beta\)-form), insoluble in \(\text{CS}_2\), highest MP &amp; density</td></tr>
+<tr><td><b>Stability &amp; Reactivity</b></td><td colspan="3"><b>Thermodynamic Stability, MP &amp; Density:</b> \(\text{Black P} &gt; \text{Red P} &gt; \text{White P}\)<br><b>Chemical Reactivity:</b> \(\text{White P} &gt; \text{Red P} &gt; \text{Black P}\)</td></tr>
+</table>
+
+<p><b>(C) Allotropes of Sulphur &amp; Oxygen:</b></p>
+<ul>
+<li><b>Rhombic Sulphur (\(\alpha\)-S) vs Monoclinic Sulphur (\(\beta\)-S):</b>
+  \[ \alpha\text{-Sulphur (Rhombic, yellow, MP } 385.8\text{ K, } d = 2.06\text{ g/cc)} \underset{&lt; 369\text{ K}}{\overset{&gt; 369\text{ K (Transition Temp)}}{\rightleftharpoons}} \beta\text{-Sulphur (Monoclinic, MP } 393\text{ K, } d = 1.98\text{ g/cc)} \]
+  Both consist of puckered <b>crown-shaped \(\text{S}_8\) rings</b> (\(sp^3\)) and differ only in crystal packing. \(\alpha\)-S is insoluble in water, slightly soluble in benzene/alcohol, and readily soluble in \(\text{CS}_2\). At elevated temperature (\(\sim 1000\text{ K}\)), sulphur exists in vapour phase as <b>\(\text{S}_2\) molecules, which are paramagnetic</b> (2 unpaired \(e^-\) in \(\pi^*\), like \(\text{O}_2\)).</li>
+<li><b>Dioxygen (\(\text{O}_2\)) vs Ozone (\(\text{O}_3\)):</b>
+  <ul>
+    <li>\(\text{O}_2\): Paramagnetic (2 unpaired \(e^-\)), non-polar, stable.</li>
+    <li>\(\text{O}_3\): <b>Diamagnetic</b>, polar, bent structure (\(sp^2\), bond angle \(116.8^\circ\), \(\text{O–O}\) bond order \(= 1.5\)), thermodynamically unstable (\(2\text{O}_3 \rightarrow 3\text{O}_2\), \(\Delta H &lt; 0, \Delta S &gt; 0 \implies \Delta G \ll 0\), explosive at high concentration), powerful oxidising agent (\(\text{O}_3 \rightarrow \text{O}_2 + [\text{O}]\)), absorbed by turpentine oil and cinnamon oil.</li>
+    <li><b>Tailing of Mercury:</b> \(2\text{Hg} + \text{O}_3 \longrightarrow \text{Hg}_2\text{O} + \text{O}_2\) (mercury loses its meniscus and sticks to glass; mobility restored by shaking with water).</li>
+    <li><b>Quantitative Estimation of \(\text{O}_3\):</b> \(\text{O}_3 + 2\text{KI} + \text{H}_2\text{O} \xrightarrow{\text{borate buffer (pH 9.2)}} 2\text{KOH} + \text{I}_2 + \text{O}_2\); liberated \(\text{I}_2\) is titrated with standard \(\text{Na}_2\text{S}_2\text{O}_3\).</li>
+    <li><b>Ozone Layer Depletion by Supersonic Jets:</b> \(\text{NO} + \text{O}_3 \longrightarrow \text{NO}_2 + \text{O}_2\).</li>
+  </ul>
+</li>
+<li><b>Allotropes of Tin (\(\text{Sn}\)) &amp; \(\text{SO}_3\):</b>
+  <ul>
+    <li><b>Grey Tin (\(\alpha\)-Sn, diamond-like, non-metallic, stable below \(13^\circ\text{C}\))</b> \(\underset{&lt; 13^\circ\text{C}}{\overset{&gt; 13^\circ\text{C}}{\rightleftharpoons}}\) <b>White Tin (\(\beta\)-Sn, metallic, higher density, stable above \(13^\circ\text{C}\))</b>. Conversion to brittle grey tin in cold climates is called <b>Tin Plague / Tin Disease</b>.</li>
+    <li>\(\text{SO}_3\) has three allotropic forms: \(\alpha\text{-SO}_3\), \(\beta\text{-SO}_3\), and cyclic trimer \(\gamma\text{-SO}_3\) (\(\text{S}_3\text{O}_9\)).</li>
+  </ul>
+</li>
+</ul>
+
+<h3 id="hydride-trends-15-16-17">2. Hydrides of Groups 15, 16 &amp; 17</h3>
+<table class="compare">
+<tr><th>Property</th><th>Group 15 (\(\text{NH}_3, \text{PH}_3, \text{AsH}_3, \text{SbH}_3, \text{BiH}_3\))</th><th>Group 16 (\(\text{H}_2\text{O}, \text{H}_2\text{S}, \text{H}_2\text{Se}, \text{H}_2\text{Te}\))</th><th>Group 17 (\(\text{HF}, \text{HCl}, \text{HBr}, \text{HI}\))</th></tr>
+<tr><td><b>Boiling Point</b></td><td>\(\text{PH}_3 &lt; \text{AsH}_3 &lt; \text{NH}_3 &lt; \text{SbH}_3 &lt; \text{BiH}_3\)<br><i>(\(\text{NH}_3\) higher than \(\text{PH}_3, \text{AsH}_3\) due to H-bonding)</i></td><td>\(\text{H}_2\text{S} &lt; \text{H}_2\text{Se} &lt; \text{H}_2\text{Te} \ll \mathbf{\text{H}_2\text{O}}\)<br><i>(\(\text{H}_2\text{O}\) highest due to extensive H-bonding)</i></td><td>\(\text{HCl} &lt; \text{HBr} &lt; \text{HI} &lt; \mathbf{\text{HF}}\)<br><i>(\(\text{HF}\) highest due to H-bonding)</i></td></tr>
+<tr><td><b>Melting Point</b></td><td>\(\text{PH}_3 &lt; \text{AsH}_3 &lt; \text{SbH}_3 &lt; \mathbf{\text{NH}_3}\)</td><td>\(\text{H}_2\text{S} &lt; \text{H}_2\text{Se} &lt; \text{H}_2\text{Te} &lt; \mathbf{\text{H}_2\text{O}}\)</td><td>\(\text{HCl} &lt; \text{HBr} &lt; \mathbf{\text{HF}} &lt; \text{HI}\)</td></tr>
+<tr><td><b>Bond Angle</b></td><td>\(\text{NH}_3 (107.8^\circ) \gg \text{PH}_3 (93.6^\circ) &gt; \text{AsH}_3 (91.8^\circ) &gt; \text{SbH}_3 (91.3^\circ) &gt; \text{BiH}_3 (90^\circ)\) (Drago's rule)</td><td>\(\text{H}_2\text{O} (104.5^\circ) \gg \text{H}_2\text{S} (92.1^\circ) &gt; \text{H}_2\text{Se} (91^\circ) &gt; \text{H}_2\text{Te} (90^\circ)\)</td><td>Linear (\(180^\circ\))</td></tr>
+<tr><td><b>\(\text{M–H}\) Bond Length</b></td><td>\(\text{NH}_3 &lt; \text{PH}_3 &lt; \text{AsH}_3 &lt; \text{SbH}_3 &lt; \text{BiH}_3\)</td><td>\(\text{H}_2\text{O} &lt; \text{H}_2\text{S} &lt; \text{H}_2\text{Se} &lt; \text{H}_2\text{Te}\)</td><td>\(\text{HF} &lt; \text{HCl} &lt; \text{HBr} &lt; \text{HI}\)</td></tr>
+<tr><td><b>Bond Energy &amp; Thermal Stability</b></td><td>\(\text{NH}_3 &gt; \text{PH}_3 &gt; \text{AsH}_3 &gt; \text{SbH}_3 &gt; \text{BiH}_3\)</td><td>\(\text{H}_2\text{O} &gt; \text{H}_2\text{S} &gt; \text{H}_2\text{Se} &gt; \text{H}_2\text{Te}\)</td><td>\(\text{HF} &gt; \text{HCl} &gt; \text{HBr} &gt; \text{HI}\)</td></tr>
+<tr><td><b>Acidic Strength</b></td><td>\(\text{NH}_3 &lt; \text{PH}_3 &lt; \text{AsH}_3 &lt; \text{SbH}_3\)</td><td>\(\text{H}_2\text{O} &lt; \text{H}_2\text{S} &lt; \text{H}_2\text{Se} &lt; \text{H}_2\text{Te}\)</td><td>\(\text{HF} \ll \text{HCl} &lt; \text{HBr} &lt; \text{HI}\)</td></tr>
+<tr><td><b>Basic Strength &amp; Water Solubility</b></td><td>\(\text{NH}_3 &gt; \text{PH}_3 &gt; \text{AsH}_3 &gt; \text{SbH}_3 &gt; \text{BiH}_3\)<br><i>(% \(s\)-character in lone pair increases down the group)</i></td><td>\(\text{H}_2\text{O} &gt; \text{H}_2\text{S} &gt; \text{H}_2\text{Se} &gt; \text{H}_2\text{Te}\)</td><td>Conjugate base: \(\text{F}^- &gt; \text{Cl}^- &gt; \text{Br}^- &gt; \text{I}^-\)</td></tr>
+<tr><td><b>Reducing Power</b></td><td>\(\text{NH}_3 &lt; \text{PH}_3 &lt; \text{AsH}_3 &lt; \text{SbH}_3 &lt; \text{BiH}_3\)</td><td>\(\text{H}_2\text{O} &lt; \text{H}_2\text{S} &lt; \text{H}_2\text{Se} &lt; \text{H}_2\text{Te}\)</td><td>\(\text{HF} &lt; \text{HCl} &lt; \text{HBr} &lt; \text{HI}\)</td></tr>
+</table>
+</section>
+
+<!-- ===================== GROUP 13: BORON FAMILY ===================== -->
+<section class="topic">
+<h2 id="group-13-boron">Group 13: Boron Family</h2>
+
+<h3 id="borax-boron">1. Borax, Elemental Boron &amp; Boron Nitride</h3>
+<ul>
+<li><b>Preparation of Borax (\(\text{Na}_2\text{B}_4\text{O}_7\cdot 10\text{H}_2\text{O}\)) from Colemanite (\(\text{Ca}_2\text{B}_6\text{O}_{11}\)):</b>
+  \[ \text{Ca}_2\text{B}_6\text{O}_{11} + 2\text{Na}_2\text{CO}_3 \xrightarrow{\Delta} 2\text{CaCO}_3\downarrow + \text{Na}_2\text{B}_4\text{O}_7 + 2\text{NaBO}_2 \]
+  Filter off \(\text{CaCO}_3\); crystallise \(\text{Na}_2\text{B}_4\text{O}_7\cdot 10\text{H}_2\text{O}\). Pass \(\text{CO}_2\) through the mother liquor to convert \(\text{NaBO}_2\) into more borax:
+  \[ 4\text{NaBO}_2 + \text{CO}_2 \longrightarrow \text{Na}_2\text{B}_4\text{O}_7 + \text{Na}_2\text{CO}_3 \]
+  Also from Boric Acid: \(4\text{B(OH)}_3 + \text{Na}_2\text{CO}_3 \longrightarrow \text{Na}_2\text{B}_4\text{O}_7 + \text{CO}_2\uparrow + 6\text{H}_2\text{O}\).</li>
+<li><b>Chemical Reactions of Borax:</b>
+  <ul>
+    <li><b>With Acid (\(\text{HCl}\) or \(\text{H}_2\text{SO}_4\)):</b> \(\text{Na}_2\text{B}_4\text{O}_7 + 2\text{HCl} + 5\text{H}_2\text{O} \longrightarrow 2\text{NaCl} + 4\text{B(OH)}_3\downarrow\).</li>
+    <li><b>With Base (\(\text{NaOH}\)):</b> \(\text{Na}_2\text{B}_4\text{O}_7 + 2\text{NaOH} \longrightarrow 4\text{NaBO}_2 + \text{H}_2\text{O}\).</li>
+    <li><b>Green-Edged Flame Test (For \(\text{BO}_3^{3-}, \text{BO}_2^-, \text{B}_4\text{O}_7^{2-}\)):</b> Heat borate salt with conc. \(\text{H}_2\text{SO}_4\) and ethanol (\(\text{C}_2\text{H}_5\text{OH}\)) or methanol (\(\text{CH}_3\text{OH}\)):
+      \[ \text{Na}_2\text{B}_4\text{O}_7 + \text{H}_2\text{SO}_4 + 5\text{H}_2\text{O} \longrightarrow \text{Na}_2\text{SO}_4 + 4\text{B(OH)}_3, \qquad \text{B(OH)}_3 + 3\text{C}_2\text{H}_5\text{OH} \xrightarrow{\text{conc. H}_2\text{SO}_4} \mathbf{\text{B(OC}_2\text{H}_5)_3\uparrow} + 3\text{H}_2\text{O} \]
+      Volatile triethyl borate \(\text{B(OC}_2\text{H}_5)_3\) (or trimethyl borate \(\text{B(OCH}_3)_3\)) burns with a characteristic <b>green-edged flame</b>.</li>
+  </ul>
+</li>
+<li><b>Elemental Boron:</b>
+  <ul>
+    <li>All crystalline allotropes of Boron consist of <b>\(\text{B}_{12}\) icosahedral units</b> having <b>12 corners and 20 triangular faces</b>.</li>
+    <li><b>Amorphous Boron</b> (brown powder, obtained by reducing \(\text{B}_2\text{O}_3\) with \(\text{Na}, \text{Mg},\) or \(\text{Al}\)) is much more reactive than crystalline Boron due to larger surface area.</li>
+    <li><b>Reactions of Amorphous Boron:</b> With air/oxygen \(\rightarrow \text{B}_2\text{O}_3\); with \(\text{N}_2 \xrightarrow{\Delta} (\text{BN})_x\); with \(\text{S}_8 \rightarrow \text{B}_2\text{S}_3\); with \(\text{X}_2 \rightarrow \text{BX}_3\); with fused \(\text{NaOH} \rightarrow \text{Na}_3\text{BO}_3 + \text{H}_2\); with red-hot steam \(\rightarrow \text{B}_2\text{O}_3 + \text{H}_2\uparrow\); with \(\text{C}\) (electric furnace) \(\rightarrow \text{B}_4\text{C}\) (boron carbide, used in <b>bulletproof vests</b>); does NOT react with non-oxidising acids, oxidised by hot conc. \(\text{HNO}_3 / \text{H}_2\text{SO}_4\) to \(\text{H}_3\text{BO}_3\).</li>
+  </ul>
+</li>
+<li><b>Boron Nitride \((\text{BN})_x\):</b>
+  <ul>
+    <li><b>Hexagonal \((\text{BN})_x\) ("Inorganic Graphite"):</b> Planar sheet-like structure with \(sp^2\) Boron and \(sp^2\) Nitrogen; white slippery solid, electrical insulator.</li>
+    <li><b>Cubic \((\text{BN})_x\) (Borazon, formed at \(3000^\circ\text{C}\) / high pressure):</b> Non-planar diamond-like 3D network (\(sp^3\)); <b>harder than diamond</b>! (Natural hardness order: \(\text{Diamond} &gt; \text{SiC (Carborundum)} &gt; \text{Al}_2\text{O}_3 \text{ (Corundum)}\)).</li>
+  </ul>
+</li>
+</ul>
+
+<h3 id="boric-acid-peroxoborate">2. Orthoboric Acid (\(\text{H}_3\text{BO}_3\)) &amp; Peroxoborate</h3>
+<ul>
+<li><b>Preparation of \(\text{H}_3\text{BO}_3\):</b> From Colemanite (\(\text{Ca}_2\text{B}_6\text{O}_{11}\cdot 5\text{H}_2\text{O} + 2\text{SO}_2 + 6\text{H}_2\text{O} \rightarrow 2\text{Ca(HSO}_3)_2 + 4\text{H}_3\text{BO}_3\) or \(\text{H}_4\text{B}_6\text{O}_{11}\)), Borax + acid, or hydrolysis of \(\text{BX}_3, \text{B}_2\text{H}_6, \text{BN}, \text{B}_3\text{N}_3\text{H}_6\).</li>
+<li><b>Structure &amp; Properties:</b> White crystalline solid with a <b>soapy touch</b> (2D planar sheet-like layered structure due to intermolecular H-bonding; each \(\text{B(OH)}_3\) unit is planar \(sp^2\) and forms <b>6 hydrogen bonds</b> with neighbouring molecules). Sparingly soluble in cold water, highly soluble in hot water; used as a mild antiseptic (eye wash) and in carrom powder.</li>
+<li><b>Acidic Nature &amp; Volumetric Titration:</b> \(\text{B(OH)}_3\) is NOT a protonic acid; it acts as a <b>weak monobasic Lewis acid</b> by accepting \(\text{OH}^-\) from water:
+  \[ \text{B(OH)}_3 + \text{H}_2\text{O} \rightleftharpoons [\text{B(OH)}_4]^- + \text{H}^+ \]
+  Because it is very weak, it cannot be titrated directly with \(\text{NaOH}\) using phenolphthalein. Adding <b>cis-polyhydroxy compounds</b> (glycerol, mannitol, catechol, sorbitol, sugars) forms a stable <b>chelate complex</b> with \([\text{B(OH)}_4]^-\), shifting the equilibrium forward and increasing acidic strength so sharp titration is possible!</li>
+<li><b>Peroxoborate Ion \([\text{B}_2(\text{O}_2)_2(\text{OH})_4]^{2-}\):</b> Formed by \(\text{B(OH)}_3 + \text{H}_2\text{O}_2 + \text{alkali}\); contains two \(sp^3\) Boron atoms bridged by two peroxo (\(-\text{O–O}-\)) linkages; used as an <b>optical brightener / whitener (Ujala)</b> in detergents.</li>
+</ul>
+
+<figure class="fig">
+<svg viewBox="0 0 640 190" role="img" aria-label="Structures of Boric acid H-bonded sheet, Tetraborate ion, and Peroxoborate ion">
+  <!-- H3BO3 2D H-bonding -->
+  <text x="85" y="95" class="s-txt" font-weight="bold">B</text>
+  <line x1="90" y1="80" x2="90" y2="52" class="s-line"/><text x="84" y="45" class="s-sm">OH</text>
+  <line x1="80" y1="98" x2="54" y2="115" class="s-line"/><text x="34" y="124" class="s-sm">HO</text>
+  <line x1="100" y1="98" x2="126" y2="115" class="s-line"/><text x="128" y="124" class="s-sm">OH</text>
+  <path d="M90 32 V14 M30 124 L12 136 M152 124 L170 136" class="s-dash"/>
+  <text x="18" y="168" class="s-sm" font-weight="bold">H₃BO₃ (sp², 6 H-bonds/mol)</text>
+
+  <!-- Tetraborate [B4O5(OH)4]2- -->
+  <text x="292" y="38" class="s-sm" font-weight="bold">B(sp²)</text>
+  <text x="225" y="95" class="s-sm" font-weight="bold">B(sp³)</text>
+  <text x="345" y="95" class="s-sm" font-weight="bold">B(sp³)</text>
+  <text x="292" y="150" class="s-sm" font-weight="bold">B(sp²)</text>
+  <line x1="255" y1="90" x2="340" y2="90" class="s-line"/>
+  <rect x="291" y="83" width="14" height="14" style="fill:var(--c-surface)"/><text x="293" y="94" class="s-sm" fill="var(--c-pos)">O</text>
+  <path d="M290 42 L248 80 M312 42 L352 80 M248 102 L290 138 M352 102 L312 138" class="s-thin"/>
+  <text x="225" y="172" class="s-sm" font-weight="bold">[B₄O₅(OH)₄]²⁻ (2 sp², 2 sp³)</text>
+
+  <!-- Peroxoborate [B2(O2)2(OH)4]2- -->
+  <text x="485" y="95" class="s-txt" font-weight="bold">B</text>
+  <text x="580" y="95" class="s-txt" font-weight="bold">B</text>
+  <path d="M498 84 L522 62 H552 L578 84" class="s-thin"/>
+  <text x="522" y="56" class="s-sm" fill="var(--c-pos)">O—O</text>
+  <path d="M498 100 L522 122 H552 L578 100" class="s-thin"/>
+  <text x="522" y="136" class="s-sm" fill="var(--c-pos)">O—O</text>
+  <text x="452" y="74" class="s-sm">HO</text><text x="452" y="116" class="s-sm">HO</text>
+  <text x="595" y="74" class="s-sm">OH</text><text x="595" y="116" class="s-sm">OH</text>
+  <text x="458" y="172" class="s-sm" font-weight="bold">[B₂(O₂)₂(OH)₄]²⁻ (Optical brightener)</text>
+</svg>
+<figcaption>Structures of planar H-bonded H₃BO₃, tetraborate [B₄O₅(OH)₄]²⁻, and peroxoborate [B₂(O₂)₂(OH)₄]²⁻.</figcaption>
+</figure>
+
+<h3 id="diborane-borazine">3. Diborane (\(\text{B}_2\text{H}_6\)) &amp; Borazine / Inorganic Benzene (\(\text{B}_3\text{N}_3\text{H}_6\))</h3>
+<ul>
+<li><b>Borane Classification:</b>
+  <ul>
+    <li><b>Closo-borane:</b> \([\text{B}_n\text{H}_n]^{2-}\) (or \(\text{B}_n\text{H}_{n+2}\))</li>
+    <li><b>Nido-borane:</b> \(\text{B}_n\text{H}_{n+4}\) (e.g., \(\text{B}_2\text{H}_6\), \(\text{B}_5\text{H}_9\))</li>
+    <li><b>Arachno-borane:</b> \(\text{B}_n\text{H}_{n+6}\) (e.g., \(\text{B}_4\text{H}_{10}\)).</li>
+  </ul>
+</li>
+<li><b>Structure &amp; Bonding of Diborane (\(\text{B}_2\text{H}_6\)):</b>
+  <ul>
+    <li>Total valence electrons = \(12\), total valence orbitals = \(14 \implies\) electron-deficient molecule with <b>\(14 - 12 = 2\) three-centre two-electron (\(3c\text{–}2e^-\)) banana / tau (\(\tau\)) bonds</b> (\(\text{B–H}_b\text{–B}\)) and <b>\(4\) normal two-centre two-electron (\(2c\text{–}2e^-\)) \(\text{B–H}_t\) bonds</b>.</li>
+    <li>Hybridisation of B = \(sp^3\); the 4 terminal \(\text{H}_t\) and 2 Boron atoms lie in one plane, while the 2 bridging \(\text{H}_b\) atoms lie perpendicular (above and below) to that plane.</li>
+    <li>Bond length: \(\text{B–H}_b &gt; \text{B–H}_t\); Bond angle: \(\angle \text{H}_t\text{BH}_t (120^\circ) &gt; \angle \text{H}_b\text{BH}_b (97^\circ)\).</li>
+  </ul>
+</li>
+<li><b>Preparation of \(\text{B}_2\text{H}_6\):</b>
+  <ul>
+    <li>\(4\text{BF}_3 + 3\text{LiAlH}_4 \xrightarrow{\text{ether}} 2\text{B}_2\text{H}_6 + 3\text{LiF} + 3\text{AlF}_3\) (<i>Note:</i> \(\text{BCl}_3 + \text{LiAlH}_4 \rightarrow \text{B}_2\text{H}_6 + \text{LiCl} + \text{AlCl}_3\); no \(\text{Li[AlCl}_4]\) complex forms due to large size of \(\text{Cl}^-\)).</li>
+    <li><b>Industrial method:</b> \(2\text{BF}_3 + 6\text{NaH} \xrightarrow{450\text{ K}} \text{B}_2\text{H}_6 + 6\text{NaF}\).</li>
+    <li><b>Laboratory method (JEE Adv):</b> \(2\text{NaBH}_4 + \text{I}_2 \xrightarrow{\text{diglyme}} \text{B}_2\text{H}_6 + 2\text{NaI} + \text{H}_2\uparrow\).</li>
+  </ul>
+</li>
+<li><b>Reactions of \(\text{B}_2\text{H}_6\):</b>
+  <ul>
+    <li>With \(\text{O}_2\) (burns with huge heat release, \(\Delta H_c = -1976\text{ kJ/mol}\), used as rocket fuel): \(\text{B}_2\text{H}_6 + 3\text{O}_2 \rightarrow \text{B}_2\text{O}_3 + 3\text{H}_2\text{O}\).</li>
+    <li>With \(\text{H}_2\text{O}\): \(\text{B}_2\text{H}_6 + 6\text{H}_2\text{O} \rightarrow 2\text{B(OH)}_3 + 6\text{H}_2\uparrow\); with \(\text{HCl}\): \(\text{B}_2\text{H}_6 + \text{HCl} \rightarrow \text{B}_2\text{H}_5\text{Cl} + \text{H}_2\uparrow\).</li>
+    <li><b>Cleavage Reactions with Lewis Bases:</b>
+      <ul>
+        <li><b>Unsymmetrical Cleavage</b> (with small, hard bases having H-bonding: \(\text{NH}_3, \text{CH}_3\text{NH}_2, (\text{CH}_3)_2\text{NH}\)):
+          \[ \text{B}_2\text{H}_6 + 2\text{NH}_3 \xrightarrow{\text{low temp}} [\text{BH}_2(\text{NH}_3)_2]^+[\text{BH}_4]^- \quad (\text{diammoniate of diborane}) \]</li>
+        <li><b>Symmetrical Cleavage</b> (with large, soft, bulky bases without H-bonding: \(\text{CO}, \text{N(CH}_3)_3, \text{THF}, \text{pyridine}, \text{SR}_2, \text{PF}_3\)):
+          \[ \text{B}_2\text{H}_6 + 2\text{CO} \longrightarrow 2[\text{H}_3\text{B}\leftarrow\text{CO}], \qquad \text{B}_2\text{H}_6 + 2\text{N(CH}_3)_3 \longrightarrow 2[\text{H}_3\text{B}\leftarrow\text{N(CH}_3)_3] \]</li>
+      </ul>
+    </li>
+  </ul>
+</li>
+<li><b>Borazine / Borazole (\(\text{B}_3\text{N}_3\text{H}_6\) — "Inorganic Benzene"):</b>
+  <ul>
+    <li>Prepared by heating \(3\text{B}_2\text{H}_6 + 6\text{NH}_3 \xrightarrow{473\text{ K}} 2\text{B}_3\text{N}_3\text{H}_6 + 12\text{H}_2\uparrow\) (comproportionation; at higher temp gives \((\text{BN})_x\)).</li>
+    <li>Isoelectronic and isostructural with benzene (\(\text{C}_6\text{H}_6\)): planar hexagonal ring with \(sp^2\) B and \(sp^2\) N, \(p\pi\text{–}p\pi\) dative back-bonding from N to B, slightly aromatic, non-polar molecule with <b>polar \(\text{B}^{\delta+}\text{–N}^{\delta-}\) bonds</b>.</li>
+    <li><b>Comparison with Benzene:</b>
+      <ul>
+        <li>Kinetic &amp; Thermodynamic stability: <b>Benzene &gt; Borazine</b> (Borazine is much more reactive than benzene due to polar \(\text{B–N}\) bonds!).</li>
+        <li>Bond strength: \((\text{B–N})_\sigma &gt; (\text{C–C})_\sigma\), whereas \((\text{B–N})_\pi &lt; (\text{C–C})_\pi\).</li>
+        <li>With \(\text{HCl}\): Undergoes <b>addition reaction</b> (unlike benzene): \(\text{B}_3\text{N}_3\text{H}_6 + 3\text{HCl} \longrightarrow \text{B}_3\text{N}_3\text{H}_9\text{Cl}_3\) (\(\text{Cl}\) attaches to \(\text{B}^{\delta+}\) and \(\text{H}\) to \(\text{N}^{\delta-}\)).</li>
+        <li>Disubstituted borazine \(\text{B}_3\text{N}_3\text{H}_4\text{X}_2\) has <b>4 positional isomers</b>: <i>ortho</i> (1), <i>para</i> (1), and two distinct <i>meta</i> isomers (B,B-disubstituted and N,N-disubstituted)!</li>
+      </ul>
+    </li>
+  </ul>
+</li>
+</ul>
+
+<figure class="fig">
+<svg viewBox="0 0 640 190" role="img" aria-label="Structures of Diborane B2H6 and Borazine B3N3H6">
+  <!-- Diborane -->
+  <text x="105" y="98" class="s-txt" font-weight="bold">B</text>
+  <text x="205" y="98" class="s-txt" font-weight="bold">B</text>
+  <text x="155" y="54" class="s-txt" font-weight="bold" fill="var(--c-pos)">H_b</text>
+  <text x="155" y="142" class="s-txt" font-weight="bold" fill="var(--c-pos)">H_b</text>
+  <!-- Banana bonds -->
+  <path d="M116 86 Q 155 48 202 86" class="s-curve"/>
+  <path d="M116 102 Q 155 140 202 102" class="s-curve"/>
+  <!-- Terminal H -->
+  <line x1="102" y1="86" x2="68" y2="56" class="s-line"/><text x="48" y="54" class="s-txt">H_t</text>
+  <line x1="102" y1="102" x2="68" y2="132" class="s-line"/><text x="48" y="140" class="s-txt">H_t</text>
+  <line x1="218" y1="86" x2="252" y2="56" class="s-line"/><text x="256" y="54" class="s-txt">H_t</text>
+  <line x1="218" y1="102" x2="252" y2="132" class="s-line"/><text x="256" y="140" class="s-txt">H_t</text>
+  <text x="65" y="175" class="s-sm" font-weight="bold">Diborane B₂H₆ (Two 3c–2e⁻ banana bonds)</text>
+
+  <!-- Borazine -->
+  <text x="475" y="34" class="s-txt" font-weight="bold" fill="var(--c-accent)">N—H</text>
+  <text x="415" y="68" class="s-txt" font-weight="bold" fill="var(--c-pos)">H—B</text>
+  <text x="530" y="68" class="s-txt" font-weight="bold" fill="var(--c-pos)">B—H</text>
+  <text x="415" y="128" class="s-txt" font-weight="bold" fill="var(--c-accent)">H—N</text>
+  <text x="530" y="128" class="s-txt" font-weight="bold" fill="var(--c-accent)">N—H</text>
+  <text x="475" y="156" class="s-txt" font-weight="bold" fill="var(--c-pos)">B—H</text>
+  <polygon points="480,40 526,64 526,120 480,144 438,120 438,64" class="s-line"/>
+  <circle cx="481" cy="92" r="24" class="s-dash"/>
+  <text x="395" y="178" class="s-sm" font-weight="bold">Borazine B₃N₃H₆ (4 disubstituted isomers)</text>
+</svg>
+<figcaption>Structures of Diborane (B₂H₆) and Borazine / Inorganic Benzene (B₃N₃H₆).</figcaption>
+</figure>
+</section>
+<!-- ===================== GROUP 14: CARBON & TIN ===================== -->
+<section class="topic">
+<h2 id="group-14-carbon">Group 14: Carbon &amp; Tin Compounds</h2>
+
+<ul>
+<li><b>Carbon Monoxide (\(\text{CO}\)) &amp; Fuel Gases:</b>
+  <ul>
+    <li><b>Water Gas (Syn gas):</b> \(\text{CO} + \text{H}_2\) (from \(\text{C} + \text{H}_2\text{O} \xrightarrow{1273\text{ K}} \text{CO} + \text{H}_2\); Bosch process).</li>
+    <li><b>Producer Gas:</b> \(\text{CO} + \text{N}_2\) (from \(\text{C} + \text{air} \xrightarrow{1273\text{ K}} \text{CO} + 4\text{N}_2\)).</li>
+    <li><b>Semi-Water Gas:</b> \(\text{CO} + \text{N}_2 + \text{H}_2\).</li>
+    <li><b>Pure \(\text{CO}\) in Lab:</b>
+      <br>\(\text{HCOOH} \xrightarrow{\text{conc. H}_2\text{SO}_4} \text{CO}\uparrow + \text{H}_2\text{O}\)
+      <br>\(\text{K}_4[\text{Fe(CN)}_6] + 6\text{H}_2\text{SO}_4 \text{ (conc.)} + 6\text{H}_2\text{O} \longrightarrow 2\text{K}_2\text{SO}_4 + \text{FeSO}_4 + 3(\text{NH}_4)_2\text{SO}_4 + \mathbf{6\text{CO}\uparrow}\)
+      <br><i>(Whereas \(\text{K}_4[\text{Fe(CN)}_6] + \text{dil. H}_2\text{SO}_4 \longrightarrow \mathbf{\text{HCN}\uparrow} + \text{K}_2\text{SO}_4 + \text{FeSO}_4\)).</i></li>
+    <li><b>Estimation of \(\text{CO}\):</b> \(\text{I}_2\text{O}_5 + 5\text{CO} \longrightarrow \text{I}_2 + 5\text{CO}_2\uparrow\) (liberated \(\text{I}_2\) is titrated with hypo \(\text{Na}_2\text{S}_2\text{O}_3\)).</li>
+  </ul>
+</li>
+<li><b>Plumbosolvency:</b> Lead dissolves slowly in soft/aerated water containing dissolved \(\text{O}_2\) to form soluble/toxic \(\text{Pb(OH)}_2\): \(2\text{Pb} + 2\text{H}_2\text{O} + \text{O}_2 \longrightarrow 2\text{Pb(OH)}_2\) (poisonous, unfit for drinking).</li>
+<li><b>Compounds of Tin (\(\text{Sn}\)):</b>
+  <ul>
+    <li><b>Reactions of \(\text{Sn}\):</b>
+      <ul>
+        <li>\(\text{Sn} + 2\text{HCl} \longrightarrow \text{SnCl}_2 + \text{H}_2\uparrow\); \(\quad \text{Sn} + \text{Cl}_2 \longrightarrow \text{SnCl}_4\)</li>
+        <li>\(\text{Sn} + 2\text{NaOH} + \text{H}_2\text{O} \longrightarrow \text{Na}_2\text{SnO}_3 + 2\text{H}_2\uparrow\) (or \(\text{Na}_2[\text{Sn(OH)}_6]\))</li>
+        <li>\(\text{Sn} + 4\text{HNO}_3 \text{ (conc.)} \longrightarrow \text{H}_2\text{SnO}_3 \text{ (metastannic acid)} + 4\text{NO}_2\uparrow + \text{H}_2\text{O}\)</li>
+        <li>\(4\text{Sn} + 10\text{HNO}_3 \text{ (dil.)} \longrightarrow 4\text{Sn(NO}_3)_2 + \text{NH}_4\text{NO}_3 + 3\text{H}_2\text{O}\).</li>
+      </ul>
+    </li>
+    <li><b>\(\text{SnCl}_2\) vs \(\text{SnCl}_4\):</b>
+      <ul>
+        <li>\(\text{SnCl}_2\): Polymeric bridged solid (high MP), vapour phase monomer is V-shaped/bent (\(sp^2\), 1 lone pair); strong <b>reducing agent</b> (\(\text{HgCl}_2 \rightarrow \text{Hg}_2\text{Cl}_2 \rightarrow \text{Hg}\); \(\text{FeCl}_3 \rightarrow \text{FeCl}_2\); \(\text{CuCl}_2 \rightarrow \text{Cu}_2\text{Cl}_2\); \(\text{KMnO}_4 \rightarrow \text{Mn}^{2+}\); \(\text{K}_2\text{Cr}_2\text{O}_7 \rightarrow \text{Cr}^{3+}\)).</li>
+        <li>To prevent aerial oxidation of aqueous \(\text{SnCl}_2\) to \(\text{Sn(IV)}\), a piece of <b>granulated \(\text{Sn}\) metal</b> and \(\text{HCl}\) are added (\(\text{Sn}^{4+} + \text{Sn} \rightarrow 2\text{Sn}^{2+}\)).</li>
+        <li>\(\text{SnCl}_4\): Covalent tetrahedral liquid (\(sp^3\), low MP; \(\text{MP of SnCl}_2 &gt; \text{SnCl}_4\)); forms crystalline pentahydrate \(\text{SnCl}_4\cdot 5\text{H}_2\text{O}\) known as <b>Butter of Tin</b>.</li>
+      </ul>
+    </li>
+  </ul>
+</li>
+<li><b>Silicon Carbide (\(\text{SiC}\) — Carborundum):</b> Hard, infusible, chemically inert 3D covalent solid prepared by \(\text{SiO}_2 + 3\text{C} \xrightarrow{2000\text{–}2500^\circ\text{C}} \text{SiC} + 2\text{CO}\uparrow\); reacts only with fused \(\text{NaOH} + \text{O}_2 \rightarrow \text{Na}_2\text{SiO}_3 + \text{CO}_2 + \text{H}_2\text{O}\).</li>
+</ul>
+</section>
+
+<!-- ===================== GROUP 15: NITROGEN & PHOSPHORUS ===================== -->
+<section class="topic">
+<h2 id="group-15-nitrogen">Group 15: Nitrogen &amp; Phosphorus</h2>
+
+<h3 id="dinitrogen-ammonia-phosphine">1. Dinitrogen (\(\text{N}_2\)), Ammonia (\(\text{NH}_3\)) &amp; Phosphine (\(\text{PH}_3\))</h3>
+<ul>
+<li><b>Dinitrogen (\(\text{N}_2\)):</b>
+  <ul>
+    <li>Obtained commercially by fractional distillation of liquid air. Colourless, odourless, tasteless, non-toxic gas; chemically inert at RT due to high \(\text{N}\equiv\text{N}\) bond dissociation energy (\(941.4\text{ kJ/mol}\)).</li>
+    <li>Lab preparation: \(\text{NH}_4\text{Cl}(aq) + \text{NaNO}_2(aq) \rightarrow \text{N}_2\uparrow + 2\text{H}_2\text{O} + \text{NaCl}\); \((\text{NH}_4)_2\text{Cr}_2\text{O}_7 \xrightarrow{\Delta} \text{N}_2\uparrow + \text{Cr}_2\text{O}_3 + 4\text{H}_2\text{O}\); \(\text{Ba(N}_3)_2 \xrightarrow{\Delta} \text{Ba} + 3\text{N}_2\uparrow\) (very pure).</li>
+    <li>Reactions: \(6\text{Li} + \text{N}_2 \xrightarrow{\Delta} 2\text{Li}_3\text{N}\) (\(\text{Na, K, Rb, Cs}\) do not react directly with \(\text{N}_2\)); \(3\text{Mg} + \text{N}_2 \xrightarrow{\Delta} \text{Mg}_3\text{N}_2\); \(2\text{B} + \text{N}_2 \xrightarrow{\Delta} 2\text{BN}\); \(\text{CaC}_2 + \text{N}_2 \xrightarrow{1373\text{ K}} \underbrace{\text{CaCN}_2 + \text{C}}_{\text{Nitrolim (fertiliser)}}\).</li>
+  </ul>
+</li>
+<li><b>Ammonia (\(\text{NH}_3\)):</b>
+  <ul>
+    <li>Haber's Process: \(\text{N}_2(g) + 3\text{H}_2(g) \xrightarrow{\text{Fe catalyst + Mo promoter},\ 700\text{ K},\ 200\text{ atm}} 2\text{NH}_3(g)\).</li>
+    <li>From urea: \(\text{NH}_2\text{CONH}_2 + 2\text{H}_2\text{O} \rightarrow (\text{NH}_4)_2\text{CO}_3 \rightleftharpoons 2\text{NH}_3 + \text{H}_2\text{O} + \text{CO}_2\).</li>
+    <li>Properties: Highly soluble in water (weak base: \(\text{NH}_3 + \text{H}_2\text{O} \rightleftharpoons \text{NH}_4^+ + \text{OH}^-\)), liquid \(\text{NH}_3\) used as refrigerant, gives brown ppt with Nessler's reagent, forms deep blue \([\text{Cu(NH}_3)_4]^{2+}\) with \(\text{Cu}^{2+}\), and is dried using <b>\(\text{CaO}\)</b> (<i>not</i> \(\text{CaCl}_2\), which forms \(\text{CaCl}_2\cdot 8\text{NH}_3\)).</li>
+  </ul>
+</li>
+<li><b>Phosphine (\(\text{PH}_3\)):</b>
+  <ul>
+    <li><b>Preparation:</b> \(\text{P}_4 + 3\text{NaOH} + 3\text{H}_2\text{O} \xrightarrow{\text{inert CO}_2\text{ atm}} \text{PH}_3\uparrow + 3\text{NaH}_2\text{PO}_2\) (contains \(\text{P}_2\text{H}_4\) &amp; \(\text{P}_4\) vapour impurities, making it spontaneously inflammable in air \(\rightarrow\) vortex rings of \(\text{P}_4\text{O}_{10}\)).</li>
+    <li><b>Purification:</b> Impure \(\text{PH}_3\) is absorbed in \(\text{HI}\) to form crystalline phosphonium iodide (\(\text{PH}_4\text{I}\)), which on treating with \(\text{KOH}\) gives <b>pure, non-inflammable \(\text{PH}_3\)</b>: \(\text{PH}_4\text{I} + \text{KOH} \rightarrow \text{KI} + \text{PH}_3\uparrow + \text{H}_2\text{O}\).</li>
+    <li><b>Properties &amp; Uses:</b> Colourless gas with rotten-fish smell, slightly soluble in water, poisonous, Drago's molecule (bond angle \(93.6^\circ\)), weaker Lewis base than \(\text{NH}_3\), decomposes on heating/light to red P + \(\text{H}_2\). Used in <b>Holme's signals</b> (\(\text{CaC}_2 + \text{Ca}_3\text{P}_2\)) and military <b>smoke screens</b>.</li>
+  </ul>
+</li>
+</ul>
+
+<h3 id="phosphorus-oxides-halides">2. Oxides &amp; Halides of Phosphorus</h3>
+<ul>
+<li><b>\(\text{P}_4\text{O}_6\) (limited \(\text{O}_2\), \(6\,\text{P–O–P}\) bonds, \(0\,\text{P=O}\)) &amp; \(\text{P}_4\text{O}_{10}\) (excess \(\text{O}_2\), \(6\,\text{P–O–P}\) bonds, \(4\,\text{P=O}\)):</b>
+  <br>\(\text{P}_4\text{O}_{10}\) is an extremely strong dehydrating agent: \(\text{H}_2\text{SO}_4 \rightarrow \text{SO}_3\); \(\text{HNO}_3 \rightarrow \text{N}_2\text{O}_5\); \(\text{HClO}_4 \rightarrow \text{Cl}_2\text{O}_7\); \(\text{H}_3\text{PO}_4 \rightarrow \text{HPO}_3\); amides \(\text{RCONH}_2 \rightarrow \text{RCN}\).</li>
+<li><b>Key Reactions of \(\text{PCl}_3\) (pyramidal, \(sp^3\)) and \(\text{PCl}_5\) (TBP in gas, \([\text{PCl}_4]^+[\text{PCl}_6]^-\) in solid):</b>
+  <ul>
+    <li>\(\text{P}_4 + 6\text{Cl}_2 \text{ (limited)} \rightarrow 4\text{PCl}_3\); \(\quad \text{P}_4 + 10\text{Cl}_2 \text{ (excess)} \rightarrow 4\text{PCl}_5\) (also \(\text{P}_4 + 8\text{SOCl}_2 \rightarrow 4\text{PCl}_3 + 4\text{SO}_2 + 2\text{S}_2\text{Cl}_2\); \(\text{P}_4 + 10\text{SO}_2\text{Cl}_2 \rightarrow 4\text{PCl}_5 + 10\text{SO}_2\)).</li>
+    <li>\(\text{PCl}_3 + 3\text{ROH} \rightarrow \text{H}_3\text{PO}_3 + 3\text{RCl}\); \(\quad \text{PCl}_3 + 3\text{RCOOH} \rightarrow \text{H}_3\text{PO}_3 + 3\text{RCOCl}\).</li>
+    <li>\(\text{PCl}_5 + \text{SO}_2 \rightarrow \text{POCl}_3 + \text{SOCl}_2\); \(\quad \text{PCl}_5 + \text{H}_2\text{SO}_4 \rightarrow \text{ClSO}_3\text{H} + \text{POCl}_3 + \text{HCl}\).</li>
+    <li>\(\text{PCl}_5 + \text{ROH} \rightarrow \text{RCl} + \text{POCl}_3 + \text{HCl}\); \(\quad \text{PCl}_5 + \text{RCOOH} \rightarrow \text{RCOCl} + \text{POCl}_3 + \text{HCl}\).</li>
+  </ul>
+</li>
+</ul>
+</section>
+
+<!-- ===================== GROUPS 16, 17 & 18 ===================== -->
+<section class="topic">
+<h2 id="group-16-17-18">Groups 16, 17 &amp; 18: Halogens &amp; Xenon Compounds</h2>
+
+<h3 id="oxygen-halogen-compounds">1. Monohalides, Moissan Process, \(\text{OF}_2/\text{O}_2\text{F}_2\) &amp; Lux–Flood Concept</h3>
+<ul>
+<li><b>Dimeric Monohalides (\(\text{S}_2\text{F}_2, \text{S}_2\text{Cl}_2, \text{S}_2\text{Br}_2, \text{Se}_2\text{Cl}_2, \text{Se}_2\text{Br}_2\)):</b> Have a non-planar <b>open-book structure</b> (like \(\text{H}_2\text{O}_2\)), polar (\(\mu \ne 0\)), and undergo disproportionation: \(2\text{Se}_2\text{Cl}_2 \longrightarrow \text{SeCl}_4 + 3\text{Se}\).</li>
+<li><b>Fluorine (\(\text{F}_2\)) Preparation — Moissan Electrolytic Process:</b>
+  <ul>
+    <li>\(\text{CaF}_2 + \text{H}_2\text{SO}_4 \text{ (conc.)} \longrightarrow \text{CaSO}_4 + 2\text{HF}\) (carried out in a <b>Monel metal</b> \(\text{Cu–Ni}\) vessel free from silica, otherwise glass etching occurs).</li>
+    <li>Anhydrous \(\text{HF}\) is a poor conductor due to strong H-bonding, so \(\text{KF}\) is added to form conducting \(\text{K}[\text{HF}_2]\) (\(\text{KF}\cdot\text{HF}\)):
+      <br><b>Cathode (steel):</b> \(2\text{H}^+ + 2e^- \rightarrow \text{H}_2\uparrow\); \(\quad\) <b>Anode (graphite, free from carbon):</b> \(2\text{F}^- \rightarrow \text{F}_2\uparrow + 2e^-\) (water must be completely absent, otherwise \(\text{F}_2\) oxidises \(\text{H}_2\text{O}\) to \(\text{O}_2/\text{O}_3\)).</li>
+    <li><i>Note:</i> \(\text{K}[\text{HF}_2]\) exists due to strong H-bonding (\([\text{F–H}\cdots\text{F}]^-\)), whereas \(\text{K}[\text{HCl}_2], \text{K}[\text{HBr}_2], \text{K}[\text{HI}_2]\) do not exist! Also \(\text{SCl}_6\) does not exist due to steric crowding of six large \(\text{Cl}\) atoms around \(\text{S}\).</li>
+  </ul>
+</li>
+<li><b>Oxygen Fluorides (\(\text{OF}_2\) vs \(\text{O}_2\text{F}_2\)):</b>
+  <ul>
+    <li><b>\(\text{OF}_2\) (Oxygen difluoride):</b> Stable gas at RT, V-shaped structure like \(\text{H}_2\text{O}\) (\(sp^3\)), bond angle \(\angle \text{FOF} \approx 103^\circ &lt; \angle \text{HOH} (104.5^\circ)\) (Bent's rule: \(\text{O–F}\) bond has more \(p\)-character, \(\text{O–H}\) bond has more \(s\)-character).</li>
+    <li><b>\(\text{O}_2\text{F}_2\) (Dioxygen difluoride):</b> Unstable orange-red solid, open-book structure like \(\text{H}_2\text{O}_2\); because of \(p\pi\text{–}\sigma^*\) back-bonding into \(\text{O–F}\), the <b>\(\text{O–O}\) bond length in \(\text{O}_2\text{F}_2\) is shorter</b> and <b>\(\text{O–F}\) bond length is longer</b> than in \(\text{H}_2\text{O}_2\), and dihedral angle \(\theta_2 &gt; \theta_1\).</li>
+    <li><b>Nuclear Fuel Applications:</b> Both \(\text{O}_2\text{F}_2\) and \(\text{ClF}_3\) are powerful fluorinating agents used for <b>enrichment of uranium</b> (\(\text{U} + 3\text{ClF}_3 \rightarrow \text{UF}_6 + 3\text{ClF}\)) and <b>removal of plutonium as \(\text{PuF}_6\)</b> from spent nuclear fuel (\(\text{Pu} + 3\text{O}_2\text{F}_2 \rightarrow \text{PuF}_6 + 3\text{O}_2\); also \(\text{XeF}_4 + \text{O}_2\text{F}_2 \rightarrow \text{XeF}_6 + \text{O}_2\)).</li>
+  </ul>
+</li>
+<li><b>Lux–Flood Acid–Base Concept:</b>
+  <ul>
+    <li><b>Lux–Flood Base:</b> Oxide ion (\(\text{O}^{2-}\)) or fluoride ion (\(\text{F}^-\)) donor (e.g., \(\text{CaO}, \text{Na}_2\text{O}, \text{XeF}_6\)).</li>
+    <li><b>Lux–Flood Acid:</b> Oxide ion (\(\text{O}^{2-}\)) or fluoride ion (\(\text{F}^-\)) acceptor (e.g., \(\text{SiO}_2, \text{CO}_2, \text{SO}_3, \text{PF}_5\)).</li>
+  </ul>
+</li>
+</ul>
+
+<h3 id="halogen-oxides-deacon">2. Oxides of Halogens, Deacon's Process &amp; Poisonous Gases</h3>
+<ul>
+<li><b>Thermal Stability of Halogen Oxides:</b> \(\text{I} &gt; \text{Cl} &gt; \text{Br}\) (in same bond topology; Bromine oxides are least stable — "middle-row anomaly").</li>
+<li><b>\(\text{ClO}_2\) (Chlorine dioxide):</b> Odd-electron paramagnetic molecule (\(19\text{e}^-\), \(sp^2\), bond angle \(117.6^\circ\)), odd electron delocalised in \(\pi^*\) ABMO (\(\text{BO} = 1.75\)), so it <b>does NOT dimerise</b> (unlike \(\text{NO}_2 \rightleftharpoons \text{N}_2\text{O}_4\)); used as a bleaching agent for paper pulp and textiles and in water treatment.</li>
+<li><b>Solid-State Ionic Structures of Oxides:</b>
+  <br>\(\text{Cl}_2\text{O}_6(s) \rightarrow [\text{ClO}_2]^+[\text{ClO}_4]^-\); \(\quad \text{N}_2\text{O}_5(s) \rightarrow [\text{NO}_2]^+[\text{NO}_3]^-\); \(\quad \text{I}_2\text{O}_6(s) \rightarrow [\text{IO}_2]^+[\text{IO}_4]^-\).</li>
+<li><b>Deacon's Process Mechanism (\(4\text{HCl} + \text{O}_2 \xrightarrow{\text{CuCl}_2,\ 723\text{ K}} 2\text{Cl}_2 + 2\text{H}_2\text{O}\)):</b>
+  \[ 2\text{CuCl}_2 \longrightarrow \text{Cu}_2\text{Cl}_2 + \text{Cl}_2, \qquad \text{Cu}_2\text{Cl}_2 + \tfrac{1}{2}\text{O}_2 \longrightarrow \text{CuO}\cdot\text{CuCl}_2, \qquad \text{CuO}\cdot\text{CuCl}_2 + 2\text{HCl} \longrightarrow 2\text{CuCl}_2 + \text{H}_2\text{O} \]</li>
+<li><b>Three Famous Poisonous Gases of \(\text{Cl}_2\):</b>
+  <ol>
+    <li><b>Phosgene (\(\text{COCl}_2\)):</b> Formed by oxidation of \(\text{CHCl}_3\) in air/sunlight (\(\text{CHCl}_3 + \tfrac{1}{2}\text{O}_2 \xrightarrow{h\nu} \text{COCl}_2 + \text{HCl}\)).</li>
+    <li><b>Tear Gas / Chloropicrin (\(\text{CCl}_3\text{NO}_2\)):</b> Formed from \(\text{CHCl}_3 + \text{HNO}_3 \rightarrow \text{CCl}_3\text{NO}_2 + \text{H}_2\text{O}\).</li>
+    <li><b>Mustard Gas (\(\text{Cl–CH}_2\text{CH}_2\text{–S–CH}_2\text{CH}_2\text{–Cl}\)):</b> Formed from \(2\text{CH}_2=\text{CH}_2 + \text{S}_2\text{Cl}_2 \rightarrow (\text{ClCH}_2\text{CH}_2)_2\text{S} + \text{S}\).</li>
+  </ol>
+</li>
+</ul>
+
+<h3 id="xenon-fluorides">3. Xenon Fluorides &amp; Oxyfluorides</h3>
+<table class="compare">
+<tr><th>Compound</th><th>Reaction Conditions (\(\text{Xe} : \text{F}_2\) volume ratio)</th><th>Hybridisation &amp; Lone Pairs</th><th>Geometry / Shape</th></tr>
+<tr><td><b>\(\text{XeF}_2\)</b></td><td>\(\text{Xe (excess)} + \text{F}_2 \xrightarrow{673\text{ K } (400^\circ\text{C}),\ 1\text{ bar}} \text{XeF}_2(s)\) (\(2:1\))</td><td>\(sp^3d\) (\(2\text{ bp} + 3\text{ lp}\))</td><td>Linear</td></tr>
+<tr><td><b>\(\text{XeF}_4\)</b></td><td>\(\text{Xe} + 2\text{F}_2 \xrightarrow{873\text{ K } (600^\circ\text{C}),\ 7\text{ bar}} \text{XeF}_4(s)\) (\(1:5\))</td><td>\(sp^3d^2\) (\(4\text{ bp} + 2\text{ lp}\))</td><td>Square Planar</td></tr>
+<tr><td><b>\(\text{XeF}_6\)</b></td><td>\(\text{Xe} + 3\text{F}_2 \xrightarrow{573\text{ K } (300^\circ\text{C}),\ 60\text{–}70\text{ bar}} \text{XeF}_6(s)\) (\(1:20\))</td><td>\(sp^3d^3\) (\(6\text{ bp} + 1\text{ lp}\))</td><td>Distorted Octahedral (capped octahedron)</td></tr>
+<tr><td><b>\(\text{XeOF}_4\)</b></td><td>Partial hydrolysis of \(\text{XeF}_6\) (\(+1\text{ H}_2\text{O}\))</td><td>\(sp^3d^2\) (\(5\text{ bp} + 1\text{ lp}\))</td><td>Square Pyramidal</td></tr>
+<tr><td><b>\(\text{XeO}_2\text{F}_2\)</b></td><td>Partial hydrolysis of \(\text{XeF}_6\) (\(+2\text{ H}_2\text{O}\))</td><td>\(sp^3d\) (\(4\text{ bp} + 1\text{ lp}\))</td><td>See-Saw</td></tr>
+<tr><td><b>\(\text{XeO}_3\)</b></td><td>Complete hydrolysis of \(\text{XeF}_6 / \text{XeF}_4\)</td><td>\(sp^3\) (\(3\text{ bp} + 1\text{ lp}\))</td><td>Trigonal Pyramidal</td></tr>
+<tr><td><b>\(\text{XeO}_4\)</b></td><td>\(\text{Ba}_2\text{XeO}_6 + 2\text{H}_2\text{SO}_4 \rightarrow \text{XeO}_4 + 2\text{BaSO}_4 + 2\text{H}_2\text{O}\)</td><td>\(sp^3\) (\(4\text{ bp} + 0\text{ lp}\))</td><td>Tetrahedral</td></tr>
+</table>
+
+<p><b>Fluoride Ion (\(\text{F}^-\)) Donor–Acceptor Reactions of Xenon Fluorides:</b></p>
+<ul>
+<li><b>As \(\text{F}^-\) Donor (with covalent pentafluoride Lewis acids \(\text{MF}_5 = \text{PF}_5, \text{AsF}_5, \text{SbF}_5\)):</b>
+  <ul>
+    <li>\(\text{XeF}_2 + \text{PF}_5 \longrightarrow [\text{XeF}]^+[\text{PF}_6]^-\)</td>
+    <li>\(\text{XeF}_4 + \text{SbF}_5 \longrightarrow [\text{XeF}_3]^+[\text{SbF}_6]^-\)</td>
+    <li>\(\text{XeF}_6 + \text{AsF}_5 \longrightarrow [\text{XeF}_5]^+[\text{AsF}_6]^-\).</li>
+  </ul>
+</li>
+<li><b>As \(\text{F}^-\) Acceptor (with alkali metal fluorides \(\text{MF} = \text{CsF}, \text{RbF}, \text{KF}, \text{NaF}\)):</b>
+  \[ \text{XeF}_6 + \text{MF} \longrightarrow \text{M}^+[\text{XeF}_7]^-, \qquad 2\text{M}^+[\text{XeF}_7]^- \xrightarrow{\Delta} \text{M}_2[\text{XeF}_8] \text{ (octafluoroxenate(VI))} + \text{XeF}_6 \]
+  In \([\text{XeF}_8]^{2-}\), Xe has \(8\text{ bp} + 1\text{ lp}\); the lone pair is <b>stereochemically inactive</b> (resides in pure \(s\)-orbital) and the geometry is <b>Square Antiprism</b>! Also, \(2\text{XeF}_6 + \text{SiO}_2 \longrightarrow 2\text{XeOF}_4 + \text{SiF}_4\).</li>
+<li><b>Oxidising Power Series of Oxyanions:</b> \(\text{F}_2 &gt; \text{IO}_4^- &gt; \text{BrO}_4^- &gt; \text{ClO}_4^-\) (perbromate is the strongest oxidising agent among perhalate ions due to reluctant \(d\)-orbital participation in Br!).</li>
+</ul>
+</section>
+
+</main>
+</div>
+
+<script>
+(function () {
+  var toc = document.getElementById('toc');
+  var toggle = document.querySelector('.toc-toggle');
+  var links = [].slice.call(toc.querySelectorAll('a[href^="#"]'));
+  var byId = {};
+  links.forEach(function (a) { byId[a.getAttribute('href').slice(1)] = a; });
+  var heads = [].slice.call(document.querySelectorAll('main [id]')).filter(function (el) { return byId[el.id]; });
+  var current = null;
+
+  function setActive(id) {
+    if (current === id) return;
+    current = id;
+    links.forEach(function (a) { a.classList.remove('active'); });
+    var a = byId[id];
+    if (!a) return;
+    a.classList.add('active');
+    var box = toc.getBoundingClientRect(), r = a.getBoundingClientRect();
+    if (r.top < box.top + 60 || r.bottom > box.bottom - 20) {
+      toc.scrollTop += r.top - box.top - box.height / 2;
+    }
+  }
+
+  function onScroll() {
+    var y = 120, best = heads[0];
+    for (var i = 0; i < heads.length; i++) {
+      if (heads[i].getBoundingClientRect().top - y <= 0) best = heads[i]; else break;
+    }
+    if (best) setActive(best.id);
+  }
+
+  var ticking = false;
+  window.addEventListener('scroll', function () {
+    if (!ticking) {
+      ticking = true;
+      window.requestAnimationFrame(function () { onScroll(); ticking = false; });
+    }
+  }, { passive: true });
+  window.addEventListener('resize', onScroll);
+  window.addEventListener('load', onScroll);
+
+  toggle.addEventListener('click', function () {
+    var open = toc.classList.toggle('is-open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  links.forEach(function (a) {
+    a.addEventListener('click', function () {
+      toc.classList.remove('is-open');
+      toggle.setAttribute('aria-expanded', 'false');
+    });
+  });
+  onScroll();
+})();
+</script>
+</body>
+</html>

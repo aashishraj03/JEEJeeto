@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Optics – JEE Physics Notes</title>
+<link rel="stylesheet" href="/css/notes-content.css">
+<link rel="stylesheet" href="optics.css">
+<script>
+window.MathJax = { tex: { inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']] }, svg: { fontCache: 'global' } };
+</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<marker id="arw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" style="fill:var(--c-text)"/></marker>
+<marker id="arwr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" style="fill:var(--c-pos)"/></marker>
+<marker id="arwb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" style="fill:var(--c-accent)"/></marker>
+<symbol id="qp" viewBox="-10 -10 20 20"><circle r="9" class="s-pos"/><text y="4.5" class="s-mid">+</text></symbol>
+<symbol id="qn" viewBox="-10 -10 20 20"><circle r="9" class="s-neg"/><text y="4.5" class="s-mid">−</text></symbol>
+</defs>
+</svg>
+
+<header class="notes-header">
+  <button class="toc-toggle" type="button" aria-controls="toc" aria-expanded="false">☰ Contents</button>
+  <div>
+    <h1 class="notes-title">Optics</h1>
+    <p class="notes-sub">JEE Physics · Ray Optics &amp; Wave Optics · Chapter Notes</p>
+  </div>
+</header>
+
+<div class="notes-layout">
+
+<nav class="toc" id="toc" aria-label="Table of contents">
+  <p class="toc-title">Contents</p>
+  <ul>
+    <li><a href="#reflection-and-plane-mirror">Reflection &amp; Plane Mirror</a>
+      <ul>
+        <li><a href="#laws-and-vector-reflection">Laws of Reflection, Phase Change &amp; Vector Form</a></li>
+        <li><a href="#deviation-and-plane-mirror">Angle of Deviation &amp; Plane Mirror Images</a></li>
+        <li><a href="#inclined-parallel-and-velocity">Inclined/Parallel Mirrors, Mirror Size &amp; Velocity</a></li>
+      </ul>
+    </li>
+    <li><a href="#spherical-mirrors">Spherical Mirrors &amp; Mirror Formula</a>
+      <ul>
+        <li><a href="#focus-parabolic-mirror">Focus, \(f = R/2\), Spherical Aberration &amp; Parabolic Mirror</a></li>
+        <li><a href="#mirror-formula-magnification">Sign Convention, Mirror Formula &amp; Magnification</a></li>
+        <li><a href="#concave-convex-u-v-graphs">Image Formation, \(u\text{–}v\) Graphs &amp; Object–Image Velocity</a></li>
+      </ul>
+    </li>
+    <li><a href="#refraction-and-tir">Refraction, Apparent Depth &amp; TIR</a>
+      <ul>
+        <li><a href="#snells-law-and-reversibility">Snell's Law, Refractive Index &amp; Reversibility</a></li>
+        <li><a href="#glass-slab-and-apparent-depth">Glass Slab Lateral/Normal Shift &amp; Apparent Depth</a></li>
+        <li><a href="#total-internal-reflection">Total Internal Reflection (TIR) &amp; Applications</a></li>
+      </ul>
+    </li>
+    <li><a href="#prism-and-dispersion">Prism &amp; Dispersion of Light</a>
+      <ul>
+        <li><a href="#prism-deviation-and-emergence">Prism Deviation, Minimum Deviation &amp; Emergence</a></li>
+        <li><a href="#dispersion-and-combinations">Angular Dispersion, Dispersive Power &amp; Prism Combinations</a></li>
+      </ul>
+    </li>
+    <li><a href="#curved-surfaces-and-lenses">Refraction at Curved Surfaces &amp; Lenses</a>
+      <ul>
+        <li><a href="#spherical-refracting-surface">Spherical Refracting Surface Formula &amp; Foci</a></li>
+        <li><a href="#lenses-and-lens-maker">Lens Types, Lens Formula &amp; Lens Maker's Formula</a></li>
+        <li><a href="#lens-combinations-and-silvering">Lenses in Contact, Displacement Method &amp; Silvering</a></li>
+        <li><a href="#optical-instruments">Microscopes &amp; Telescopes</a></li>
+      </ul>
+    </li>
+    <li><a href="#wave-optics">Wave Optics: Interference, Diffraction &amp; Polarisation</a>
+      <ul>
+        <li><a href="#wavefront-huygens-interference">Wavefront, Huygens' Principle &amp; Interference</a></li>
+        <li><a href="#ydse-lloyd-biprism-thin-film">YDSE, Lloyd's Mirror, Biprism, Slab Shift &amp; Thin Film</a></li>
+        <li><a href="#diffraction-and-polarisation">Single-Slit Diffraction &amp; Polarisation</a></li>
+      </ul>
+    </li>
+  </ul>
+</nav>
+
+<main class="notes-main">
+
+<!-- ===================== REFLECTION & PLANE MIRROR ===================== -->
+<section class="topic">
+<h2 id="reflection-and-plane-mirror">Reflection &amp; Plane Mirror</h2>
+<p>Optics is the study of phenomena related to light (a form of energy giving us sensation of sight), divided into <b>Geometrical / Ray Optics</b> (reflection, refraction, dispersion) and <b>Wave / Physical Optics</b> (reflection, refraction, interference, diffraction, polarisation, scattering).</p>
+
+<h3 id="laws-and-vector-reflection">1. Laws of Reflection, Phase Change &amp; Vector Form</h3>
+<p><b>Reflection of light:</b> Bouncing back of light into the same medium after hitting a surface. <b>Laws of reflection:</b> (i) Angle of incidence = Angle of reflection (\(\angle i = \angle r\)), and (ii) Incident ray, normal, and reflected ray all lie in the same plane.</p>
+
+<ul>
+<li><b>Phase &amp; Path Difference on Reflection:</b>
+  <ul>
+    <li>Reflection from a <b>denser / harder surface</b> (rarer \(\rightarrow\) denser): path difference \(\Delta x = \dfrac{\lambda}{2}\), phase difference \(\Delta\phi = \pi\) (pulse/wave inverts).</li>
+    <li>Reflection from a <b>rarer surface</b> (denser \(\rightarrow\) rarer): path difference \(\Delta x = 0\), phase difference \(\Delta\phi = 0\).</li>
+  </ul>
+</li>
+</ul>
+
+<div class="formula-box"><span class="box-label">Laws of Reflection in Vector Form</span>
+<p>Let \(\hat e_1\) = unit vector along incident ray (IR), \(\hat e_2\) = unit vector along reflected ray (RR), and \(\hat n\) = unit normal vector pointing into the incident medium:</p>
+\[ \hat e_2 = \hat e_1 + 2\cos i\,\hat n = \hat e_1 - 2(\hat e_1 \cdot \hat n)\hat n \]
+<p><b>Corner reflector:</b> Two perpendicular mirrors reflect an incident ray \(\hat e_1 = -x\hat i - y\hat j\) sequentially so that the final reflected ray is \(\hat e_3 = x\hat i + y\hat j = -\hat e_1\) (anti-parallel/parallel to original incident ray).</p></div>
+
+<h3 id="deviation-and-plane-mirror">2. Angle of Deviation &amp; Plane Mirror Images</h3>
+<ul>
+<li><b>Angle of deviation (\(\delta\)) between initial incident ray and final reflected ray:</b>
+  \[ \delta = \pi - 2i \quad (\text{magnitude } |\pi - 2i|) \]
+  <ul>
+    <li><b>Normal incidence (\(i = 0, r = 0\)):</b> \(\delta = \pi\).</li>
+    <li><b>Grazing incidence (\(i \to \pi/2, r \to \pi/2\)):</b> \(\delta \to 0\).</li>
+  </ul>
+</li>
+<li><b>Object &amp; Image:</b> Object is point of intersection of incident rays; image is point of intersection of reflected or refracted rays.</li>
+<li><b>Image formation by a plane mirror:</b>
+  <ul>
+    <li>Distance of image from mirror = distance of object from mirror (line joining object and image is perpendicular to mirror).</li>
+    <li>Transverse magnification \(m = +1\) (same size, erect, shows <b>lateral inversion</b>).</li>
+    <li>Forms virtual image of real object, and real image of virtual object; power of a plane mirror is zero.</li>
+  </ul>
+</li>
+</ul>
+
+<h3 id="inclined-parallel-and-velocity">3. Inclined/Parallel Mirrors, Mirror Size &amp; Velocity</h3>
+<ul>
+<li><b>Number of images formed by two mirrors inclined at angle \(\theta\):</b> Let \(m = \dfrac{2\pi}{\theta\text{ (rad)}} = \dfrac{360^\circ}{\theta\text{ (deg)}}\).
+  <ul>
+    <li>If \(m\) is <b>even</b>: number of images \(n = m - 1\).</li>
+    <li>If \(m\) is <b>odd</b>: \(n = m - 1\) (when object is on angle bisector) or \(n = m\) (when object is asymmetric / not on angle bisector).</li>
+    <li>If \(m\) is fractional: count images by successive ray tracing / symmetry.</li>
+  </ul>
+</li>
+<li><b>Two parallel plane mirrors (\(m = \dfrac{2\pi}{0} = \infty\)):</b> Infinitely many images. For object at distances \(a\) and \(b\) from mirrors \(M\) and \(N\):
+  <ul>
+    <li>Distance of \(n^{\text{th}}\) image from \(M\): \((n-1)a + nb\) (for \(n\) odd) or \((n-1)b + na\) (for \(n\) even).</li>
+    <li>Distance of \(n^{\text{th}}\) image from \(N\): \((n-1)b + na\) (for \(n\) odd) or \((n-1)a + nb\) (for \(n\) even).</li>
+  </ul>
+</li>
+<li><b>Minimum mirror height &amp; tilted mirror:</b> Minimum vertical plane mirror height to view full height \(H\) of a person is \(\dfrac{H}{2}\). For a plane mirror tilted at angle \(\theta\) to the vertical with eyes at height \(h\) above floor, lower edge reaches floor at minimum distance \(L_{\min} = h\cot 2\theta\) (or as shown in the notes' geometry).</li>
+<li><b>Motion of object and mirror:</b>
+  <ul>
+    <li>Perpendicular to mirror plane: \(\vec V_{IM} = -\vec V_{OM} \implies \vec V_I - \vec V_M = -(\vec V_O - \vec V_M) \implies \vec V_I = -\vec V_O + 2\vec V_M\).</li>
+    <li>Parallel to mirror plane: \(\vec V_I = \vec V_O\).</li>
+    <li>Rotating a mirror by angle \(\theta\) rotates a reflected ray by \(2\theta\) (\(\omega_{RR} = 2\omega_M\)).</li>
+  </ul>
+</li>
+</ul>
+</section>
+
+<!-- ===================== SPHERICAL MIRRORS ===================== -->
+<section class="topic">
+<h2 id="spherical-mirrors">Spherical Mirrors &amp; Mirror Formula</h2>
+
+<h3 id="focus-parabolic-mirror">1. Focus, \(f = R/2\), Spherical Aberration &amp; Parabolic Mirror</h3>
+<p>For a spherical mirror of radius of curvature \(R\), pole \(P\), centre of curvature \(C\), and depth \(t\) with aperture radius \(r\): \(R^2 = r^2 + (R - t)^2 \implies R = \dfrac{r^2 + t^2}{2t}\).</p>
+
+<div class="formula-box"><span class="box-label">Focal Length &amp; Spherical Aberration</span>
+\[ f = R\left(1 - \frac{1}{2\cos i}\right) \xrightarrow{i \to 0 \text{ (paraxial rays)}} f = \frac{R}{2} \]
+<p><b>Spherical aberration:</b> Inability of a spherical mirror to focus all parallel rays (paraxial and marginal) to a single point on the principal axis. <b>Parabolic mirrors</b> (\(y^2 = kx\), focal length \(f = \dfrac{k}{4}\)) have <b>no spherical aberration</b>.</p></div>
+
+<h3 id="mirror-formula-magnification">2. Sign Convention, Mirror Formula &amp; Magnification</h3>
+<p>Distances are measured from the pole \(P\) along the principal axis: along incident ray direction is \(+\text{ve}\), opposite to incident ray is \(-\text{ve}\); above principal axis is \(+\text{ve}\), below is \(-\text{ve}\).</p>
+
+<div class="formula-box"><span class="box-label">Mirror Formula, Magnifications &amp; Power</span>
+\[ \frac{1}{v} + \frac{1}{u} = \frac{1}{f}, \qquad f = \frac{R}{2} \]
+<ul>
+<li><b>Transverse magnification (object \(\perp\) to principal axis):</b>
+  \[ m = \frac{h_i}{h_o} = -\frac{v}{u} = \frac{f}{f - u} = \frac{f - v}{f} \]
+  (\(m &gt; 0\) \(\rightarrow\) erect; \(m &lt; 0\) \(\rightarrow\) inverted).</li>
+<li><b>Longitudinal magnification (object along principal axis):</b>
+  \[ m_L = \frac{v_B - v_A}{u_B - u_A}, \qquad \text{for small object: } m_L = \frac{dv}{du} = -\left(\frac{v}{u}\right)^2 = -m^2 \]</li>
+<li><b>Power of spherical mirror:</b> \(P = -\dfrac{1}{f\text{ (in metres)}}\) (converging/concave: \(f &lt; 0, P &gt; 0\); diverging/convex: \(f &gt; 0, P &lt; 0\)).</li>
+</ul></div>
+
+<h3 id="concave-convex-u-v-graphs">3. Image Formation, \(u\text{–}v\) Graphs &amp; Object–Image Velocity</h3>
+<ul>
+<li><b>Concave mirror:</b> Forms real inverted images for real objects beyond focus (\(u &gt; f\)), and virtual erect magnified image when object is between \(F\) and \(P\) (\(u &lt; f\)). For virtual objects (\(u &gt; 0\)), image is real (\(v &lt; 0\)).</li>
+<li><b>Convex mirror:</b> Always forms virtual, erect, diminished image for real objects (\(u &lt; 0, f &gt; 0 \implies v &gt; 0\)).</li>
+<li><b>Velocity of image relative to mirror:</b> Differentiating \(\dfrac{1}{x_I} + \dfrac{1}{x_O} = \dfrac{1}{f}\) with respect to time gives:
+  \[ (V_{IM})_x = -m^2 (V_{OM})_x, \qquad (V_{IM})_y = m(V_{OM})_y + \frac{y_O f}{(f - x_O)^2}(V_{OM})_x \]</li>
+</ul>
+</section>
+
+<!-- ===================== REFRACTION & TIR ===================== -->
+<section class="topic">
+<h2 id="refraction-and-tir">Refraction, Apparent Depth &amp; TIR</h2>
+
+<h3 id="snells-law-and-reversibility">1. Snell's Law, Refractive Index &amp; Reversibility</h3>
+<p><b>Refraction:</b> Change in direction of light when passing from one medium to another due to change in speed (\(v = \dfrac{c}{\mu}\); frequency does not change during reflection or refraction; \(\dfrac{v_1}{v_2} = \dfrac{\lambda_1}{\lambda_2} = \dfrac{\mu_2}{\mu_1}\)).</p>
+
+<div class="formula-box"><span class="box-label">Snell's Law &amp; Principle of Reversibility</span>
+\[ \mu_1 \sin i = \mu_2 \sin r, \qquad \mu_1(\hat e_1 \times \hat n) = \mu_2(\hat e_2 \times \hat n) \]
+<p><b>Principle of reversibility:</b> \(\mu_{12} \times \mu_{21} = 1\), and for multiple media \(\mu_{12}\,\mu_{23}\,\mu_{34}\cdots\mu_{n1} = 1\).</p></div>
+
+<h3 id="glass-slab-and-apparent-depth">2. Glass Slab Lateral/Normal Shift &amp; Apparent Depth</h3>
+<ul>
+<li><b>Refraction through a glass slab of thickness \(t\) and refractive index \(\mu\) (in air):</b> Emergent ray is parallel to incident ray (\(\angle i = \angle e\)) with lateral shift:
+  \[ y = \frac{t\sin(i - r)}{\cos r} \]
+  Minimum shift \(y_{\min} = 0\) at normal incidence (\(i = 0\)); maximum shift \(y_{\max} = t\) at grazing incidence (\(i = \pi/2\)); for small \(i\), \(y \approx t\left(1 - \dfrac{1}{\mu}\right)i \propto i\).</li>
+<li><b>Normal shift produced by a slab:</b>
+  \[ S = t\left(1 - \frac{1}{\mu}\right) \]
+  For \(n\) slabs of thicknesses \(t_1, t_2, \dots\) and refractive indices \(\mu_1, \mu_2, \dots\): \(S_{\text{total}} = \sum t_i\left(1 - \dfrac{1}{\mu_i}\right)\).</li>
+<li><b>Apparent depth &amp; apparent height:</b>
+  <ul>
+    <li>Object in denser medium (\(\mu_d\)), observer in rarer medium (\(\mu_r\)): \(h_a = \dfrac{\mu_r}{\mu_d}h_o\) (for air \(\mu_r = 1\): \(d_a = \dfrac{d_o}{\mu}\)), normal shift \(S = d_o\left(1 - \dfrac{1}{\mu}\right)\).</li>
+    <li>Object in rarer medium, observer in denser medium: \(h_a = \dfrac{\mu_d}{\mu_r}h_o\).</li>
+    <li>For \(n\) successive media of thicknesses \(h_i\) and refractive indices \(\mu_i\) (relative to observer medium): \(h_a = \sum \mu_i h_i\) and \(S = \sum h_i(\mu_i - 1)\).</li>
+  </ul>
+</li>
+</ul>
+
+<h3 id="total-internal-reflection">3. Total Internal Reflection (TIR) &amp; Applications</h3>
+<div class="formula-box"><span class="box-label">Critical Angle &amp; TIR Condition</span>
+<p>When light travels from an optically denser medium (\(\mu_d\)) to a rarer medium (\(\mu_r\)), the critical angle \(\theta_c\) satisfies \(\mu_d \sin\theta_c = \mu_r \sin 90^\circ\):</p>
+\[ \sin\theta_c = \frac{\mu_r}{\mu_d} \quad \left(\sin\theta_c = \frac{1}{\mu} \text{ into air}\right) \]
+<p>For \(i &gt; \theta_c\), light undergoes <b>Total Internal Reflection (TIR)</b> back into the denser medium.</p></div>
+
+<ul>
+<li><b>Snell's window / radius of illuminated circle at depth \(h\) in medium of refractive index \(\mu\):</b>
+  \[ r = \frac{h}{\sqrt{\mu^2 - 1}}, \qquad \text{Illuminated area} = \frac{\pi h^2}{\mu^2 - 1} \]</li>
+<li><b>Fraction of light emerging from a spherical cap of semi-angle \(\theta_c\):</b> \(\dfrac{1 - \cos\theta_c}{2}\).</li>
+<li><b>Relative velocity along normal:</b> Since \(y_a = \mu\,y_{\text{real}}\), \(\dfrac{dy_a}{dt} = \mu\dfrac{dy_{\text{real}}}{dt}\).</li>
+</ul>
+</section>
+
+<!-- ===================== PRISM & DISPERSION ===================== -->
+<section class="topic">
+<h2 id="prism-and-dispersion">Prism &amp; Dispersion of Light</h2>
+
+<h3 id="prism-deviation-and-emergence">1. Prism Deviation, Minimum Deviation &amp; Emergence</h3>
+<figure class="fig">
+<svg viewBox="0 0 360 195" role="img" aria-label="Ray passing through a prism of angle A with angles i, r1, r2, and e">
+  <polygon points="180,22 70,165 290,165" class="s-line"/>
+  <text x="175" y="48" class="s-txt" font-weight="bold">A</text>
+  <!-- Incident ray -->
+  <line x1="20" y1="125" x2="125" y2="95" class="s-curve ar"/>
+  <text x="22" y="114" class="s-sm">i</text>
+  <!-- Normal 1 -->
+  <line x1="95" y1="52" x2="155" y2="138" class="s-dash"/>
+  <!-- Refracted ray inside prism -->
+  <line x1="125" y1="95" x2="225" y2="92" class="s-curve ar"/>
+  <text x="148" y="90" class="s-sm">r₁</text><text x="204" y="88" class="s-sm">r₂</text>
+  <!-- Normal 2 -->
+  <line x1="200" y1="50" x2="250" y2="134" class="s-dash"/>
+  <!-- Emergent ray -->
+  <line x1="225" y1="92" x2="335" y2="128" class="s-curve ar"/>
+  <text x="315" y="112" class="s-sm">e</text>
+</svg>
+<figcaption>Refraction through a prism of refracting angle A.</figcaption>
+</figure>
+
+<div class="formula-box"><span class="box-label">Prism Relations &amp; Minimum Deviation</span>
+\[ r_1 + r_2 = A, \qquad \delta = (i - r_1) + (e - r_2) = i + e - A \]
+<p>At <b>minimum deviation (\(\delta_{\min}\))</b>: \(i = e = i_m\), \(r_1 = r_2 = \dfrac{A}{2}\) (ray inside travels parallel to base of an equilateral/isosceles prism):</p>
+\[ \mu = \frac{\sin\!\left(\dfrac{\delta_{\min} + A}{2}\right)}{\sin(A/2)}, \qquad \delta_{\min} = 2i_m - A \]
+<p><b>Emergence angle &amp; no-emergence condition:</b> \(\sin e = \sin A\sqrt{\mu^2 - \sin^2 i} - \cos A\sin i\). For a ray to emerge without TIR at the second face, \(\mu &gt; \text{cosec}(A/2)\) (when \(A/2 &gt; \theta_c\)).</p></div>
+
+<h3 id="dispersion-and-combinations">2. Angular Dispersion, Dispersive Power &amp; Prism Combinations</h3>
+<p><b>Dispersion:</b> Splitting of white light into constituent colours because refractive index varies with wavelength (Cauchy's formula: \(\mu \approx A + \dfrac{B}{\lambda^2}\), with \(\mu_V &gt; \mu_Y &gt; \mu_R\)). For a small-angled prism: \(\delta = (\mu - 1)A\).</p>
+
+<div class="formula-box"><span class="box-label">Angular Dispersion, Dispersive Power &amp; Achromatic / Direct-Vision Prisms</span>
+<ul>
+<li><b>Angular dispersion:</b> \(\phi = \delta_V - \delta_R = (\mu_V - \mu_R)A\).</li>
+<li><b>Dispersive power:</b> \(\omega = \dfrac{\phi}{\delta_Y} = \dfrac{\mu_V - \mu_R}{\mu_Y - 1}\).</li>
+<li><b>Direct-vision prism (dispersion without mean deviation, \(\delta_{\text{net}} = 0\)):</b>
+  \[ (\mu_Y - 1)A + (\mu'_Y - 1)A' = 0 \implies A' = -\frac{(\mu_Y - 1)A}{\mu'_Y - 1}, \qquad \phi_{\text{net}} = (\mu_Y - 1)A(\omega - \omega') \]</li>
+<li><b>Achromatic prism combination (deviation without dispersion, \(\phi_{\text{net}} = 0\)):</b>
+  \[ (\mu_V - \mu_R)A + (\mu'_V - \mu'_R)A' = 0 \implies A' = -\frac{(\mu_V - \mu_R)A}{\mu'_V - \mu'_R}, \qquad \delta_{\text{net}} = (\mu_Y - 1)A\left(1 - \frac{\omega}{\omega'}\right) \]</li>
+</ul></div>
+</section>
+<!-- ===================== CURVED SURFACES & LENSES ===================== -->
+<section class="topic">
+<h2 id="curved-surfaces-and-lenses">Refraction at Curved Surfaces &amp; Lenses</h2>
+
+<h3 id="spherical-refracting-surface">1. Spherical Refracting Surface Formula &amp; Foci</h3>
+<p>For a spherical refracting surface separating medium \(\mu_1\) (incident ray side) from medium \(\mu_2\) (refracted ray side) with radius of curvature \(R\):</p>
+<div class="formula-box"><span class="box-label">Spherical Refracting Surface &amp; Magnifications</span>
+\[ -\frac{\mu_1}{u} + \frac{\mu_2}{v} = \frac{\mu_2 - \mu_1}{R} \]
+\[ m_T = \frac{h_i}{h_o} = \left(\frac{\mu_1}{\mu_2}\right)\left(\frac{v}{u}\right), \qquad m_L = \frac{dv}{du} = m_T^2 \left(\frac{\mu_2}{\mu_1}\right) \]
+<p><b>First &amp; second principal focal lengths:</b> \(f_1 = \dfrac{-\mu_1 R}{\mu_2 - \mu_1}\) (object point for image at \(\infty\)) and \(f_2 = \dfrac{\mu_2 R}{\mu_2 - \mu_1}\) (image point for object at \(\infty\)); power of surface \(P = \dfrac{\mu_2 - \mu_1}{R}\).</p></div>
+
+<h3 id="lenses-and-lens-maker">2. Lens Types, Lens Formula &amp; Lens Maker's Formula</h3>
+<p><b>Lens types:</b> Converging lenses (biconvex, plano-convex, concavo-convex) and diverging lenses (biconcave, plano-concave, convexo-concave). <b>Optical centre:</b> Point on principal axis through which a ray passes undeviated.</p>
+
+<div class="formula-box"><span class="box-label">Lens Formula, Magnification &amp; Lens Maker's Formula</span>
+\[ \frac{1}{v} - \frac{1}{u} = \frac{1}{f}, \qquad m_T = \frac{h_i}{h_o} = \frac{v}{u} = \frac{f}{f + u}, \qquad m_L = \frac{dv}{du} = \left(\frac{v}{u}\right)^2 = m_T^2 \]
+\[ \frac{1}{f} = \left(\frac{\mu_2}{\mu_1} - 1\right)\left(\frac{1}{R_1} - \frac{1}{R_2}\right), \qquad P_0 = (\mu - 1)\left(\frac{1}{R_1} - \frac{1}{R_2}\right), \qquad P_m = (\mu - \mu_0)\left(\frac{1}{R_1} - \frac{1}{R_2}\right) \]
+<ul>
+<li><b>Equiconvex / Equiconcave (radius \(R\), in air \(\mu_1 = 1\)):</b> \(f = \pm\dfrac{R}{2(\mu - 1)}\).</li>
+<li><b>Plano-convex / Plano-concave (in air):</b> \(f = \pm\dfrac{R}{\mu - 1}\).</li>
+<li><b>Medium effect:</b> When \(\mu_2 &lt; \mu_1\) (surrounding medium has higher refractive index than lens), the nature of the lens reverses (converging becomes diverging and vice versa); when \(\mu_2 = \mu_1\), \(f \to \infty\).</li>
+</ul></div>
+
+<h3 id="lens-combinations-and-silvering">3. Lenses in Contact, Displacement Method &amp; Silvering</h3>
+<ul>
+<li><b>Two thin lenses in contact:</b> \(\dfrac{1}{f_{\text{eq}}} = \dfrac{1}{f_1} + \dfrac{1}{f_2}\), \(\quad P_{\text{eq}} = P_1 + P_2\).</li>
+<li><b>Two thin lenses separated by distance \(d\):</b>
+  \[ \frac{1}{f_{\text{eq}}} = \frac{1}{f_1} + \frac{1}{f_2} - \frac{d}{f_1 f_2}, \qquad P_{\text{eq}} = P_1 + P_2 - d P_1 P_2 \]</li>
+<li><b>Displacement method (object and screen separated by fixed distance \(D\)):</b> Real image on screen is possible only if \(D \ge 4f\), with two lens positions separated by \(x = \sqrt{D(D - 4f)}\) and magnifications \(m_1 m_2 = 1\), so \(f = \dfrac{D^2 - x^2}{4D}\).</li>
+<li><b>Silvering of a lens:</b> Equivalent optical power is \(P_{\text{eq}} = 2P_L + P_M\), where \(P_L = (\mu - 1)\left(\dfrac{1}{R_1} - \dfrac{1}{R_2}\right)\) and \(P_M = -\dfrac{2}{R_{\text{silvered}}}\) (treated as a mirror of focal length \(f_{\text{eq}} = -\dfrac{1}{P_{\text{eq}}}\)).</li>
+</ul>
+
+<h3 id="optical-instruments">4. Optical Instruments: Microscopes &amp; Telescopes</h3>
+<table class="compare">
+<tr><th>Instrument</th><th>Magnifying Power (Image at Near Point \(D\))</th><th>Magnifying Power (Normal Adjustment / Image at \(\infty\))</th></tr>
+<tr><td><b>Simple Microscope</b></td><td>\(M = 1 + \dfrac{D}{f}\)</td><td>\(M = \dfrac{D}{f}\)</td></tr>
+<tr><td><b>Compound Microscope</b></td><td>\(M = -\left|\dfrac{v_o}{u_o}\right|\left(1 + \dfrac{D}{f_e}\right)\), \(\quad L = v_o + u_e\)</td><td>\(M = -\left|\dfrac{v_o}{u_o}\right|\dfrac{D}{f_e}\), \(\quad L = v_o + f_e\)</td></tr>
+<tr><td><b>Astronomical Telescope</b></td><td>\(M = -\left|f_o\left(\dfrac{1}{f_e} + \dfrac{1}{D}\right)\right|\)</td><td>\(M = -\left|\dfrac{f_o}{f_e}\right|\), \(\quad L = f_o + f_e\)</td></tr>
+<tr><td><b>Terrestrial Telescope</b></td><td colspan="2">Uses an erecting lens of focal length \(f\) (adds \(4f\) to tube length) to make final image erect without changing magnification magnitude.</td></tr>
+<tr><td><b>Reflecting Telescope</b></td><td colspan="2">Uses concave objective mirror + secondary mirror + eyepiece; free from chromatic aberration and has large aperture for easy support.</td></tr>
+</table>
+</section>
+
+<!-- ===================== WAVE OPTICS ===================== -->
+<section class="topic">
+<h2 id="wave-optics">Wave Optics: Interference, Diffraction &amp; Polarisation</h2>
+
+<h3 id="wavefront-huygens-interference">1. Wavefront, Huygens' Principle &amp; Interference</h3>
+<ul>
+<li><b>Wavefront:</b> Locus of all points in a homogeneous medium vibrating in the same phase at a given instant (spherical for point source, cylindrical for line source, plane at large distance or from parallel rays). <b>Ray</b> is normal to the wavefront in direction of propagation.</li>
+<li><b>Huygens' Principle:</b> Every point on a wavefront acts as a source of secondary wavelets spreading in all directions at wave speed \(v\); the common tangent envelope gives the new wavefront at a later time.</li>
+<li><b>Coherent sources &amp; Interference:</b> Waves of same frequency and constant phase difference are coherent. For \(y_1 = A_1\sin(\omega t - kx)\) and \(y_2 = A_2\sin(\omega t - kx + \phi)\) with \(I \propto A^2\):
+  \[ A = \sqrt{A_1^2 + A_2^2 + 2A_1 A_2\cos\phi}, \qquad I = I_1 + I_2 + 2\sqrt{I_1 I_2}\cos\phi \]
+  With phase difference \(\Delta\phi = \dfrac{2\pi}{\lambda}\Delta x\):
+  <ul>
+    <li><b>Constructive interference (maxima):</b> \(\Delta\phi = 2n\pi\), \(\quad \Delta x = n\lambda\) (\(n = 0, 1, 2, \dots\)), \(\quad I_{\max} = (\sqrt{I_1} + \sqrt{I_2})^2\).</li>
+    <li><b>Destructive interference (minima):</b> \(\Delta\phi = (2n - 1)\pi\), \(\quad \Delta x = (2n - 1)\dfrac{\lambda}{2}\) (\(n = 1, 2, 3, \dots\)), \(\quad I_{\min} = (\sqrt{I_1} - \sqrt{I_2})^2\).</li>
+  </ul>
+</li>
+</ul>
+
+<figure class="fig">
+<svg viewBox="0 0 540 205" role="img" aria-label="YDSE geometry with slit separation d, screen distance D, and point P at y">
+  <line x1="85" y1="20" x2="85" y2="185" class="s-line"/>
+  <circle cx="85" cy="65" r="4" class="s-pos"/><text x="65" y="62" class="s-sm">S₁</text>
+  <circle cx="85" cy="135" r="4" class="s-pos"/><text x="65" y="138" class="s-sm">S₂</text>
+  <line x1="85" y1="65" x2="85" y2="135" class="s-thin" marker-start="url(#arw)" marker-end="url(#arw)"/>
+  <text x="58" y="103" class="s-sm" font-weight="bold">d</text>
+
+  <!-- Central axis -->
+  <line x1="85" y1="100" x2="430" y2="100" class="s-dash"/>
+  <!-- Screen -->
+  <line x1="430" y1="20" x2="430" y2="185" class="s-line" style="stroke:var(--c-accent);stroke-width:2.5"/>
+  <text x="438" y="34" class="s-sm" font-weight="bold" fill="var(--c-accent)">Screen</text>
+
+  <!-- Point P on screen -->
+  <circle cx="430" cy="52" r="4" class="s-fill"/><text x="438" y="55" class="s-sm" font-weight="bold">P(y)</text>
+  <line x1="85" y1="65" x2="430" y2="52" class="s-thin"/>
+  <line x1="85" y1="135" x2="430" y2="52" class="s-thin"/>
+
+  <!-- D bracket -->
+  <line x1="85" y1="172" x2="430" y2="172" class="s-thin" marker-start="url(#arw)" marker-end="url(#arw)"/>
+  <text x="250" y="186" class="s-sm" font-weight="bold">D</text>
+  <!-- y bracket -->
+  <line x1="416" y1="52" x2="416" y2="100" class="s-thin" marker-start="url(#arw)" marker-end="url(#arw)"/>
+  <text x="404" y="80" class="s-sm">y</text>
+</svg>
+<figcaption>Young's Double Slit Experiment (YDSE) geometry for small angles.</figcaption>
+</figure>
+
+<h3 id="ydse-lloyd-biprism-thin-film">2. YDSE, Lloyd's Mirror, Biprism, Slab Shift &amp; Thin Film</h3>
+<ul>
+<li><b>YDSE (small angle approximation, \(y \ll D\)):</b> Path difference \(\Delta x = \dfrac{yd}{D}\).
+  <ul>
+    <li><b>Bright fringes (maxima):</b> \(y_n = \dfrac{n\lambda D}{d}\) (\(n = 0, \pm 1, \pm 2, \dots\)).</li>
+    <li><b>Dark fringes (minima):</b> \(y_n = \dfrac{(2n - 1)\lambda D}{2d}\) (\(n = \pm 1, \pm 2, \dots\)).</li>
+    <li><b>Linear fringe width:</b> \(\beta = \dfrac{\lambda D}{d}\); <b>Angular fringe width:</b> \(\theta_w = \dfrac{\beta}{D} = \dfrac{\lambda}{d}\); locus of constant path difference is a hyperbola.</li>
+    <li>In medium of refractive index \(\mu\): \(\beta' = \dfrac{\beta}{\mu}\) and \(\lambda' = \dfrac{\lambda}{\mu}\).</li>
+  </ul>
+</li>
+<li><b>Lloyd's Single Mirror:</b> Reflected ray suffers an additional \(\pi\) phase (\(\lambda/2\) path) shift, so a <b>dark fringe is formed at \(y = 0\)</b>; maxima occur at \(2d\sin\theta = (2n - 1)\dfrac{\lambda}{2}\) and minima at \(2d\sin\theta = n\lambda\) (fringe width \(\beta = \dfrac{\lambda D}{2d}\)).</li>
+<li><b>Fresnel Biprism:</b> Two thin prisms placed base-to-base form two virtual coherent sources separated by \(d = 2a(\mu - 1)\alpha\), with fringe width \(\beta = \dfrac{\lambda(a + b)}{2a(\mu - 1)\alpha}\).</li>
+<li><b>Fringe Shift Due to Glass Slab (thickness \(t\), refractive index \(\mu\)) in Front of One Slit:</b>
+  \[ \Delta x_{\text{shift}} = (\mu - 1)t, \qquad y_{\text{shift}} = \frac{\beta}{\lambda}(\mu - 1)t = \frac{D}{d}(\mu - 1)t \]
+  Shift is independent of fringe order \(n\) and shifts towards the slit carrying the slab.</li>
+<li><b>Thin Film Interference (Film thickness \(d\), refractive index \(\mu\), angle of refraction \(r\)):</b>
+  <ul>
+    <li><b>Reflected light (with \(\lambda/2\) phase reversal at one boundary):</b> Constructive for \(2\mu d\cos r = (2n - 1)\dfrac{\lambda}{2}\); destructive for \(2\mu d\cos r = n\lambda\).</li>
+    <li><b>Transmitted light:</b> Constructive for \(2\mu d\cos r = n\lambda\); destructive for \(2\mu d\cos r = (2n - 1)\dfrac{\lambda}{2}\).</li>
+  </ul>
+</li>
+</ul>
+
+<h3 id="diffraction-and-polarisation">3. Single-Slit Diffraction &amp; Polarisation</h3>
+<ul>
+<li><b>Diffraction:</b> Bending of light around sharp corners/obstacles comparable in size to \(\lambda\) (Fresnel: finite source/screen distances, curved wavefronts; Fraunhofer: plane wavefronts).</li>
+<li><b>Single-Slit Diffraction (slit width \(d\)):</b>
+  <ul>
+    <li><b>Minima (dark bands):</b> \(d\sin\theta = n\lambda\) (\(n = 1, 2, 3, \dots\)).</li>
+    <li><b>Secondary maxima (bright bands):</b> \(d\sin\theta = (2n + 1)\dfrac{\lambda}{2}\) (\(n = 1, 2, 3, \dots\)).</li>
+    <li><b>Angular width of central maximum:</b> \(2\theta_1 = \dfrac{2\lambda}{d}\); <b>Linear width of central maximum:</b> \(W_c = \dfrac{2\lambda D}{d}\).</li>
+  </ul>
+</li>
+<li><b>Polarisation &amp; Malus's Law:</b> Restricting vibrations of the electric field vector to a single plane perpendicular to propagation (via polaroids, Nicol prism, tourmaline crystal). For completely plane-polarised light incident on an analyser at angle \(\theta\) to pass axis:
+  \[ I = I_0 \cos^2\theta \quad (\text{Law of Malus}) \]
+  For unpolarised light of intensity \(I_0\) passing through an ideal polariser, emergent intensity is \(\dfrac{I_0}{2}\).</li>
+<li><b>Brewster's Law (Polarisation by Reflection):</b> At Brewster angle \(i_p\), reflected light is \(100\%\) plane-polarised (vibrations perpendicular to plane of incidence) and reflected and refracted rays are \(90^\circ\) apart (\(i_p + r = 90^\circ\)):
+  \[ \tan i_p = \mu \]</li>
+</ul>
+</section>
+
+</main>
+</div>
+
+<script>
+(function () {
+  var toc = document.getElementById('toc');
+  var toggle = document.querySelector('.toc-toggle');
+  var links = [].slice.call(toc.querySelectorAll('a[href^="#"]'));
+  var byId = {};
+  links.forEach(function (a) { byId[a.getAttribute('href').slice(1)] = a; });
+  var heads = [].slice.call(document.querySelectorAll('main [id]')).filter(function (el) { return byId[el.id]; });
+  var current = null;
+
+  function setActive(id) {
+    if (current === id) return;
+    current = id;
+    links.forEach(function (a) { a.classList.remove('active'); });
+    var a = byId[id];
+    if (!a) return;
+    a.classList.add('active');
+    var box = toc.getBoundingClientRect(), r = a.getBoundingClientRect();
+    if (r.top < box.top + 60 || r.bottom > box.bottom - 20) {
+      toc.scrollTop += r.top - box.top - box.height / 2;
+    }
+  }
+
+  function onScroll() {
+    var y = 120, best = heads[0];
+    for (var i = 0; i < heads.length; i++) {
+      if (heads[i].getBoundingClientRect().top - y <= 0) best = heads[i]; else break;
+    }
+    if (best) setActive(best.id);
+  }
+
+  var ticking = false;
+  window.addEventListener('scroll', function () {
+    if (!ticking) {
+      ticking = true;
+      window.requestAnimationFrame(function () { onScroll(); ticking = false; });
+    }
+  }, { passive: true });
+  window.addEventListener('resize', onScroll);
+  window.addEventListener('load', onScroll);
+
+  toggle.addEventListener('click', function () {
+    var open = toc.classList.toggle('is-open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  links.forEach(function (a) {
+    a.addEventListener('click', function () {
+      toc.classList.remove('is-open');
+      toggle.setAttribute('aria-expanded', 'false');
+    });
+  });
+  onScroll();
+})();
+</script>
+</body>
+</html>
